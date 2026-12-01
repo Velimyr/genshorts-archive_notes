@@ -10448,6 +10448,10 @@
         {
           "at": "2026-11-16T19:16:43+00:00",
           "event": "thread auto-scheduled: 2026-12-01T16:00:00+02:00"
+        },
+        {
+          "at": "2026-12-01T14:00:26+00:00",
+          "event": "telegram post published to test channel, main at 2026-12-01T17:51:00+02:00"
         }
       ]
     },
