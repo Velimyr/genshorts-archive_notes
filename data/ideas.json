@@ -17596,9 +17596,10 @@
       },
       "status": "approved",
       "thread": {
-        "status": "approved",
+        "status": "posted",
         "file": "data/texts/2026-11-18-19/thread.md",
-        "approved_sha": "d1fac3cde36680ee"
+        "approved_sha": "d1fac3cde36680ee",
+        "permalink": "https://www.threads.com/@velimyr/post/Dgc8GzpFHrs"
       },
       "script": {
         "status": "none",
@@ -17629,6 +17630,14 @@
         {
           "at": "2026-12-02T16:02:22+00:00",
           "event": "thread text approved in telegram"
+        },
+        {
+          "at": "2026-12-02T16:03:14+00:00",
+          "event": "meme published manually"
+        },
+        {
+          "at": "2026-12-02T16:03:22+00:00",
+          "event": "thread posted to Threads (1 posts)"
         }
       ]
     },
