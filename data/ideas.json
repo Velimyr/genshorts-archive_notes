@@ -9235,7 +9235,7 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "none",
+        "status": "requested",
         "file": null
       },
       "script": {
@@ -9255,6 +9255,10 @@
         {
           "at": "2026-10-16T15:14:49+00:00",
           "event": "idea approved in telegram"
+        },
+        {
+          "at": "2026-12-02T10:58:09+00:00",
+          "event": "thread requested in telegram"
         }
       ]
     },
