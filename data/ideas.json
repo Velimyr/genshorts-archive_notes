@@ -17596,8 +17596,9 @@
       },
       "status": "approved",
       "thread": {
-        "status": "ready",
-        "file": "data/texts/2026-11-18-19/thread.md"
+        "status": "approved",
+        "file": "data/texts/2026-11-18-19/thread.md",
+        "approved_sha": "d1fac3cde36680ee"
       },
       "script": {
         "status": "none",
@@ -17624,6 +17625,10 @@
         {
           "at": "2026-12-02T16:00:46+00:00",
           "event": "thread ready"
+        },
+        {
+          "at": "2026-12-02T16:02:22+00:00",
+          "event": "thread text approved in telegram"
         }
       ]
     },
