@@ -5759,7 +5759,7 @@
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-02T10:00:31+00:00"
+        "at": "2026-12-02T16:00:11+00:00"
       },
       "h24": {
         "views": 149,
@@ -5784,7 +5784,8 @@
         "reposts": 0,
         "quotes": 0,
         "shares": 0
-      }
+      },
+      "final": true
     },
     "17916616953577792": {
       "timestamp": "2026-11-25T08:15:34+0000",
@@ -5806,7 +5807,7 @@
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-02T10:00:31+00:00"
+        "at": "2026-12-02T16:00:11+00:00"
       },
       "h24": {
         "views": 146,
@@ -5853,7 +5854,7 @@
         "reposts": 1,
         "quotes": 0,
         "shares": 1,
-        "at": "2026-12-02T10:00:31+00:00"
+        "at": "2026-12-02T16:00:10+00:00"
       },
       "h24": {
         "views": 229,
@@ -5892,7 +5893,7 @@
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-02T10:00:30+00:00"
+        "at": "2026-12-02T16:00:10+00:00"
       },
       "h24": {
         "views": 228,
@@ -5931,7 +5932,7 @@
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-02T10:00:30+00:00"
+        "at": "2026-12-02T16:00:09+00:00"
       },
       "h24": {
         "views": 144,
@@ -5958,13 +5959,13 @@
       "origin": "manual",
       "has_photo": false,
       "latest": {
-        "views": 189,
+        "views": 191,
         "likes": 9,
         "replies": 2,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-02T10:00:29+00:00"
+        "at": "2026-12-02T16:00:09+00:00"
       },
       "h24": {
         "views": 168,
@@ -5997,13 +5998,13 @@
       "has_photo": false,
       "scheduled": true,
       "latest": {
-        "views": 6133,
+        "views": 6134,
         "likes": 83,
         "replies": 107,
         "reposts": 1,
         "quotes": 0,
         "shares": 1,
-        "at": "2026-12-02T10:00:29+00:00"
+        "at": "2026-12-02T16:00:09+00:00"
       },
       "h24": {
         "views": 6028,
@@ -6030,17 +6031,25 @@
       "origin": "manual",
       "has_photo": true,
       "latest": {
-        "views": 116,
+        "views": 118,
         "likes": 8,
         "replies": 0,
         "reposts": 1,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-02T10:00:28+00:00"
+        "at": "2026-12-02T16:00:08+00:00"
       },
       "h24": {
         "views": 107,
         "likes": 7,
+        "replies": 0,
+        "reposts": 1,
+        "quotes": 0,
+        "shares": 0
+      },
+      "h72": {
+        "views": 118,
+        "likes": 8,
         "replies": 0,
         "reposts": 1,
         "quotes": 0,
@@ -6055,17 +6064,25 @@
       "origin": "manual",
       "has_photo": false,
       "latest": {
-        "views": 143,
+        "views": 144,
         "likes": 13,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-02T10:00:28+00:00"
+        "at": "2026-12-02T16:00:08+00:00"
       },
       "h24": {
         "views": 128,
         "likes": 12,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "h72": {
+        "views": 144,
+        "likes": 13,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
@@ -6086,10 +6103,18 @@
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-02T10:00:28+00:00"
+        "at": "2026-12-02T16:00:09+00:00"
       },
       "h24": {
         "views": 238,
+        "likes": 5,
+        "replies": 3,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "h72": {
+        "views": 265,
         "likes": 5,
         "replies": 3,
         "reposts": 0,
@@ -6105,7 +6130,7 @@
       "origin": "manual",
       "has_photo": true,
       "latest": {
-        "at": "2026-12-02T10:00:27+00:00"
+        "at": "2026-12-02T16:00:08+00:00"
       },
       "h24": {}
     },
@@ -6123,13 +6148,13 @@
       "has_photo": true,
       "scheduled": true,
       "latest": {
-        "views": 383,
+        "views": 388,
         "likes": 38,
         "replies": 16,
         "reposts": 0,
         "quotes": 0,
         "shares": 3,
-        "at": "2026-12-02T10:00:27+00:00"
+        "at": "2026-12-02T16:00:08+00:00"
       },
       "h24": {
         "views": 363,
@@ -6154,13 +6179,13 @@
       "has_photo": true,
       "scheduled": true,
       "latest": {
-        "views": 139,
+        "views": 146,
         "likes": 9,
         "replies": 11,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-02T10:00:27+00:00"
+        "at": "2026-12-02T16:00:07+00:00"
       },
       "h24": {
         "views": 116,
@@ -6185,13 +6210,13 @@
       "has_photo": true,
       "scheduled": true,
       "latest": {
-        "views": 141,
+        "views": 154,
         "likes": 6,
         "replies": 9,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-02T10:00:26+00:00"
+        "at": "2026-12-02T16:00:07+00:00"
       },
       "h24": {
         "views": 141,
@@ -6201,7 +6226,47 @@
         "quotes": 0,
         "shares": 0
       }
+    },
+    "18133389145889687": {
+      "timestamp": "2026-12-02T13:02:24+0000",
+      "permalink": "https://www.threads.com/@velimyr/post/DgcnaMKiF5c",
+      "media_type": "TEXT_POST",
+      "text_len": 23,
+      "origin": "manual",
+      "has_photo": false,
+      "latest": {
+        "views": 323,
+        "likes": 15,
+        "replies": 38,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 1,
+        "at": "2026-12-02T16:00:07+00:00"
+      }
+    },
+    "18107165420370392": {
+      "timestamp": "2026-12-02T12:00:28+0000",
+      "permalink": "https://www.threads.com/@velimyr/post/DgcgT4qFUOC",
+      "media_type": "TEXT_POST",
+      "text_len": 135,
+      "origin": "bot",
+      "idea": "2026-10-16-17",
+      "title": "Колекціонер однофамільців: Коваленко — це «син Коваля», а не ваш родич",
+      "stream": "provoke",
+      "topic": "",
+      "posts_count": 3,
+      "has_photo": false,
+      "scheduled": true,
+      "latest": {
+        "views": 136,
+        "likes": 11,
+        "replies": 16,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0,
+        "at": "2026-12-02T16:00:07+00:00"
+      }
     }
   },
-  "updated_at": "2026-12-02T10:00:31+00:00"
+  "updated_at": "2026-12-02T16:00:11+00:00"
 }

@@ -17596,7 +17596,7 @@
       },
       "status": "approved",
       "thread": {
-        "status": "none",
+        "status": "requested",
         "file": null
       },
       "script": {
@@ -17616,6 +17616,10 @@
         {
           "at": "2026-11-18T18:41:56+00:00",
           "event": "idea approved in telegram"
+        },
+        {
+          "at": "2026-12-02T16:00:06+00:00",
+          "event": "thread requested in telegram"
         }
       ]
     },
