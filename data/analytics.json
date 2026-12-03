@@ -5801,13 +5801,13 @@
       "has_photo": false,
       "scheduled": true,
       "latest": {
-        "views": 186,
+        "views": 188,
         "likes": 9,
         "replies": 9,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-02T16:00:11+00:00"
+        "at": "2026-12-03T05:00:27+00:00"
       },
       "h24": {
         "views": 146,
@@ -5848,13 +5848,13 @@
       "has_photo": true,
       "scheduled": true,
       "latest": {
-        "views": 279,
+        "views": 281,
         "likes": 14,
         "replies": 9,
         "reposts": 1,
         "quotes": 0,
         "shares": 1,
-        "at": "2026-12-02T16:00:10+00:00"
+        "at": "2026-12-03T05:00:26+00:00"
       },
       "h24": {
         "views": 229,
@@ -5887,13 +5887,13 @@
       "has_photo": true,
       "scheduled": true,
       "latest": {
-        "views": 290,
+        "views": 293,
         "likes": 13,
         "replies": 11,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-02T16:00:10+00:00"
+        "at": "2026-12-03T05:00:26+00:00"
       },
       "h24": {
         "views": 228,
@@ -5926,13 +5926,13 @@
       "has_photo": true,
       "scheduled": true,
       "latest": {
-        "views": 167,
+        "views": 170,
         "likes": 10,
         "replies": 3,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-02T16:00:09+00:00"
+        "at": "2026-12-03T05:00:26+00:00"
       },
       "h24": {
         "views": 144,
@@ -5959,13 +5959,13 @@
       "origin": "manual",
       "has_photo": false,
       "latest": {
-        "views": 191,
+        "views": 194,
         "likes": 9,
         "replies": 2,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-02T16:00:09+00:00"
+        "at": "2026-12-03T05:00:25+00:00"
       },
       "h24": {
         "views": 168,
@@ -5998,13 +5998,13 @@
       "has_photo": false,
       "scheduled": true,
       "latest": {
-        "views": 6134,
+        "views": 6139,
         "likes": 83,
         "replies": 107,
         "reposts": 1,
         "quotes": 0,
         "shares": 1,
-        "at": "2026-12-02T16:00:09+00:00"
+        "at": "2026-12-03T05:00:25+00:00"
       },
       "h24": {
         "views": 6028,
@@ -6031,13 +6031,13 @@
       "origin": "manual",
       "has_photo": true,
       "latest": {
-        "views": 118,
+        "views": 121,
         "likes": 8,
         "replies": 0,
         "reposts": 1,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-02T16:00:08+00:00"
+        "at": "2026-12-03T05:00:24+00:00"
       },
       "h24": {
         "views": 107,
@@ -6064,13 +6064,13 @@
       "origin": "manual",
       "has_photo": false,
       "latest": {
-        "views": 144,
+        "views": 146,
         "likes": 13,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-02T16:00:08+00:00"
+        "at": "2026-12-03T05:00:24+00:00"
       },
       "h24": {
         "views": 128,
@@ -6097,13 +6097,13 @@
       "origin": "manual",
       "has_photo": false,
       "latest": {
-        "views": 265,
+        "views": 268,
         "likes": 5,
         "replies": 3,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-02T16:00:09+00:00"
+        "at": "2026-12-03T05:00:25+00:00"
       },
       "h24": {
         "views": 238,
@@ -6130,9 +6130,10 @@
       "origin": "manual",
       "has_photo": true,
       "latest": {
-        "at": "2026-12-02T16:00:08+00:00"
+        "at": "2026-12-03T05:00:24+00:00"
       },
-      "h24": {}
+      "h24": {},
+      "h72": {}
     },
     "18118012385034157": {
       "timestamp": "2026-11-29T18:13:26+0000",
@@ -6148,17 +6149,25 @@
       "has_photo": true,
       "scheduled": true,
       "latest": {
-        "views": 388,
+        "views": 391,
         "likes": 38,
         "replies": 16,
         "reposts": 0,
         "quotes": 0,
         "shares": 3,
-        "at": "2026-12-02T16:00:08+00:00"
+        "at": "2026-12-03T05:00:24+00:00"
       },
       "h24": {
         "views": 363,
         "likes": 36,
+        "replies": 16,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 3
+      },
+      "h72": {
+        "views": 391,
+        "likes": 38,
         "replies": 16,
         "reposts": 0,
         "quotes": 0,
@@ -6179,13 +6188,13 @@
       "has_photo": true,
       "scheduled": true,
       "latest": {
-        "views": 146,
+        "views": 151,
         "likes": 9,
         "replies": 11,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-02T16:00:07+00:00"
+        "at": "2026-12-03T05:00:23+00:00"
       },
       "h24": {
         "views": 116,
@@ -6210,13 +6219,13 @@
       "has_photo": true,
       "scheduled": true,
       "latest": {
-        "views": 154,
+        "views": 172,
         "likes": 6,
         "replies": 9,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-02T16:00:07+00:00"
+        "at": "2026-12-03T05:00:23+00:00"
       },
       "h24": {
         "views": 141,
@@ -6235,13 +6244,13 @@
       "origin": "manual",
       "has_photo": false,
       "latest": {
-        "views": 323,
-        "likes": 15,
-        "replies": 38,
+        "views": 916,
+        "likes": 22,
+        "replies": 64,
         "reposts": 0,
         "quotes": 0,
         "shares": 1,
-        "at": "2026-12-02T16:00:07+00:00"
+        "at": "2026-12-03T05:00:22+00:00"
       }
     },
     "18107165420370392": {
@@ -6258,15 +6267,38 @@
       "has_photo": false,
       "scheduled": true,
       "latest": {
-        "views": 136,
-        "likes": 11,
-        "replies": 16,
+        "views": 339,
+        "likes": 14,
+        "replies": 25,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-02T16:00:07+00:00"
+        "at": "2026-12-03T05:00:23+00:00"
+      }
+    },
+    "18137065297772466": {
+      "timestamp": "2026-12-02T16:03:19+0000",
+      "permalink": "https://www.threads.com/@velimyr/post/Dgc8GzpFHrs",
+      "media_type": "IMAGE",
+      "text_len": 121,
+      "origin": "bot",
+      "idea": "2026-11-18-19",
+      "title": "А давайте всі родинні легенди візьмемо й покладемо в графу «джерела»",
+      "stream": "meme",
+      "topic": "",
+      "posts_count": 1,
+      "has_photo": true,
+      "scheduled": true,
+      "latest": {
+        "views": 66,
+        "likes": 2,
+        "replies": 1,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0,
+        "at": "2026-12-03T05:00:22+00:00"
       }
     }
   },
-  "updated_at": "2026-12-02T16:00:11+00:00"
+  "updated_at": "2026-12-03T05:00:27+00:00"
 }
