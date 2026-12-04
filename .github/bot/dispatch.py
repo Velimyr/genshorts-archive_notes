@@ -105,10 +105,12 @@ DASH_DAYS = 7  # скільки днів розкладу показувати
 DASH_REFRESH = timedelta(hours=3)
 ASK_AT = {"ideas": 9, "texts": 12}  # година за Києвом; о 12:00 — вичитка текстів
 # Щодня о 12:00 — слот вичитки: диспетчер надсилає тексти, які задача «Тексти» написала автоматично
-# з минулого слоту (до того вони не надсилаються — thread.auto), і одразу замовляє наступні для
-# погоджених тем без тексту (найстаріші, по черзі з різних потоків) одним запуском задачі.
-AUTO_WRITE_BATCH = 5  # скільки текстів замовляти за день
-AUTO_WRITE_BACKLOG = 8  # не більше стількох текстів одночасно пишеться чи чекає вичитки
+# з минулого слоту (до того вони не надсилаються — thread.auto). Замовляє такі тексти кожні 3 години
+# (AUTO_WRITE_HOURS) для погоджених тем без тексту — найстаріші, по черзі з різних потоків,
+# одним запуском задачі, і лише коли попередній запуск уже дописав свої тексти.
+AUTO_WRITE_HOURS = (0, 3, 6, 9, 12, 15, 18, 21)  # за Києвом
+AUTO_WRITE_BATCH = 5  # скільки текстів замовляти за раз
+AUTO_WRITE_BACKLOG = 25  # не більше стількох текстів одночасно пишеться чи чекає вичитки
 SLOT_GAP = timedelta(hours=4)  # мінімальний проміжок між публікаціями бота
 DAILY_LIMIT = 1  # тредів бота на день (автор: одна публікація щодня)
 ALTERNATION_HORIZON = timedelta(days=3)  # скільки шукати слот із чергуванням, перш ніж поступитися
@@ -1932,6 +1934,14 @@ class Bot:
             day = current.date() if self.state["asked"].get(name) != current.date().isoformat() else \
                 current.date() + timedelta(days=1)
             moments.append(datetime(day.year, day.month, day.day, hour, 0, tzinfo=KYIV))
+        if any(i.get("status") == "approved" and i.get("thread", {}).get("status", "none") == "none"
+               for i in self.ideas.values()):  # наступний слот автоматичного написання
+            nxt = next((current.replace(hour=h, minute=1, second=0, microsecond=0) for h in AUTO_WRITE_HOURS
+                        if current.replace(hour=h, minute=1, second=0, microsecond=0) > current), None)
+            if nxt is None:
+                day = current.date() + timedelta(days=1)
+                nxt = datetime(day.year, day.month, day.day, AUTO_WRITE_HOURS[0], 1, tzinfo=KYIV)
+            moments.append(nxt)
         fired = self.state.get("fired_at", {})  # незавершена робота задач — перевірити, чи не зависла
         busy = {"texts": any(i.get("thread", {}).get("status") in ("requested", "revise") or i.get("photo_request")
                              for i in self.ideas.values()),
@@ -2028,7 +2038,20 @@ class Bot:
                 self.ask_ideas()
             elif name == "texts":
                 self.review_texts()
-                self.auto_write()
+
+    def auto_write_slot(self) -> None:
+        """Раз на слот AUTO_WRITE_HOURS замовляє наступні тексти (після вичитки, якщо це 12:00)."""
+        local = datetime.now(KYIV)
+        hours = [h for h in AUTO_WRITE_HOURS if h <= local.hour]
+        if not hours:
+            return
+        key = f"{local.date().isoformat()}T{hours[-1]:02d}"
+        if self.state.get("auto_write_slot") == key:
+            return
+        if any(i.get("thread", {}).get("status") in ("requested", "revise") for i in self.ideas.values()):
+            return  # задача «Тексти» ще пише — спробуємо в наступному запуску
+        self.state["auto_write_slot"] = key
+        self.auto_write()
 
     def review_texts(self) -> None:
         """Слот вичитки: надсилає тексти, написані автоматично з минулого слоту."""
@@ -2036,8 +2059,12 @@ class Bot:
                  and i.get("thread", {}).get("status") == "ready" and self.thread_text(i) is not None]
         if not ready:
             return
+        waiting = sum(1 for i in self.ideas.values() if not i.get("test") and i.get("status") == "approved"
+                      and i.get("thread", {}).get("status", "none") == "none")
         self.send(f"📝 Час вичитки: {len(ready)} {'текст' if len(ready) == 1 else 'тексти' if len(ready) < 5 else 'текстів'}. "
-                  "Погодьте «✅ Готово» або дайте правки відповіддю.")
+                  "Погодьте «✅ Готово» або дайте правки відповіддю."
+                  + (f"\n✍️ Ще без тексту: {waiting} — пишуться кожні 3 години, прийдуть у наступну вичитку."
+                     if waiting else ""))
         for idea in ready:
             idea["thread"].pop("auto", None)
         self.send_ready_threads()
@@ -2051,8 +2078,9 @@ class Bot:
         groups = [sorted(ideas, key=lambda i: (i.get("proposed_at", ""), i["id"])) for _, ideas in
                   self.grouped(lambda i: i.get("status") == "approved"
                                and i.get("thread", {}).get("status", "none") == "none")]
-        if groups:  # щодня починати з іншого потоку, щоб жоден не чекав постійно
-            shift = datetime.now(KYIV).date().toordinal() % len(groups)
+        if groups:  # щоразу починати з іншого потоку, щоб жоден не чекав постійно
+            local = datetime.now(KYIV)
+            shift = (local.date().toordinal() * 24 + local.hour) % len(groups)
             groups = groups[shift:] + groups[:shift]
         chosen = []
         while room > 0 and any(groups):
@@ -2065,12 +2093,9 @@ class Bot:
         for idea in chosen:
             idea.setdefault("thread", {})["status"] = "requested"
             idea["thread"]["auto"] = True  # готовий текст чекатиме слоту вичитки
-            history(idea, "thread requested automatically (daily)")
+            history(idea, "thread requested automatically")
             self.fire.setdefault("texts", set()).add(idea["id"])
-        left = sum(len(g) for g in groups)
-        self.send(f"✍️ Замовив тексти ({len(chosen)}) — покажу на вичитку завтра о {ASK_AT['texts']}:00:\n"
-                  + "\n".join(f"{stream_label(i.get('stream'))} · {i['title']}" for i in chosen)
-                  + (f"\n\nЩе без тексту: {left}. Потрібен раніше — кнопка ✍️ Тексти." if left else ""))
+        # Без повідомлення: що пишеться — видно в дашборді, готове прийде у слот вичитки.
 
     # ------------------------------------------------------------ дашборд
 
@@ -2445,6 +2470,7 @@ class Bot:
         self.send_slot_proposal()
         self.token_reminder()
         self.scheduled_prompts()
+        self.auto_write_slot()
         self.slot_reminders()
 
         self.revive_stale_work()
