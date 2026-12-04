@@ -12981,7 +12981,7 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "revise",
+        "status": "ready",
         "file": "data/texts/2026-10-24-01/thread.md"
       },
       "script": {
@@ -13019,6 +13019,10 @@
         {
           "at": "2026-12-04T07:10:00+00:00",
           "event": "thread revision requested"
+        },
+        {
+          "at": "2026-12-04T07:10:34+00:00",
+          "event": "thread ready"
         }
       ]
     },
