@@ -16062,9 +16062,10 @@
       ],
       "status": "approved",
       "thread": {
-        "status": "scheduled",
+        "status": "posted",
         "file": "data/texts/2026-11-10-12/thread.md",
-        "approved_sha": "eb921bce6a873471"
+        "approved_sha": "eb921bce6a873471",
+        "permalink": "https://www.threads.com/@velimyr/post/DghnnPDkWOt"
       },
       "script": {
         "status": "none",
@@ -16103,6 +16104,10 @@
         {
           "at": "2026-11-28T11:35:58+00:00",
           "event": "thread auto-scheduled: 2026-12-04T13:37:00+02:00"
+        },
+        {
+          "at": "2026-12-04T11:41:48+00:00",
+          "event": "thread posted to Threads (5 posts)"
         }
       ]
     },

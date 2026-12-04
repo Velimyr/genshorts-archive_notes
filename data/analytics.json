@@ -5855,7 +5855,7 @@
         "reposts": 1,
         "quotes": 0,
         "shares": 1,
-        "at": "2026-12-04T08:05:37+00:00"
+        "at": "2026-12-04T11:41:55+00:00"
       },
       "h24": {
         "views": 229,
@@ -5880,7 +5880,8 @@
         "reposts": 1,
         "quotes": 0,
         "shares": 1
-      }
+      },
+      "final": true
     },
     "18116476103173215": {
       "timestamp": "2026-11-27T08:30:26+0000",
@@ -5896,13 +5897,13 @@
       "has_photo": true,
       "scheduled": true,
       "latest": {
-        "views": 298,
+        "views": 299,
         "likes": 13,
         "replies": 11,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-04T08:05:37+00:00"
+        "at": "2026-12-04T11:41:55+00:00"
       },
       "h24": {
         "views": 228,
@@ -5914,6 +5915,14 @@
       },
       "h72": {
         "views": 276,
+        "likes": 13,
+        "replies": 11,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "h168": {
+        "views": 299,
         "likes": 13,
         "replies": 11,
         "reposts": 0,
@@ -5941,7 +5950,7 @@
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-04T08:05:37+00:00"
+        "at": "2026-12-04T11:41:55+00:00"
       },
       "h24": {
         "views": 144,
@@ -5968,13 +5977,13 @@
       "origin": "manual",
       "has_photo": false,
       "latest": {
-        "views": 195,
+        "views": 196,
         "likes": 9,
         "replies": 2,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-04T08:05:36+00:00"
+        "at": "2026-12-04T11:41:54+00:00"
       },
       "h24": {
         "views": 168,
@@ -6013,7 +6022,7 @@
         "reposts": 1,
         "quotes": 0,
         "shares": 1,
-        "at": "2026-12-04T08:05:36+00:00"
+        "at": "2026-12-04T11:41:54+00:00"
       },
       "h24": {
         "views": 6028,
@@ -6046,7 +6055,7 @@
         "reposts": 1,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-04T08:05:35+00:00"
+        "at": "2026-12-04T11:41:53+00:00"
       },
       "h24": {
         "views": 107,
@@ -6079,7 +6088,7 @@
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-04T08:05:36+00:00"
+        "at": "2026-12-04T11:41:53+00:00"
       },
       "h24": {
         "views": 128,
@@ -6112,7 +6121,7 @@
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-04T08:05:36+00:00"
+        "at": "2026-12-04T11:41:54+00:00"
       },
       "h24": {
         "views": 238,
@@ -6139,7 +6148,7 @@
       "origin": "manual",
       "has_photo": true,
       "latest": {
-        "at": "2026-12-04T08:05:35+00:00"
+        "at": "2026-12-04T11:41:52+00:00"
       },
       "h24": {},
       "h72": {}
@@ -6164,7 +6173,7 @@
         "reposts": 0,
         "quotes": 0,
         "shares": 3,
-        "at": "2026-12-04T08:05:35+00:00"
+        "at": "2026-12-04T11:41:52+00:00"
       },
       "h24": {
         "views": 363,
@@ -6203,7 +6212,7 @@
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-04T08:05:35+00:00"
+        "at": "2026-12-04T11:41:52+00:00"
       },
       "h24": {
         "views": 116,
@@ -6242,10 +6251,18 @@
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-04T08:05:35+00:00"
+        "at": "2026-12-04T11:41:52+00:00"
       },
       "h24": {
         "views": 141,
+        "likes": 6,
+        "replies": 9,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "h72": {
+        "views": 177,
         "likes": 6,
         "replies": 9,
         "reposts": 0,
@@ -6261,13 +6278,13 @@
       "origin": "manual",
       "has_photo": false,
       "latest": {
-        "views": 1099,
-        "likes": 24,
+        "views": 1103,
+        "likes": 25,
         "replies": 77,
         "reposts": 0,
         "quotes": 0,
         "shares": 1,
-        "at": "2026-12-04T08:05:34+00:00"
+        "at": "2026-12-04T11:41:51+00:00"
       },
       "h24": {
         "views": 1040,
@@ -6292,13 +6309,13 @@
       "has_photo": false,
       "scheduled": true,
       "latest": {
-        "views": 513,
+        "views": 516,
         "likes": 16,
         "replies": 32,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-04T08:05:34+00:00"
+        "at": "2026-12-04T11:41:51+00:00"
       },
       "h24": {
         "views": 502,
@@ -6323,13 +6340,13 @@
       "has_photo": true,
       "scheduled": true,
       "latest": {
-        "views": 102,
+        "views": 107,
         "likes": 4,
         "replies": 2,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-04T08:05:34+00:00"
+        "at": "2026-12-04T11:41:51+00:00"
       },
       "h24": {
         "views": 91,
@@ -6354,13 +6371,21 @@
       "has_photo": true,
       "scheduled": true,
       "latest": {
-        "views": 104,
+        "views": 107,
         "likes": 7,
         "replies": 9,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-04T08:05:34+00:00"
+        "at": "2026-12-04T11:41:50+00:00"
+      },
+      "h24": {
+        "views": 107,
+        "likes": 7,
+        "replies": 9,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
       }
     },
     "18222423367355006": {
@@ -6371,15 +6396,38 @@
       "origin": "manual",
       "has_photo": false,
       "latest": {
-        "views": 809,
-        "likes": 10,
+        "views": 842,
+        "likes": 11,
         "replies": 17,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-04T08:05:34+00:00"
+        "at": "2026-12-04T11:41:50+00:00"
+      }
+    },
+    "18002819012823111": {
+      "timestamp": "2026-12-04T11:40:30+0000",
+      "permalink": "https://www.threads.com/@velimyr/post/DghnnPDkWOt",
+      "media_type": "IMAGE",
+      "text_len": 292,
+      "origin": "bot",
+      "idea": "2026-11-10-12",
+      "title": "Ревізька «казка» — не казка, а список душ, і писали його не ті, на кого ви думаєте",
+      "stream": "fun",
+      "topic": "Генеалогія",
+      "posts_count": 5,
+      "has_photo": true,
+      "scheduled": true,
+      "latest": {
+        "views": 0,
+        "likes": 0,
+        "replies": 4,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0,
+        "at": "2026-12-04T11:41:50+00:00"
       }
     }
   },
-  "updated_at": "2026-12-04T08:05:37+00:00"
+  "updated_at": "2026-12-04T11:41:55+00:00"
 }
