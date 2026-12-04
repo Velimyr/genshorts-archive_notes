@@ -154,7 +154,11 @@ def load_json(path: Path, default):
 
 def save_json(path: Path, data) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    def as_json(value):  # множини в стані (напр. held_texts) — відсортованим списком
+        if isinstance(value, set):
+            return sorted(value)
+        raise TypeError(f"{type(value).__name__} is not JSON serializable")
+    path.write_text(json.dumps(data, ensure_ascii=False, indent=2, default=as_json) + "\n", encoding="utf-8")
 
 
 def sha(text: str) -> str:
@@ -168,8 +172,17 @@ def tg(method: str, **params):
         headers={"Content-Type": "application/json"},
     )
     try:
-        with urllib.request.urlopen(request, timeout=30) as response:
-            return json.load(response).get("result")
+        for attempt in range(3):  # обрив з'єднання (не відповідь Telegram) — повторити
+            try:
+                with urllib.request.urlopen(request, timeout=30) as response:
+                    return json.load(response).get("result")
+            except urllib.error.HTTPError:
+                raise
+            except (urllib.error.URLError, OSError) as exc:
+                if attempt == 2:
+                    raise
+                print(f"[tg] {method}: {exc} — повторюю")
+                time.sleep(3 * (attempt + 1))
     except urllib.error.HTTPError as exc:
         description = json.load(exc).get("description", "")
         # Старі callback-запити Telegram відхиляє — це не помилка пайплайна.
@@ -842,7 +855,7 @@ class Bot:
                     pass
         self.state["approved_threads"].pop(idea["id"], None)
         thread.pop("approved_sha", None)
-        thread.pop("auto", None)  # переписаний під новий формат — одразу автору
+        self.held_texts().discard(idea["id"])  # переписаний під новий формат — одразу автору
         thread["status"] = "revise"
         idea.setdefault("revisions", []).append({
             "kind": "format", "at": now(),
@@ -1465,7 +1478,7 @@ class Bot:
             idea = self.ideas.get(parts[1])
             body = self.thread_text(idea) if idea else None
             if body and idea.get("thread", {}).get("status") in ("ready", "revise"):
-                idea["thread"].pop("auto", None)  # автор сам відкрив — далі як звичайний текст
+                self.held_texts().discard(idea["id"])  # автор сам відкрив — далі як звичайний текст
                 self.state["sent"][f"thread:{idea['id']}:{sha(body)}"] = self.send_thread(idea, body)
         elif action == "own":
             self.close_buttons(mid, f"✅ {stream_label(parts[2])}")
@@ -1610,7 +1623,7 @@ class Bot:
 
     def send_ready_threads(self):
         for idea in self.ideas.values():
-            if idea.get("thread", {}).get("status") != "ready" or idea["thread"].get("auto"):
+            if idea.get("thread", {}).get("status") != "ready" or idea["id"] in self.held_texts():
                 continue  # автоматично написані — лише в слот вичитки (review_texts)
             body = self.thread_text(idea)
             if body is None:
@@ -2039,6 +2052,13 @@ class Bot:
             elif name == "texts":
                 self.review_texts()
 
+    def held_texts(self) -> set:
+        """Теми, чиї автоматично замовлені тексти чекають слоту вичитки. Живе в стані диспетчера, а не
+        в ideas.json: задача «Тексти» переписує об'єкт thread і не мусить зберігати службові поля."""
+        if not isinstance(self.state.get("held_texts"), set):
+            self.state["held_texts"] = set(self.state.get("held_texts") or [])
+        return self.state["held_texts"]
+
     def auto_write_slot(self) -> None:
         """Раз на слот AUTO_WRITE_HOURS замовляє наступні тексти (після вичитки, якщо це 12:00)."""
         local = datetime.now(KYIV)
@@ -2055,7 +2075,7 @@ class Bot:
 
     def review_texts(self) -> None:
         """Слот вичитки: надсилає тексти, написані автоматично з минулого слоту."""
-        ready = [i for i in self.ideas.values() if not i.get("test") and i.get("thread", {}).get("auto")
+        ready = [i for i in self.ideas.values() if not i.get("test") and i["id"] in self.held_texts()
                  and i.get("thread", {}).get("status") == "ready" and self.thread_text(i) is not None]
         if not ready:
             return
@@ -2066,7 +2086,7 @@ class Bot:
                   + (f"\n✍️ Ще без тексту: {waiting} — пишуться кожні 3 години, прийдуть у наступну вичитку."
                      if waiting else ""))
         for idea in ready:
-            idea["thread"].pop("auto", None)
+            self.held_texts().discard(idea["id"])
         self.send_ready_threads()
 
     def auto_write(self) -> None:
@@ -2092,7 +2112,7 @@ class Bot:
             return
         for idea in chosen:
             idea.setdefault("thread", {})["status"] = "requested"
-            idea["thread"]["auto"] = True  # готовий текст чекатиме слоту вичитки
+            self.held_texts().add(idea["id"])  # готовий текст чекатиме слоту вичитки
             history(idea, "thread requested automatically")
             self.fire.setdefault("texts", set()).add(idea["id"])
         # Без повідомлення: що пишеться — видно в дашборді, готове прийде у слот вичитки.

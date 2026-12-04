@@ -186,9 +186,9 @@ Wikimedia Commons, потім Openverse) і запиши в `images` (замін
   у Threads він не публікується).
 
 ## Після написання
-- У `data/ideas.json` для ідеї встанови `thread: {"status": "ready", "file":
-  "data/texts/<id>/thread.md"}` і додай у `history` `{"at": "<ISO-час>", "event":
-  "thread ready"}`. Інші поля не змінюй. Перевір валідність JSON.
+- У `data/ideas.json` для ідеї в об'єкті `thread` зміни лише `"status": "ready"` і `"file":
+  "data/texts/<id>/thread.md"` (інші поля `thread`, якщо є, лиши як були) і додай у `history`
+  `{"at": "<ISO-час>", "event": "thread ready"}`. Інші поля не змінюй. Перевір валідність JSON.
 - Коміт `texts: <id>, …` і `git push origin main`. Якщо push не вдався —
   `git pull --rebase` і повтори.
 
