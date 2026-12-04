@@ -12981,7 +12981,7 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "approved",
+        "status": "scheduled",
         "file": "data/texts/2026-10-24-01/thread.md",
         "approved_sha": "2461b8436971f1e1"
       },
@@ -13032,6 +13032,14 @@
         {
           "at": "2026-12-04T07:14:47+00:00",
           "event": "thread text approved in telegram"
+        },
+        {
+          "at": "2026-12-04T08:05:31+00:00",
+          "event": "thread approved for Threads, awaiting time"
+        },
+        {
+          "at": "2026-12-04T08:05:32+00:00",
+          "event": "thread auto-scheduled: 2026-12-06T13:36:00+02:00"
         }
       ]
     },
