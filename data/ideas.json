@@ -13449,7 +13449,7 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "none",
+        "status": "requested",
         "file": null
       },
       "script": {
@@ -13469,6 +13469,10 @@
         {
           "at": "2026-10-24T05:37:21+00:00",
           "event": "idea approved in telegram"
+        },
+        {
+          "at": "2026-12-04T16:05:31+00:00",
+          "event": "thread requested automatically"
         }
       ]
     },
@@ -13715,7 +13719,7 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "none",
+        "status": "requested",
         "file": null
       },
       "script": {
@@ -13735,6 +13739,10 @@
         {
           "at": "2026-10-24T06:57:55+00:00",
           "event": "idea approved in telegram"
+        },
+        {
+          "at": "2026-12-04T16:05:31+00:00",
+          "event": "thread requested automatically"
         }
       ]
     },
@@ -16918,7 +16926,7 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "none",
+        "status": "requested",
         "file": null
       },
       "script": {
@@ -16938,6 +16946,10 @@
         {
           "at": "2026-11-10T09:34:57+00:00",
           "event": "idea approved in telegram"
+        },
+        {
+          "at": "2026-12-04T16:05:31+00:00",
+          "event": "thread requested automatically"
         }
       ]
     },
@@ -17211,7 +17223,7 @@
       },
       "status": "approved",
       "thread": {
-        "status": "none",
+        "status": "requested",
         "file": null
       },
       "script": {
@@ -17231,6 +17243,10 @@
         {
           "at": "2026-11-18T18:14:28+00:00",
           "event": "idea approved in telegram"
+        },
+        {
+          "at": "2026-12-04T16:05:31+00:00",
+          "event": "thread requested automatically"
         }
       ]
     },
@@ -17932,7 +17948,7 @@
       ],
       "status": "approved",
       "thread": {
-        "status": "none",
+        "status": "requested",
         "file": null
       },
       "script": {
@@ -17952,6 +17968,10 @@
         {
           "at": "2026-11-25T07:32:25+00:00",
           "event": "idea approved in telegram"
+        },
+        {
+          "at": "2026-12-04T16:05:31+00:00",
+          "event": "thread requested automatically"
         }
       ]
     },
