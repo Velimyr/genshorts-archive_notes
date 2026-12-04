@@ -18360,8 +18360,8 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "requested",
-        "file": null
+        "status": "ready",
+        "file": "data/texts/2026-12-04-a01/thread.md"
       },
       "script": {
         "status": "none",
@@ -18376,8 +18376,19 @@
         {
           "at": "2026-12-04T14:09:18+00:00",
           "event": "author topic from telegram; thread requested"
+        },
+        {
+          "at": "2026-12-04T14:30:00+00:00",
+          "event": "thread ready"
         }
-      ]
+      ],
+      "meme": {
+        "template": "custom",
+        "name": "Bad Joke Trex (стендап-динозавр)",
+        "background": "https://i.imgflip.com/2636vu.jpg",
+        "page": "https://imgflip.com/memegenerator/131158938/stand-up-dinosaur",
+        "lines": 2
+      }
     }
   ]
 }
