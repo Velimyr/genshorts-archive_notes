@@ -18347,6 +18347,37 @@
           "event": "idea rejected in telegram"
         }
       ]
+    },
+    {
+      "id": "2026-12-04-a01",
+      "proposed_at": "2026-12-04",
+      "stream": "meme",
+      "origin": "author",
+      "title": "Мем з картинкою де динозаври читають стендап: Які казки генеалог читає своїм ді…",
+      "summary": "Мем з картинкою де динозаври читають стендап: Які казки генеалог читає своїм дітям наніч? Ревізькі!",
+      "why_now": "",
+      "sources": [],
+      "images": [],
+      "status": "approved",
+      "thread": {
+        "status": "requested",
+        "file": null
+      },
+      "script": {
+        "status": "none",
+        "file": null
+      },
+      "video": {
+        "status": "none",
+        "telegram_message_id": null
+      },
+      "revisions": [],
+      "history": [
+        {
+          "at": "2026-12-04T14:09:18+00:00",
+          "event": "author topic from telegram; thread requested"
+        }
+      ]
     }
   ]
 }
