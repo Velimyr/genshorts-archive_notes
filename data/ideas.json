@@ -13023,6 +13023,10 @@
         {
           "at": "2026-12-04T07:10:34+00:00",
           "event": "thread ready"
+        },
+        {
+          "at": "2026-12-04T07:13:03+00:00",
+          "event": "thread edited in telegram (1 fragment(s))"
         }
       ]
     },
