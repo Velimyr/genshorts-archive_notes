@@ -8157,8 +8157,9 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "none",
-        "file": null
+        "status": "requested",
+        "file": null,
+        "auto": true
       },
       "script": {
         "status": "none",
@@ -8177,6 +8178,10 @@
         {
           "at": "2026-10-15T06:31:58+00:00",
           "event": "idea approved in telegram"
+        },
+        {
+          "at": "2026-12-04T10:38:28+00:00",
+          "event": "thread requested automatically"
         }
       ]
     },
@@ -13355,8 +13360,9 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "none",
-        "file": null
+        "status": "requested",
+        "file": null,
+        "auto": true
       },
       "script": {
         "status": "none",
@@ -13375,6 +13381,10 @@
         {
           "at": "2026-10-24T05:36:57+00:00",
           "event": "idea approved in telegram"
+        },
+        {
+          "at": "2026-12-04T10:38:28+00:00",
+          "event": "thread requested automatically"
         }
       ]
     },
@@ -15630,8 +15640,9 @@
       ],
       "status": "approved",
       "thread": {
-        "status": "none",
-        "file": null
+        "status": "requested",
+        "file": null,
+        "auto": true
       },
       "script": {
         "status": "none",
@@ -15650,6 +15661,10 @@
         {
           "at": "2026-11-10T07:38:25+00:00",
           "event": "idea approved in telegram"
+        },
+        {
+          "at": "2026-12-04T10:38:28+00:00",
+          "event": "thread requested automatically"
         }
       ]
     },
@@ -16742,8 +16757,9 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "none",
-        "file": null
+        "status": "requested",
+        "file": null,
+        "auto": true
       },
       "script": {
         "status": "none",
@@ -16762,6 +16778,10 @@
         {
           "at": "2026-11-10T09:34:04+00:00",
           "event": "idea approved in telegram"
+        },
+        {
+          "at": "2026-12-04T10:38:28+00:00",
+          "event": "thread requested automatically"
         }
       ]
     },
@@ -17052,8 +17072,9 @@
       },
       "status": "approved",
       "thread": {
-        "status": "none",
-        "file": null
+        "status": "requested",
+        "file": null,
+        "auto": true
       },
       "script": {
         "status": "none",
@@ -17072,6 +17093,10 @@
         {
           "at": "2026-11-18T18:14:07+00:00",
           "event": "idea approved in telegram"
+        },
+        {
+          "at": "2026-12-04T10:38:28+00:00",
+          "event": "thread requested automatically"
         }
       ]
     },
