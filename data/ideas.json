@@ -16473,9 +16473,9 @@
           "license": "CC BY 2.0"
         }
       ],
-      "status": "approved",
+      "status": "cancelled",
       "thread": {
-        "status": "ready",
+        "status": "cancelled",
         "file": "data/texts/2026-11-10-21/thread.md"
       },
       "script": {
@@ -16503,6 +16503,10 @@
         {
           "at": "2026-12-04T10:04:47+00:00",
           "event": "thread ready"
+        },
+        {
+          "at": "2026-12-04T10:30:21+00:00",
+          "event": "cancelled by author in telegram"
         }
       ]
     },
