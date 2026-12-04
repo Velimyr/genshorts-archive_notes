@@ -18324,8 +18324,8 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "requested",
-        "file": null
+        "status": "ready",
+        "file": "data/texts/2026-11-25-08/thread.md"
       },
       "script": {
         "status": "none",
@@ -18348,6 +18348,10 @@
         {
           "at": "2026-12-04T22:05:33+00:00",
           "event": "thread requested automatically"
+        },
+        {
+          "at": "2026-12-04T22:07:12+00:00",
+          "event": "thread ready"
         }
       ]
     },
