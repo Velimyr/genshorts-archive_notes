@@ -12981,7 +12981,7 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "ready",
+        "status": "revise",
         "file": "data/texts/2026-10-24-01/thread.md"
       },
       "script": {
@@ -12992,7 +12992,13 @@
         "status": "none",
         "telegram_message_id": null
       },
-      "revisions": [],
+      "revisions": [
+        {
+          "kind": "thread",
+          "text": "Менше обірваних фраз більше пояснень",
+          "at": "2026-12-04T07:10:00+00:00"
+        }
+      ],
       "history": [
         {
           "at": "2026-10-24T06:00:00+00:00",
@@ -13009,6 +13015,10 @@
         {
           "at": "2026-12-04T07:08:48+00:00",
           "event": "thread ready"
+        },
+        {
+          "at": "2026-12-04T07:10:00+00:00",
+          "event": "thread revision requested"
         }
       ]
     },
