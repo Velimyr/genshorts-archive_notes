@@ -18360,7 +18360,7 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "ready",
+        "status": "revise",
         "file": "data/texts/2026-12-04-a01/thread.md"
       },
       "script": {
@@ -18371,7 +18371,13 @@
         "status": "none",
         "telegram_message_id": null
       },
-      "revisions": [],
+      "revisions": [
+        {
+          "kind": "thread",
+          "text": "Підпис зміни не смішно геть",
+          "at": "2026-12-04T14:12:36+00:00"
+        }
+      ],
       "history": [
         {
           "at": "2026-12-04T14:09:18+00:00",
@@ -18380,6 +18386,10 @@
         {
           "at": "2026-12-04T14:30:00+00:00",
           "event": "thread ready"
+        },
+        {
+          "at": "2026-12-04T14:12:36+00:00",
+          "event": "thread revision requested"
         }
       ],
       "meme": {
