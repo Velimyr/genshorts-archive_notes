@@ -18360,8 +18360,9 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "ready",
-        "file": "data/texts/2026-12-04-a01/thread.md"
+        "status": "approved",
+        "file": "data/texts/2026-12-04-a01/thread.md",
+        "approved_sha": "e96a003cf94b5cb4"
       },
       "script": {
         "status": "none",
@@ -18394,6 +18395,10 @@
         {
           "at": "2026-12-04T14:20:00+00:00",
           "event": "thread ready"
+        },
+        {
+          "at": "2026-12-04T14:14:07+00:00",
+          "event": "thread text approved in telegram"
         }
       ],
       "meme": {
