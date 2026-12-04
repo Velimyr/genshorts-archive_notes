@@ -10043,8 +10043,8 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "requested",
-        "file": null
+        "status": "ready",
+        "file": "data/texts/2026-10-17-14/thread.md"
       },
       "script": {
         "status": "none",
@@ -10067,6 +10067,10 @@
         {
           "at": "2026-12-04T10:00:24+00:00",
           "event": "thread requested automatically (daily)"
+        },
+        {
+          "at": "2026-12-04T10:04:47+00:00",
+          "event": "thread ready"
         }
       ]
     },
@@ -15241,8 +15245,8 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "requested",
-        "file": null
+        "status": "ready",
+        "file": "data/texts/2026-11-10-01/thread.md"
       },
       "script": {
         "status": "none",
@@ -15265,6 +15269,10 @@
         {
           "at": "2026-12-04T10:00:24+00:00",
           "event": "thread requested automatically (daily)"
+        },
+        {
+          "at": "2026-12-04T10:04:47+00:00",
+          "event": "thread ready"
         }
       ]
     },
@@ -16441,8 +16449,8 @@
       ],
       "status": "approved",
       "thread": {
-        "status": "requested",
-        "file": null
+        "status": "ready",
+        "file": "data/texts/2026-11-10-21/thread.md"
       },
       "script": {
         "status": "none",
@@ -16465,6 +16473,10 @@
         {
           "at": "2026-12-04T10:00:24+00:00",
           "event": "thread requested automatically (daily)"
+        },
+        {
+          "at": "2026-12-04T10:04:47+00:00",
+          "event": "thread ready"
         }
       ]
     },
@@ -16956,8 +16968,8 @@
       },
       "status": "approved",
       "thread": {
-        "status": "requested",
-        "file": null
+        "status": "ready",
+        "file": "data/texts/2026-11-18-03/thread.md"
       },
       "script": {
         "status": "none",
@@ -16980,6 +16992,10 @@
         {
           "at": "2026-12-04T10:00:24+00:00",
           "event": "thread requested automatically (daily)"
+        },
+        {
+          "at": "2026-12-04T10:04:47+00:00",
+          "event": "thread ready"
         }
       ]
     },
