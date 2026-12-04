@@ -12981,8 +12981,8 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "requested",
-        "file": null
+        "status": "ready",
+        "file": "data/texts/2026-10-24-01/thread.md"
       },
       "script": {
         "status": "none",
@@ -13005,6 +13005,10 @@
         {
           "at": "2026-12-04T07:08:17+00:00",
           "event": "thread requested in telegram"
+        },
+        {
+          "at": "2026-12-04T07:08:48+00:00",
+          "event": "thread ready"
         }
       ]
     },
