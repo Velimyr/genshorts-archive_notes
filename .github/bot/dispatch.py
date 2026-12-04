@@ -103,7 +103,11 @@ HELP = ("Кнопки внизу: 💡 Ідеї — нові ідеї, ✍️ Т
 # його наприкінці кожного запуску, якщо дані змінилися, або щонайменше раз на DASH_REFRESH.
 DASH_DAYS = 7  # скільки днів розкладу показувати
 DASH_REFRESH = timedelta(hours=3)
-ASK_AT = {"ideas": 9, "texts": 12}  # година за Києвом
+ASK_AT = {"ideas": 9, "texts": 12}  # година за Києвом; о 12:00 — автоматичне написання текстів
+# Щодня о 12:00 диспетчер сам замовляє тексти для погоджених тем без тексту (найстаріші, по черзі
+# з різних потоків) — одним запуском задачі «Тексти». Автор лише вичитує, править і погоджує.
+AUTO_WRITE_BATCH = 5  # скільки текстів замовляти за день
+AUTO_WRITE_BACKLOG = 8  # не більше стількох текстів одночасно пишеться чи чекає вичитки
 SLOT_GAP = timedelta(hours=4)  # мінімальний проміжок між публікаціями бота
 DAILY_LIMIT = 1  # тредів бота на день (автор: одна публікація щодня)
 ALTERNATION_HORIZON = timedelta(days=3)  # скільки шукати слот із чергуванням, перш ніж поступитися
@@ -2020,7 +2024,37 @@ class Bot:
             if name == "ideas":
                 self.ask_ideas()
             elif name == "texts":
-                self.menu_texts(quiet=True)
+                self.auto_write()
+
+    def auto_write(self) -> None:
+        """Замовляє тексти для погоджених тем без тексту: найстаріші, по черзі з різних потоків,
+        не більше AUTO_WRITE_BATCH і так, щоб на вичитці було не більше AUTO_WRITE_BACKLOG."""
+        backlog = sum(1 for i in self.ideas.values() if not i.get("test") and i.get("status") == "approved"
+                      and i.get("thread", {}).get("status") in ("requested", "revise", "ready"))
+        room = min(AUTO_WRITE_BATCH, AUTO_WRITE_BACKLOG - backlog)
+        groups = [sorted(ideas, key=lambda i: (i.get("proposed_at", ""), i["id"])) for _, ideas in
+                  self.grouped(lambda i: i.get("status") == "approved"
+                               and i.get("thread", {}).get("status", "none") == "none")]
+        if groups:  # щодня починати з іншого потоку, щоб жоден не чекав постійно
+            shift = datetime.now(KYIV).date().toordinal() % len(groups)
+            groups = groups[shift:] + groups[:shift]
+        chosen = []
+        while room > 0 and any(groups):
+            for group in groups:  # по одній темі з кожного потоку по колу
+                if group and room > 0:
+                    chosen.append(group.pop(0))
+                    room -= 1
+        if not chosen:
+            return
+        for idea in chosen:
+            idea.setdefault("thread", {})["status"] = "requested"
+            history(idea, "thread requested automatically (daily)")
+            self.fire.setdefault("texts", set()).add(idea["id"])
+        left = sum(len(g) for g in groups)
+        self.send(f"✍️ Пишу тексти ({len(chosen)}) — надішлю на вичитку, щойно будуть готові:\n"
+                  + "\n".join(f"{stream_label(i.get('stream'))} · {i['title']}" for i in chosen)
+                  + (f"\n\nЩе без тексту: {left}. Наступні — завтра о {ASK_AT['texts']}:00; "
+                     "одразу — кнопкою ✍️ Тексти." if left else ""))
 
     # ------------------------------------------------------------ дашборд
 
