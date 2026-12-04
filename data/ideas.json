@@ -8157,9 +8157,8 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "requested",
-        "file": null,
-        "auto": true
+        "status": "ready",
+        "file": "data/texts/2026-10-15-15/thread.md"
       },
       "script": {
         "status": "none",
@@ -8182,6 +8181,10 @@
         {
           "at": "2026-12-04T10:38:28+00:00",
           "event": "thread requested automatically"
+        },
+        {
+          "at": "2026-12-04T10:44:13+00:00",
+          "event": "thread ready"
         }
       ]
     },
@@ -13360,9 +13363,8 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "requested",
-        "file": null,
-        "auto": true
+        "status": "ready",
+        "file": "data/texts/2026-10-24-08/thread.md"
       },
       "script": {
         "status": "none",
@@ -13385,6 +13387,10 @@
         {
           "at": "2026-12-04T10:38:28+00:00",
           "event": "thread requested automatically"
+        },
+        {
+          "at": "2026-12-04T10:44:13+00:00",
+          "event": "thread ready"
         }
       ]
     },
@@ -15640,9 +15646,8 @@
       ],
       "status": "approved",
       "thread": {
-        "status": "requested",
-        "file": null,
-        "auto": true
+        "status": "ready",
+        "file": "data/texts/2026-11-10-07/thread.md"
       },
       "script": {
         "status": "none",
@@ -15665,6 +15670,10 @@
         {
           "at": "2026-12-04T10:38:28+00:00",
           "event": "thread requested automatically"
+        },
+        {
+          "at": "2026-12-04T10:44:13+00:00",
+          "event": "thread ready"
         }
       ]
     },
@@ -16757,9 +16766,8 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "requested",
-        "file": null,
-        "auto": true
+        "status": "ready",
+        "file": "data/texts/2026-11-10-27/thread.md"
       },
       "script": {
         "status": "none",
@@ -16782,6 +16790,10 @@
         {
           "at": "2026-12-04T10:38:28+00:00",
           "event": "thread requested automatically"
+        },
+        {
+          "at": "2026-12-04T10:44:13+00:00",
+          "event": "thread ready"
         }
       ]
     },
@@ -17072,9 +17084,8 @@
       },
       "status": "approved",
       "thread": {
-        "status": "requested",
-        "file": null,
-        "auto": true
+        "status": "ready",
+        "file": "data/texts/2026-11-18-04/thread.md"
       },
       "script": {
         "status": "none",
@@ -17097,6 +17108,10 @@
         {
           "at": "2026-12-04T10:38:28+00:00",
           "event": "thread requested automatically"
+        },
+        {
+          "at": "2026-12-04T10:44:13+00:00",
+          "event": "thread ready"
         }
       ]
     },
