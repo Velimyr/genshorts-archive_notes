@@ -103,9 +103,10 @@ HELP = ("Кнопки внизу: 💡 Ідеї — нові ідеї, ✍️ Т
 # його наприкінці кожного запуску, якщо дані змінилися, або щонайменше раз на DASH_REFRESH.
 DASH_DAYS = 7  # скільки днів розкладу показувати
 DASH_REFRESH = timedelta(hours=3)
-ASK_AT = {"ideas": 9, "texts": 12}  # година за Києвом; о 12:00 — автоматичне написання текстів
-# Щодня о 12:00 диспетчер сам замовляє тексти для погоджених тем без тексту (найстаріші, по черзі
-# з різних потоків) — одним запуском задачі «Тексти». Автор лише вичитує, править і погоджує.
+ASK_AT = {"ideas": 9, "texts": 12}  # година за Києвом; о 12:00 — вичитка текстів
+# Щодня о 12:00 — слот вичитки: диспетчер надсилає тексти, які задача «Тексти» написала автоматично
+# з минулого слоту (до того вони не надсилаються — thread.auto), і одразу замовляє наступні для
+# погоджених тем без тексту (найстаріші, по черзі з різних потоків) одним запуском задачі.
 AUTO_WRITE_BATCH = 5  # скільки текстів замовляти за день
 AUTO_WRITE_BACKLOG = 8  # не більше стількох текстів одночасно пишеться чи чекає вичитки
 SLOT_GAP = timedelta(hours=4)  # мінімальний проміжок між публікаціями бота
@@ -839,6 +840,7 @@ class Bot:
                     pass
         self.state["approved_threads"].pop(idea["id"], None)
         thread.pop("approved_sha", None)
+        thread.pop("auto", None)  # переписаний під новий формат — одразу автору
         thread["status"] = "revise"
         idea.setdefault("revisions", []).append({
             "kind": "format", "at": now(),
@@ -1461,7 +1463,8 @@ class Bot:
             idea = self.ideas.get(parts[1])
             body = self.thread_text(idea) if idea else None
             if body and idea.get("thread", {}).get("status") in ("ready", "revise"):
-                self.send_thread(idea, body)
+                idea["thread"].pop("auto", None)  # автор сам відкрив — далі як звичайний текст
+                self.state["sent"][f"thread:{idea['id']}:{sha(body)}"] = self.send_thread(idea, body)
         elif action == "own":
             self.close_buttons(mid, f"✅ {stream_label(parts[2])}")
             self.create_own_idea(parts[1], parts[2])
@@ -1605,8 +1608,8 @@ class Bot:
 
     def send_ready_threads(self):
         for idea in self.ideas.values():
-            if idea.get("thread", {}).get("status") != "ready":
-                continue
+            if idea.get("thread", {}).get("status") != "ready" or idea["thread"].get("auto"):
+                continue  # автоматично написані — лише в слот вичитки (review_texts)
             body = self.thread_text(idea)
             if body is None:
                 continue
@@ -2024,7 +2027,20 @@ class Bot:
             if name == "ideas":
                 self.ask_ideas()
             elif name == "texts":
+                self.review_texts()
                 self.auto_write()
+
+    def review_texts(self) -> None:
+        """Слот вичитки: надсилає тексти, написані автоматично з минулого слоту."""
+        ready = [i for i in self.ideas.values() if not i.get("test") and i.get("thread", {}).get("auto")
+                 and i.get("thread", {}).get("status") == "ready" and self.thread_text(i) is not None]
+        if not ready:
+            return
+        self.send(f"📝 Час вичитки: {len(ready)} {'текст' if len(ready) == 1 else 'тексти' if len(ready) < 5 else 'текстів'}. "
+                  "Погодьте «✅ Готово» або дайте правки відповіддю.")
+        for idea in ready:
+            idea["thread"].pop("auto", None)
+        self.send_ready_threads()
 
     def auto_write(self) -> None:
         """Замовляє тексти для погоджених тем без тексту: найстаріші, по черзі з різних потоків,
@@ -2048,13 +2064,13 @@ class Bot:
             return
         for idea in chosen:
             idea.setdefault("thread", {})["status"] = "requested"
+            idea["thread"]["auto"] = True  # готовий текст чекатиме слоту вичитки
             history(idea, "thread requested automatically (daily)")
             self.fire.setdefault("texts", set()).add(idea["id"])
         left = sum(len(g) for g in groups)
-        self.send(f"✍️ Пишу тексти ({len(chosen)}) — надішлю на вичитку, щойно будуть готові:\n"
+        self.send(f"✍️ Замовив тексти ({len(chosen)}) — покажу на вичитку завтра о {ASK_AT['texts']}:00:\n"
                   + "\n".join(f"{stream_label(i.get('stream'))} · {i['title']}" for i in chosen)
-                  + (f"\n\nЩе без тексту: {left}. Наступні — завтра о {ASK_AT['texts']}:00; "
-                     "одразу — кнопкою ✍️ Тексти." if left else ""))
+                  + (f"\n\nЩе без тексту: {left}. Потрібен раніше — кнопка ✍️ Тексти." if left else ""))
 
     # ------------------------------------------------------------ дашборд
 
