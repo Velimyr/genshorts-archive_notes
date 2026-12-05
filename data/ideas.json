@@ -18366,7 +18366,26 @@
       "sources": [
         "https://uk.wikipedia.org/wiki/Українці_в_Бразилії"
       ],
-      "images": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/45_-_Igreja_do_clero_ruteno_em_Prudent%C3%B3polis.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:45_-_Igreja_do_clero_ruteno_em_Prudent%C3%B3polis.jpg",
+          "credit": "Thomaz Luiz Reis / Wikimedia Commons, Public domain",
+          "license": "Public domain"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Casa_t%C3%ADpica_de_imigrantes_da_Ucr%C3%A2nia_no_Brasil.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Casa_t%C3%ADpica_de_imigrantes_da_Ucr%C3%A2nia_no_Brasil.jpg",
+          "credit": "Marcus M Bezerra / Wikimedia Commons, Public domain",
+          "license": "Public domain"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Catedral_ucraniana_de_Prudent%C3%B3polis.jpg/1280px-Catedral_ucraniana_de_Prudent%C3%B3polis.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Catedral_ucraniana_de_Prudent%C3%B3polis.jpg",
+          "credit": "GLandovsky / Wikimedia Commons, CC0",
+          "license": "CC0"
+        }
+      ],
       "status": "approved",
       "thread": {
         "status": "approved",
@@ -18406,9 +18425,13 @@
         {
           "at": "2026-12-05T07:29:19+00:00",
           "event": "photo search requested in telegram"
+        },
+        {
+          "at": "2026-12-05T07:30:18+00:00",
+          "event": "photos found"
         }
       ],
-      "photo_request": true,
+      "photo_request": false,
       "photo_error": "",
       "photo_keywords": "",
       "photo_requested_at": "2026-12-05T07:29:19+00:00"
