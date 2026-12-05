@@ -21,7 +21,7 @@
 5. Дашборд: закріплене rich-повідомлення (конвеєр, розклад на 7 днів, стан системи);
    редагується наприкінці запуску, лише якщо зміст змінився (або раз на 3 години).
 
-Команди: /ideas, /proposed, /texts, /publish, /queue, /tgqueue, /published, /dashboard.
+Команди: /ideas, /proposed, /review, /texts, /publish, /queue, /tgqueue, /published, /dashboard.
 Режим `--fire` (окремий крок workflow після пушу) запускає хмарні задачі, щоб вони
 бачили вже збережені в репозиторії запити.
 """
@@ -104,8 +104,8 @@ HELP = ("Кнопки внизу: 💡 Ідеї — нові ідеї, ✍️ Т
 DASH_DAYS = 7  # скільки днів розкладу показувати
 DASH_REFRESH = timedelta(hours=3)
 ASK_AT = {"ideas": 9, "texts": 12}  # година за Києвом; о 12:00 — вичитка текстів
-# Щодня о 12:00 — слот вичитки: диспетчер надсилає тексти, які задача «Тексти» написала автоматично
-# з минулого слоту (до того вони не надсилаються — thread.auto). Замовляє такі тексти кожні 3 години
+# Щодня о 12:00 — слот вичитки: диспетчер надсилає список текстів на погодження з кнопками (самі тексти —
+# лише на натискання; одразу приходить тільки те, що автор щойно замовив сам). Замовляє тексти кожні 3 години
 # (AUTO_WRITE_HOURS) для погоджених тем без тексту — найстаріші, по черзі з різних потоків,
 # одним запуском задачі, і лише коли попередній запуск уже дописав свої тексти.
 AUTO_WRITE_HOURS = (0, 3, 6, 9, 12, 15, 18, 21)  # за Києвом
@@ -154,7 +154,7 @@ def load_json(path: Path, default):
 
 def save_json(path: Path, data) -> None:
     path.parent.mkdir(parents=True, exist_ok=True)
-    def as_json(value):  # множини в стані (напр. held_texts) — відсортованим списком
+    def as_json(value):  # множини в стані (напр. send_now) — відсортованим списком
         if isinstance(value, set):
             return sorted(value)
         raise TypeError(f"{type(value).__name__} is not JSON serializable")
@@ -855,7 +855,7 @@ class Bot:
                     pass
         self.state["approved_threads"].pop(idea["id"], None)
         thread.pop("approved_sha", None)
-        self.held_texts().discard(idea["id"])  # переписаний під новий формат — одразу автору
+        self.send_now().add(idea["id"])  # переписаний під новий формат — одразу автору
         thread["status"] = "revise"
         idea.setdefault("revisions", []).append({
             "kind": "format", "at": now(),
@@ -1082,6 +1082,7 @@ class Bot:
         }
         self.ideas_doc["ideas"].append(idea)
         self.ideas[idea["id"]] = idea
+        self.send_now().add(idea["id"])
         self.fire.setdefault("texts", set()).add(idea["id"])
         self.send(f"✍️ Пишу тред ({stream_label(stream)}): «{idea['title']}». Надішлю, щойно буде готовий.")
 
@@ -1286,6 +1287,8 @@ class Bot:
                 self.menu_publish()
             elif parts[1] == "proposed":
                 self.show_proposed()
+            elif parts[1] == "review":
+                self.review_texts(quiet=False)
             elif parts[1] in ("queue", "tgqueue"):
                 self.show_queue("tg" if parts[1] == "tgqueue" else "threads")
         elif action == "idea":
@@ -1300,6 +1303,7 @@ class Bot:
             if idea and idea.get("thread", {}).get("status", "none") == "none":
                 idea.setdefault("thread", {})["status"] = "requested"
                 history(idea, "thread requested in telegram")
+                self.send_now().add(idea["id"])
                 self.fire.setdefault("texts", set()).add(idea["id"])
                 self.send(f"✍️ Пишу тред ({stream_label(idea.get('stream'))}): «{idea['title']}». Надішлю, щойно буде готовий.")
         elif action in ("done", "thread"):
@@ -1479,7 +1483,10 @@ class Bot:
             idea = self.ideas.get(parts[1])
             body = self.thread_text(idea) if idea else None
             if body and idea.get("thread", {}).get("status") in ("ready", "revise"):
-                self.held_texts().discard(idea["id"])  # автор сам відкрив — далі як звичайний текст
+                self.state["sent"][f"thread:{idea['id']}:{sha(body)}"] = self.send_thread(idea, body)
+        elif action == "showall":
+            for idea in self.awaiting_review():
+                body = self.thread_text(idea)
                 self.state["sent"][f"thread:{idea['id']}:{sha(body)}"] = self.send_thread(idea, body)
         elif action == "own":
             self.close_buttons(mid, f"✅ {stream_label(parts[2])}")
@@ -1536,6 +1543,8 @@ class Bot:
             return self.show_published()
         if command == "/proposed":
             return self.show_proposed()
+        if command == "/review":
+            return self.review_texts(quiet=False)
         if command == "/dashboard":
             return self.refresh_dashboard(repost=True)
         if command in ("/start", "/help"):
@@ -1581,6 +1590,7 @@ class Bot:
             idea.setdefault("revisions", []).append({"kind": "thread", "text": text, "at": now()})
             idea["thread"]["status"] = "revise"
             history(idea, "thread revision requested")
+            self.send_now().add(idea["id"])
             self.fire.setdefault("texts", set()).add(idea["id"])
             self.send("✏️ Правки прийнято, нова версія прийде сюди.", reply_to=msg["message_id"])
 
@@ -1608,6 +1618,7 @@ class Bot:
         idea["thread"]["status"] = "ready"
         idea["thread"].pop("approved_sha", None)
         history(idea, f"thread edited in telegram ({len(edits)} fragment(s))")
+        self.send_now().add(idea["id"])
         done = "\n".join(f"• «{old}» → «{new}»" if new else f"• «{old}» — видалено" for old, new in edits)
         self.send(f"✂️ Виправлено:\n{done}\n\nОновлений текст — нижче; погодьте його ще раз.", reply_to=reply_to)
 
@@ -1624,8 +1635,8 @@ class Bot:
 
     def send_ready_threads(self):
         for idea in self.ideas.values():
-            if idea.get("thread", {}).get("status") != "ready" or idea["id"] in self.held_texts():
-                continue  # автоматично написані — лише в слот вичитки (review_texts)
+            if idea.get("thread", {}).get("status") != "ready" or idea["id"] not in self.send_now():
+                continue  # що автор не чекає зараз — лише в списку на погодження (review_texts)
             body = self.thread_text(idea)
             if body is None:
                 continue
@@ -1634,6 +1645,7 @@ class Bot:
             if key in self.state["sent"]:
                 continue
             self.state["sent"][key] = self.send_thread(idea, body)
+            self.send_now().discard(idea["id"])
 
     def send_thread(self, idea: dict, body: str) -> int:
         marks = unverified(body)
@@ -2053,12 +2065,13 @@ class Bot:
             elif name == "texts":
                 self.review_texts()
 
-    def held_texts(self) -> set:
-        """Теми, чиї автоматично замовлені тексти чекають слоту вичитки. Живе в стані диспетчера, а не
-        в ideas.json: задача «Тексти» переписує об'єкт thread і не мусить зберігати службові поля."""
-        if not isinstance(self.state.get("held_texts"), set):
-            self.state["held_texts"] = set(self.state.get("held_texts") or [])
-        return self.state["held_texts"]
+    def send_now(self) -> set:
+        """Теми, чий наступний готовий текст автор чекає зараз (сам замовив, дав правки, змінив формат).
+        Решта готових текстів сама не надсилається — лише список на погодження (review_texts).
+        Живе в стані диспетчера: задача «Тексти» переписує об'єкт thread і службових полів не зберігає."""
+        if not isinstance(self.state.get("send_now"), set):
+            self.state["send_now"] = set(self.state.get("send_now") or [])
+        return self.state["send_now"]
 
     def auto_write_slot(self) -> None:
         """Раз на слот AUTO_WRITE_HOURS замовляє наступні тексти (після вичитки, якщо це 12:00)."""
@@ -2074,21 +2087,28 @@ class Bot:
         self.state["auto_write_slot"] = key
         self.auto_write()
 
-    def review_texts(self) -> None:
-        """Слот вичитки: надсилає тексти, написані автоматично з минулого слоту."""
-        ready = [i for i in self.ideas.values() if not i.get("test") and i["id"] in self.held_texts()
-                 and i.get("thread", {}).get("status") == "ready" and self.thread_text(i) is not None]
+    def awaiting_review(self) -> list[dict]:
+        return sorted((i for i in self.ideas.values() if not i.get("test") and i.get("status") == "approved"
+                       and i.get("thread", {}).get("status") == "ready" and self.thread_text(i) is not None),
+                      key=lambda i: (i.get("proposed_at", ""), i["id"]))
+
+    def review_texts(self, quiet: bool = True) -> None:
+        """Пропозиція погодити тексти: список готових текстів з кнопками; самі тексти — лише на натискання."""
+        ready = self.awaiting_review()
         if not ready:
+            if not quiet:
+                self.send("📝 Текстів на погодження немає.")
             return
+        icons = {s: icon for s, (icon, _) in STREAMS.items()}
         waiting = sum(1 for i in self.ideas.values() if not i.get("test") and i.get("status") == "approved"
                       and i.get("thread", {}).get("status", "none") == "none")
-        self.send(f"📝 Час вичитки: {len(ready)} {'текст' if len(ready) == 1 else 'тексти' if len(ready) < 5 else 'текстів'}. "
-                  "Погодьте «✅ Готово» або дайте правки відповіддю."
-                  + (f"\n✍️ Ще без тексту: {waiting} — пишуться кожні 3 години, прийдуть у наступну вичитку."
-                     if waiting else ""))
-        for idea in ready:
-            self.held_texts().discard(idea["id"])
-        self.send_ready_threads()
+        lines = [f"📝 На погодження: {len(ready)}. Натисніть номер — покажу текст з кнопками «✅ Готово» і правками."]
+        lines += [f"{n}. {icons.get(i.get('stream'), '•')} {i['title']}" for n, i in enumerate(ready, 1)]
+        if waiting:
+            lines.append(f"\n✍️ Ще без тексту: {waiting} — пишуться кожні 3 години.")
+        buttons = [(str(n), f"show:{i['id']}") for n, i in enumerate(ready, 1)]
+        self.send("\n".join(lines), kb(*chunks(buttons, 5), [(f"👀 Показати всі ({len(ready)})", "showall")]),
+                  {"kind": "menu"})
 
     def auto_write(self) -> None:
         """Замовляє тексти для погоджених тем без тексту: найстаріші, по черзі з різних потоків,
@@ -2113,7 +2133,6 @@ class Bot:
             return
         for idea in chosen:
             idea.setdefault("thread", {})["status"] = "requested"
-            self.held_texts().add(idea["id"])  # готовий текст чекатиме слоту вичитки
             history(idea, "thread requested automatically")
             self.fire.setdefault("texts", set()).add(idea["id"])
         # Без повідомлення: що пишеться — видно в дашборді, готове прийде у слот вичитки.
@@ -2298,6 +2317,9 @@ class Bot:
                     '<tg-button type="callback_data" data="dash:refresh">🔄 Оновити</tg-button>'
                     '<tg-button type="callback_data" data="dash:publish">📣 Публікація</tg-button>'
                     '</tg-button-row>'
+                    + (f'<tg-button-row align="center"><tg-button type="callback_data" data="dash:review">'
+                       f'📝 На погодження ({len(self.awaiting_review())})</tg-button></tg-button-row>'
+                       if self.awaiting_review() else '')
                     + (f'<tg-button-row align="center"><tg-button type="callback_data" data="dash:proposed">'
                        f'💡 Нерозглянуті ідеї ({len(self.proposed())})</tg-button></tg-button-row>'
                        if self.proposed() else '')
