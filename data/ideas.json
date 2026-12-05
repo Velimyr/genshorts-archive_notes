@@ -16905,8 +16905,9 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "ready",
-        "file": "data/texts/2026-11-10-29/thread.md"
+        "status": "approved",
+        "file": "data/texts/2026-11-10-29/thread.md",
+        "approved_sha": "91f142aad171466d"
       },
       "script": {
         "status": "none",
@@ -16933,6 +16934,10 @@
         {
           "at": "2026-12-04T13:12:21+00:00",
           "event": "thread ready"
+        },
+        {
+          "at": "2026-12-05T07:10:08+00:00",
+          "event": "thread text approved in telegram"
         }
       ]
     },
