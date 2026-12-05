@@ -15097,11 +15097,33 @@
         "https://en.wikipedia.org/wiki/Green_Ukraine",
         "https://uk.wikipedia.org/wiki/Столипінська_аграрна_реформа"
       ],
-      "images": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Gezicht_op_de_haven_van_Odessa_Odessa%2C_Le_Port._Le_Quai_Pratique_%28titel_op_object%29%2C_RP-F-F00944-4.jpg/1280px-Gezicht_op_de_haven_van_Odessa_Odessa%2C_Le_Port._Le_Quai_Pratique_%28titel_op_object%29%2C_RP-F-F00944-4.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_haven_van_Odessa_Odessa,_Le_Port._Le_Quai_Pratique_(titel_op_object),_RP-F-F00944-4.jpg",
+          "about": "Одеський порт на фото близько 1900-х — звідси пароплави везли переселенців морем на Далекий Схід.",
+          "credit": "Невідомий фотограф / Rijksmuseum, Wikimedia Commons, CC0",
+          "license": "CC0"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/DEMIDOV%281904%29_p090_VLADIVOSTOK_HARBOUR_%2814782472615%29.jpg/1280px-DEMIDOV%281904%29_p090_VLADIVOSTOK_HARBOUR_%2814782472615%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:DEMIDOV(1904)_p090_VLADIVOSTOK_HARBOUR_(14782472615).jpg",
+          "about": "Гавань Владивостока на фото з книжки 1904 року — порт, куди з 1883 року прибували пароплави з українськими переселенцями.",
+          "credit": "Elim Demidov (1904) / Internet Archive Book Images, Wikimedia Commons, Public domain",
+          "license": "Public domain"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/da/Lake_Khanka_Landsat_7_2001-09-25.jpg/1280px-Lake_Khanka_Landsat_7_2001-09-25.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Lake_Khanka_Landsat_7_2001-09-25.jpg",
+          "about": "Озеро Ханка й рівнина довкола нього із супутника — Уссурійсько-Ханківська низовина, де отримували землю переселенці.",
+          "credit": "Jesse Allen, NASA Earth Observatory / Wikimedia Commons, Public domain",
+          "license": "Public domain"
+        }
+      ],
       "status": "approved",
       "thread": {
-        "status": "requested",
-        "file": null
+        "status": "ready",
+        "file": "data/texts/2026-11-04-05/thread.md"
       },
       "script": {
         "status": "none",
@@ -15124,6 +15146,10 @@
         {
           "at": "2026-12-05T10:00:47+00:00",
           "event": "thread requested automatically"
+        },
+        {
+          "at": "2026-12-05T10:18:38+00:00",
+          "event": "thread ready"
         }
       ]
     },
@@ -17544,8 +17570,8 @@
       },
       "status": "approved",
       "thread": {
-        "status": "requested",
-        "file": null
+        "status": "ready",
+        "file": "data/texts/2026-11-18-10/thread.md"
       },
       "script": {
         "status": "none",
@@ -17568,6 +17594,10 @@
         {
           "at": "2026-12-05T10:00:47+00:00",
           "event": "thread requested automatically"
+        },
+        {
+          "at": "2026-12-05T10:18:38+00:00",
+          "event": "thread ready"
         }
       ]
     },
