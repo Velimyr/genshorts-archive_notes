@@ -18429,12 +18429,21 @@
         {
           "at": "2026-12-05T07:30:18+00:00",
           "event": "photos found"
+        },
+        {
+          "at": "2026-12-05T07:33:12+00:00",
+          "event": "photo search requested in telegram: Українські емігранти з галичини"
         }
       ],
-      "photo_request": false,
+      "photo_request": true,
       "photo_error": "",
-      "photo_keywords": "",
-      "photo_requested_at": "2026-12-05T07:29:19+00:00"
+      "photo_keywords": "Українські емігранти з галичини",
+      "photo_requested_at": "2026-12-05T07:33:12+00:00",
+      "images_excluded": [
+        "https://upload.wikimedia.org/wikipedia/commons/f/fc/45_-_Igreja_do_clero_ruteno_em_Prudent%C3%B3polis.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/c/c2/Casa_t%C3%ADpica_de_imigrantes_da_Ucr%C3%A2nia_no_Brasil.jpg",
+        "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Catedral_ucraniana_de_Prudent%C3%B3polis.jpg/1280px-Catedral_ucraniana_de_Prudent%C3%B3polis.jpg"
+      ]
     },
     {
       "id": "2026-11-25-09",
