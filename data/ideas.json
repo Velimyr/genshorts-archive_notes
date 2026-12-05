@@ -13733,6 +13733,10 @@
         {
           "at": "2026-11-16T19:30:28+00:00",
           "event": "thread auto-scheduled: 2026-12-08T16:00:00+02:00"
+        },
+        {
+          "at": "2026-12-05T20:17:33+00:00",
+          "event": "rescheduled: weekly Telegram slot moved to Wednesday: 2026-12-09T16:00:00+02:00"
         }
       ]
     },
