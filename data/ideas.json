@@ -15100,7 +15100,7 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "none",
+        "status": "requested",
         "file": null
       },
       "script": {
@@ -15120,6 +15120,10 @@
         {
           "at": "2026-11-04T10:18:53+00:00",
           "event": "idea approved in telegram"
+        },
+        {
+          "at": "2026-12-05T10:00:47+00:00",
+          "event": "thread requested automatically"
         }
       ]
     },
@@ -17540,7 +17544,7 @@
       },
       "status": "approved",
       "thread": {
-        "status": "none",
+        "status": "requested",
         "file": null
       },
       "script": {
@@ -17560,6 +17564,10 @@
         {
           "at": "2026-11-18T18:14:58+00:00",
           "event": "idea approved in telegram"
+        },
+        {
+          "at": "2026-12-05T10:00:47+00:00",
+          "event": "thread requested automatically"
         }
       ]
     },
