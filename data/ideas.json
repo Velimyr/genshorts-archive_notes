@@ -10105,6 +10105,10 @@
         {
           "at": "2026-12-05T07:58:16+00:00",
           "event": "provocation rewritten by author request (smooth rhythm, no diagnosis)"
+        },
+        {
+          "at": "2026-12-05T20:19:44+00:00",
+          "event": "rescheduled: Threads weekly on Wednesday: 2026-12-23T12:16:00+02:00"
         }
       ]
     },
@@ -13086,6 +13090,10 @@
         {
           "at": "2026-12-05T07:58:16+00:00",
           "event": "provocation rewritten by author request (smooth rhythm, no diagnosis)"
+        },
+        {
+          "at": "2026-12-05T20:19:44+00:00",
+          "event": "rescheduled: Threads weekly on Wednesday: 2026-12-09T12:07:00+02:00"
         }
       ]
     },
@@ -13733,10 +13741,6 @@
         {
           "at": "2026-11-16T19:30:28+00:00",
           "event": "thread auto-scheduled: 2026-12-08T16:00:00+02:00"
-        },
-        {
-          "at": "2026-12-05T20:17:33+00:00",
-          "event": "rescheduled: weekly Telegram slot moved to Wednesday: 2026-12-09T16:00:00+02:00"
         }
       ]
     },
@@ -15426,6 +15430,10 @@
         {
           "at": "2026-12-04T10:23:14+00:00",
           "event": "thread auto-scheduled: 2026-12-07T10:25:00+02:00"
+        },
+        {
+          "at": "2026-12-05T20:19:44+00:00",
+          "event": "rescheduled: Threads weekly on Wednesday: 2026-12-16T10:31:00+02:00"
         }
       ]
     },
@@ -17036,6 +17044,10 @@
         {
           "at": "2026-12-05T07:16:49+00:00",
           "event": "thread auto-scheduled: 2026-12-09T12:05:00+02:00"
+        },
+        {
+          "at": "2026-12-05T20:19:44+00:00",
+          "event": "rescheduled: Threads weekly on Wednesday: 2026-12-30T09:49:00+02:00"
         }
       ],
       "images_excluded": [],
@@ -18514,6 +18526,10 @@
         {
           "at": "2026-12-05T07:47:30+00:00",
           "event": "thread approved for Threads, awaiting time"
+        },
+        {
+          "at": "2026-12-05T20:19:44+00:00",
+          "event": "rescheduled: Threads weekly on Wednesday: 2027-01-06T10:53:00+02:00"
         }
       ],
       "photo_request": false,

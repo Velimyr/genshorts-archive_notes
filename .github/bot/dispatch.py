@@ -112,7 +112,8 @@ AUTO_WRITE_HOURS = (0, 3, 6, 9, 12, 15, 18, 21)  # за Києвом
 AUTO_WRITE_BATCH = 5  # скільки текстів замовляти за раз
 AUTO_WRITE_BACKLOG = 25  # не більше стількох текстів одночасно пишеться чи чекає вичитки
 SLOT_GAP = timedelta(hours=4)  # мінімальний проміжок між публікаціями бота
-DAILY_LIMIT = 1  # тредів бота на день (автор: одна публікація щодня)
+DAILY_LIMIT = 1  # тредів бота на день
+THREADS_WEEKDAYS = (2,)  # дні публікацій у Threads (0 — пн): автор — раз на тиждень, у середу
 ALTERNATION_HORIZON = timedelta(days=3)  # скільки шукати слот із чергуванням, перш ніж поступитися
 REMIND_BEFORE = timedelta(hours=1)  # нагадування, якщо на рекомендований час нічого не заплановано
 WEEKDAYS = ["Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Нд"]
@@ -129,16 +130,16 @@ STREAMS = {
 # memegen.link за адресою — її ж забирає Threads. У розклад меми не потрапляють: лише вручну.
 MEMEGEN = "https://api.memegen.link"
 MEME_FONT = "notosans"  # шрифт memegen з кирилицею
-# Telegram-дописи: окрема черга, раз на тиждень. Щосереди о 16:00 — у тестовий канал (TG_CHANNEL_ID),
+# Telegram-дописи: окрема черга. Щовівторка о 16:00 — у тестовий канал (TG_CHANNEL_ID),
 # потім той самий допис — в основний у випадковий час 17:00–19:00. Опубліковано = вийшов в основному.
 TG_CHANNEL_ID = os.environ.get("TG_CHANNEL_ID", "").strip()
 TG_MAIN_CHANNEL_ID = os.environ.get("TG_MAIN_CHANNEL_ID", "").strip() or "@archivist_notes"
 # Окремий бот автора, який уже є адміністратором обох каналів; без нього — бот пайплайна.
 TG_POSTER_TOKEN = os.environ.get("TG_POSTER_TOKEN", "").strip()
-TG_SLOT = (2, 16, 0)  # середа, 16:00 за Києвом — тестовий канал (один слот на тиждень)
+TG_SLOT = (1, 16, 0)  # вівторок, 16:00 за Києвом — тестовий канал
 TG_MAIN_WINDOW = ((17, 0), (19, 0))  # основний канал — випадковий час у цьому вікні
 TG_POST_LIMIT = 4096
-# Рубрика щотижневих дописів: перший рядок кожного допису (клікабельний хештег у каналі).
+# Рубрика вівторкових дописів: перший рядок кожного допису (клікабельний хештег у каналі).
 TG_RUBRIC = "#РодовіднаПросвіта"
 
 
@@ -901,7 +902,7 @@ class Bot:
             return
         current = parse_time(item["publish_at"])
         earliest = datetime.now(KYIV) + timedelta(minutes=15)
-        source = self.tg_slots() if self.category(idea) == "T" else self.recommended_slots(days=21)
+        source = self.tg_slots() if self.category(idea) == "T" else self.recommended_slots(days=120)
         slots = [s for s in source if s >= earliest]
         if direction == "down":
             target = next((s for s in slots if s > current + timedelta(minutes=1)), None)
@@ -1012,7 +1013,7 @@ class Bot:
                       f"\n\nℹ️ Текст допису — у повідомленні вище{' — і він не вліз в одне повідомлення Telegram!' if size > TG_POST_LIMIT else ''}; "
                       f"блок «Джерела» в канал не публікується. Розмір допису: {size} з {TG_POST_LIMIT} символів."
                       + (f"\n📷 Фото над текстом: варіанти {', '.join(map(str, photos))} вище." if photos else "")
-                      + "\n🕒 Після вибору фото допис стане на найближчу вільну середу (один допис на тиждень): о 16:00 — тестовий канал, "
+                      + "\n🕒 Після вибору фото допис стане на найближчий вільний вівторок: о 16:00 — тестовий канал, "
                         "потім у випадковий час 17:00–19:00 — основний."
                       "\n\n" + edit_hint("ширші зміни — у повідомленні з текстом і кнопкою «✅ Готово»."),
                       kb(*rows), {"kind": "preview", "idea": idea["id"], "sha": digest, "text": body, "topic": ""})
@@ -1112,6 +1113,8 @@ class Bot:
             result, prev = [], None
             for offset in range(-1, days + 1):
                 day = (start + timedelta(days=offset)).date()
+                if day.weekday() not in THREADS_WEEKDAYS:  # публікуємо лише в дні THREADS_WEEKDAYS
+                    continue
                 chosen = actual.get(day) or self.day_slot(day, prev, window, recs.get("min_shift_minutes", 45))
                 if offset >= 0 and chosen > start + timedelta(minutes=15):
                     result.append(chosen)
@@ -1205,7 +1208,7 @@ class Bot:
             taken = {m.astimezone(KYIV).date() for m, _ in self.bot_publications((idea or {}).get("id"), "tg")}
             return [s for s in self.tg_slots() if s.date() not in taken][:count]
         pubs = self.bot_publications(exclude=(idea or {}).get("id"))
-        slots = self.recommended_slots(days=60)
+        slots = self.recommended_slots(days=180)
         horizon = datetime.now(KYIV) + ALTERNATION_HORIZON
         strict = [s for s in slots if s <= horizon and self.slot_allowed(s, cat, pubs, strict=True)]
         loose = [s for s in slots if s not in strict and self.slot_allowed(s, cat, pubs, strict=False)]
@@ -1230,7 +1233,7 @@ class Bot:
         rows = [[(f"🕒 {fmt_slot(s)}", f"when:{idea['id']}:{int(s.timestamp())}")] for s in self.free_slots(3, idea)]
         rows += [[("⚡ Опублікувати зараз", f"when:{idea['id']}:now")], [("↩️ Не публікувати", f"unq:{idea['id']}")]]
         self.send(f"🕒 Коли публікуємо «{idea['title']}»?\nЗапропоновано найближчі рекомендовані години за правилами розкладу "
-                  "(одна публікація на день, серйозні й жартівливі по черзі).",
+                  "(Threads — одна публікація на тиждень, у середу).",
                   kb(*rows), {"kind": "when"})
 
     # ------------------------------------------------------------ вхідні
