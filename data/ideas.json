@@ -16938,8 +16938,17 @@
         {
           "at": "2026-12-05T07:10:08+00:00",
           "event": "thread text approved in telegram"
+        },
+        {
+          "at": "2026-12-05T07:11:52+00:00",
+          "event": "photo search requested in telegram: Рекрути 18 ст"
         }
-      ]
+      ],
+      "images_excluded": [],
+      "photo_request": true,
+      "photo_error": "",
+      "photo_keywords": "Рекрути 18 ст",
+      "photo_requested_at": "2026-12-05T07:11:52+00:00"
     },
     {
       "id": "2026-11-10-30",
