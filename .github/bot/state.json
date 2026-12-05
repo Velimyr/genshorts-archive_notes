@@ -10754,9 +10754,10 @@
   "report_week": "2026-44",
   "dashboard": {
     "mid": 2390,
-    "sha": "2bbd044b49883ecd",
-    "at": "2026-12-05T10:00:47+00:00"
+    "sha": "1a59ee679587ba95",
+    "at": "2026-12-05T10:18:53+00:00"
   },
   "token_reminded": "2026-47",
-  "auto_write_slot": "2026-12-05T12"
+  "auto_write_slot": "2026-12-05T12",
+  "send_now": []
 }
