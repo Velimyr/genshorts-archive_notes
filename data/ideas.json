@@ -18382,7 +18382,7 @@
       ],
       "status": "approved",
       "thread": {
-        "status": "approved",
+        "status": "scheduled",
         "file": "data/texts/2026-11-25-08/thread.md",
         "approved_sha": "4866723c85c25669"
       },
@@ -18431,6 +18431,18 @@
         {
           "at": "2026-12-05T07:36:17+00:00",
           "event": "photos found"
+        },
+        {
+          "at": "2026-12-05T07:47:29+00:00",
+          "event": "thread approved for Threads, awaiting time"
+        },
+        {
+          "at": "2026-12-05T07:47:29+00:00",
+          "event": "thread auto-scheduled: 2026-12-10T10:54:00+02:00"
+        },
+        {
+          "at": "2026-12-05T07:47:30+00:00",
+          "event": "thread approved for Threads, awaiting time"
         }
       ],
       "photo_request": false,
