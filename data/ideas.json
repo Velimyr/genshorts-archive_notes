@@ -18368,22 +18368,16 @@
       ],
       "images": [
         {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/45_-_Igreja_do_clero_ruteno_em_Prudent%C3%B3polis.jpg",
-          "page": "https://commons.wikimedia.org/wiki/File:45_-_Igreja_do_clero_ruteno_em_Prudent%C3%B3polis.jpg",
-          "credit": "Thomaz Luiz Reis / Wikimedia Commons, Public domain",
-          "license": "Public domain"
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Galician_immigrants%2C_Qu%C3%A9bec%2C_ca._1911_Immigrants_galiciens%2C_Qu%C3%A9bec%2C_vers_1911_%283530991585%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Galician_immigrants,_Qu%C3%A9bec,_ca._1911_Immigrants_galiciens,_Qu%C3%A9bec,_vers_1911_(3530991585).jpg",
+          "credit": "William James Topley (Library and Archives Canada) / Wikimedia Commons, CC BY 2.0",
+          "license": "CC BY 2.0"
         },
         {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Casa_t%C3%ADpica_de_imigrantes_da_Ucr%C3%A2nia_no_Brasil.jpg",
-          "page": "https://commons.wikimedia.org/wiki/File:Casa_t%C3%ADpica_de_imigrantes_da_Ucr%C3%A2nia_no_Brasil.jpg",
-          "credit": "Marcus M Bezerra / Wikimedia Commons, Public domain",
-          "license": "Public domain"
-        },
-        {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Catedral_ucraniana_de_Prudent%C3%B3polis.jpg/1280px-Catedral_ucraniana_de_Prudent%C3%B3polis.jpg",
-          "page": "https://commons.wikimedia.org/wiki/File:Catedral_ucraniana_de_Prudent%C3%B3polis.jpg",
-          "credit": "GLandovsky / Wikimedia Commons, CC0",
-          "license": "CC0"
+          "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Galician_immigrants%2C_Qu%C3%A9bec_Immigrants_galiciens%2C_Qu%C3%A9bec_%283530993281%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Galician_immigrants,_Qu%C3%A9bec_Immigrants_galiciens,_Qu%C3%A9bec_(3530993281).jpg",
+          "credit": "John Woodruff (Library and Archives Canada) / Wikimedia Commons, CC BY 2.0",
+          "license": "CC BY 2.0"
         }
       ],
       "status": "approved",
@@ -18433,11 +18427,15 @@
         {
           "at": "2026-12-05T07:33:12+00:00",
           "event": "photo search requested in telegram: Українські емігранти з галичини"
+        },
+        {
+          "at": "2026-12-05T07:36:17+00:00",
+          "event": "photos found"
         }
       ],
-      "photo_request": true,
+      "photo_request": false,
       "photo_error": "",
-      "photo_keywords": "Українські емігранти з галичини",
+      "photo_keywords": "",
       "photo_requested_at": "2026-12-05T07:33:12+00:00",
       "images_excluded": [
         "https://upload.wikimedia.org/wikipedia/commons/f/fc/45_-_Igreja_do_clero_ruteno_em_Prudent%C3%B3polis.jpg",
