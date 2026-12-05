@@ -9271,6 +9271,10 @@
         {
           "at": "2026-12-02T11:05:00+00:00",
           "event": "thread ready"
+        },
+        {
+          "at": "2026-12-05T07:58:16+00:00",
+          "event": "provocation rewritten by author request (smooth rhythm, no diagnosis)"
         }
       ]
     },
@@ -10053,7 +10057,7 @@
       "thread": {
         "status": "scheduled",
         "file": "data/texts/2026-10-17-14/thread.md",
-        "approved_sha": "048caad390bc5bec"
+        "approved_sha": "419b4e93c67725b2"
       },
       "script": {
         "status": "none",
@@ -10092,6 +10096,10 @@
         {
           "at": "2026-12-04T10:29:20+00:00",
           "event": "thread auto-scheduled: 2026-12-08T12:59:00+02:00"
+        },
+        {
+          "at": "2026-12-05T07:58:16+00:00",
+          "event": "provocation rewritten by author request (smooth rhythm, no diagnosis)"
         }
       ]
     },
@@ -13012,7 +13020,7 @@
       "thread": {
         "status": "scheduled",
         "file": "data/texts/2026-10-24-01/thread.md",
-        "approved_sha": "2461b8436971f1e1"
+        "approved_sha": "c486b124689c32e6"
       },
       "script": {
         "status": "none",
@@ -13069,6 +13077,10 @@
         {
           "at": "2026-12-04T08:05:32+00:00",
           "event": "thread auto-scheduled: 2026-12-06T13:36:00+02:00"
+        },
+        {
+          "at": "2026-12-05T07:58:16+00:00",
+          "event": "provocation rewritten by author request (smooth rhythm, no diagnosis)"
         }
       ]
     },
@@ -13391,6 +13403,10 @@
         {
           "at": "2026-12-04T10:44:13+00:00",
           "event": "thread ready"
+        },
+        {
+          "at": "2026-12-05T07:58:16+00:00",
+          "event": "provocation rewritten by author request (smooth rhythm, no diagnosis)"
         }
       ]
     },
@@ -13434,6 +13450,10 @@
         {
           "at": "2026-12-04T13:12:21+00:00",
           "event": "thread ready"
+        },
+        {
+          "at": "2026-12-05T07:58:16+00:00",
+          "event": "provocation rewritten by author request (smooth rhythm, no diagnosis)"
         }
       ]
     },
@@ -13477,6 +13497,10 @@
         {
           "at": "2026-12-04T16:11:53+00:00",
           "event": "thread ready"
+        },
+        {
+          "at": "2026-12-05T07:58:16+00:00",
+          "event": "provocation rewritten by author request (smooth rhythm, no diagnosis)"
         }
       ]
     },
