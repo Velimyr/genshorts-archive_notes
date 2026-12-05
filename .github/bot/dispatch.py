@@ -946,7 +946,8 @@ class Bot:
         if key not in shown:
             ok = []
             for n, image in enumerate(idea.get("images", [])[:3], 1):
-                caption = f"🖼 {n} · {image.get('credit', '')}"[:1000]
+                about = f"{image['about']}\n" if image.get("about") else ""
+                caption = f"🖼 {n} · {about}{image.get('credit', '')}"[:1000]
                 if tg("sendPhoto", chat_id=CHAT_ID, photo=image.get("url", ""), caption=caption):
                     ok.append(n)
             shown[key] = ok
