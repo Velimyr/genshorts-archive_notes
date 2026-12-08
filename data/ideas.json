@@ -13686,7 +13686,7 @@
       ],
       "status": "approved",
       "thread": {
-        "status": "scheduled",
+        "status": "approved",
         "file": "data/texts/2026-10-24-14/thread.md",
         "approved_sha": "fc2759cb559d544d"
       },
@@ -13745,6 +13745,10 @@
         {
           "at": "2026-12-08T14:00:24+00:00",
           "event": "telegram post published to test channel, main at 2026-12-08T17:56:00+02:00"
+        },
+        {
+          "at": "2026-12-08T14:13:42+00:00",
+          "event": "main channel post cancelled by author (test channel post stays): unscheduled"
         }
       ]
     },
