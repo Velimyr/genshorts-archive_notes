@@ -13027,9 +13027,10 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "scheduled",
+        "status": "posted",
         "file": "data/texts/2026-10-24-01/thread.md",
-        "approved_sha": "c486b124689c32e6"
+        "approved_sha": "c486b124689c32e6",
+        "permalink": "https://www.threads.com/@velimyr/post/DguVSTbG_oO"
       },
       "script": {
         "status": "none",
@@ -13094,6 +13095,10 @@
         {
           "at": "2026-12-05T20:19:44+00:00",
           "event": "rescheduled: Threads weekly on Wednesday: 2026-12-09T12:07:00+02:00"
+        },
+        {
+          "at": "2026-12-09T10:11:06+00:00",
+          "event": "thread posted to Threads (3 posts)"
         }
       ]
     },
