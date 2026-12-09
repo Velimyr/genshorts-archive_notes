@@ -6320,13 +6320,13 @@
       "has_photo": true,
       "scheduled": true,
       "latest": {
-        "views": 186,
+        "views": 187,
         "likes": 6,
         "replies": 9,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-09T05:00:35+00:00"
+        "at": "2026-12-09T10:00:28+00:00"
       },
       "h24": {
         "views": 141,
@@ -6351,7 +6351,8 @@
         "reposts": 0,
         "quotes": 0,
         "shares": 0
-      }
+      },
+      "final": true
     },
     "18133389145889687": {
       "timestamp": "2026-12-02T13:02:24+0000",
@@ -6361,13 +6362,13 @@
       "origin": "manual",
       "has_photo": false,
       "latest": {
-        "views": 1139,
+        "views": 1153,
         "likes": 25,
-        "replies": 77,
+        "replies": 80,
         "reposts": 0,
         "quotes": 0,
         "shares": 1,
-        "at": "2026-12-09T05:00:34+00:00"
+        "at": "2026-12-09T10:00:28+00:00"
       },
       "h24": {
         "views": 1040,
@@ -6400,13 +6401,13 @@
       "has_photo": false,
       "scheduled": true,
       "latest": {
-        "views": 535,
+        "views": 540,
         "likes": 16,
         "replies": 32,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-09T05:00:34+00:00"
+        "at": "2026-12-09T10:00:28+00:00"
       },
       "h24": {
         "views": 502,
@@ -6439,13 +6440,13 @@
       "has_photo": true,
       "scheduled": true,
       "latest": {
-        "views": 128,
+        "views": 132,
         "likes": 4,
         "replies": 2,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-09T05:00:34+00:00"
+        "at": "2026-12-09T10:00:27+00:00"
       },
       "h24": {
         "views": 91,
@@ -6478,13 +6479,13 @@
       "has_photo": true,
       "scheduled": true,
       "latest": {
-        "views": 143,
+        "views": 148,
         "likes": 7,
         "replies": 9,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-09T05:00:33+00:00"
+        "at": "2026-12-09T10:00:27+00:00"
       },
       "h24": {
         "views": 107,
@@ -6511,13 +6512,13 @@
       "origin": "manual",
       "has_photo": false,
       "latest": {
-        "views": 1001,
+        "views": 1007,
         "likes": 14,
         "replies": 23,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-09T05:00:33+00:00"
+        "at": "2026-12-09T10:00:27+00:00"
       },
       "h24": {
         "views": 916,
@@ -6550,13 +6551,13 @@
       "has_photo": true,
       "scheduled": true,
       "latest": {
-        "views": 580,
+        "views": 588,
         "likes": 21,
         "replies": 10,
         "reposts": 0,
         "quotes": 1,
         "shares": 0,
-        "at": "2026-12-09T05:00:32+00:00"
+        "at": "2026-12-09T10:00:27+00:00"
       },
       "h24": {
         "views": 473,
@@ -6589,13 +6590,13 @@
       "has_photo": true,
       "scheduled": true,
       "latest": {
-        "views": 762,
+        "views": 768,
         "likes": 69,
         "replies": 10,
         "reposts": 4,
         "quotes": 0,
         "shares": 2,
-        "at": "2026-12-09T05:00:32+00:00"
+        "at": "2026-12-09T10:00:27+00:00"
       },
       "h24": {
         "views": 701,
@@ -6628,13 +6629,13 @@
       "has_photo": true,
       "scheduled": true,
       "latest": {
-        "views": 376,
+        "views": 405,
         "likes": 20,
         "replies": 12,
         "reposts": 0,
         "quotes": 0,
         "shares": 1,
-        "at": "2026-12-09T05:00:31+00:00"
+        "at": "2026-12-09T10:00:26+00:00"
       },
       "h24": {
         "views": 209,
@@ -6661,13 +6662,13 @@
       "origin": "manual",
       "has_photo": false,
       "latest": {
-        "views": 1812,
+        "views": 1851,
         "likes": 34,
         "replies": 19,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-09T05:00:30+00:00"
+        "at": "2026-12-09T10:00:26+00:00"
       },
       "h24": {
         "views": 1708,
@@ -6686,15 +6687,15 @@
       "origin": "manual",
       "has_photo": false,
       "latest": {
-        "views": 598,
+        "views": 764,
         "likes": 7,
-        "replies": 6,
+        "replies": 8,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-09T05:00:30+00:00"
+        "at": "2026-12-09T10:00:26+00:00"
       }
     }
   },
-  "updated_at": "2026-12-09T05:00:35+00:00"
+  "updated_at": "2026-12-09T10:00:28+00:00"
 }
