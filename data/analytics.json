@@ -6362,13 +6362,13 @@
       "origin": "manual",
       "has_photo": false,
       "latest": {
-        "views": 1153,
+        "views": 1154,
         "likes": 25,
         "replies": 80,
         "reposts": 0,
         "quotes": 0,
         "shares": 1,
-        "at": "2026-12-09T10:00:28+00:00"
+        "at": "2026-12-09T13:05:29+00:00"
       },
       "h24": {
         "views": 1040,
@@ -6382,6 +6382,14 @@
         "views": 1123,
         "likes": 25,
         "replies": 77,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 1
+      },
+      "h168": {
+        "views": 1154,
+        "likes": 25,
+        "replies": 80,
         "reposts": 0,
         "quotes": 0,
         "shares": 1
@@ -6407,7 +6415,7 @@
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-09T10:00:28+00:00"
+        "at": "2026-12-09T13:05:29+00:00"
       },
       "h24": {
         "views": 502,
@@ -6419,6 +6427,14 @@
       },
       "h72": {
         "views": 525,
+        "likes": 16,
+        "replies": 32,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "h168": {
+        "views": 540,
         "likes": 16,
         "replies": 32,
         "reposts": 0,
@@ -6446,7 +6462,7 @@
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-09T10:00:27+00:00"
+        "at": "2026-12-09T13:05:29+00:00"
       },
       "h24": {
         "views": 91,
@@ -6479,13 +6495,13 @@
       "has_photo": true,
       "scheduled": true,
       "latest": {
-        "views": 148,
+        "views": 149,
         "likes": 7,
         "replies": 9,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-09T10:00:27+00:00"
+        "at": "2026-12-09T13:05:29+00:00"
       },
       "h24": {
         "views": 107,
@@ -6512,13 +6528,13 @@
       "origin": "manual",
       "has_photo": false,
       "latest": {
-        "views": 1007,
+        "views": 1008,
         "likes": 14,
         "replies": 23,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-09T10:00:27+00:00"
+        "at": "2026-12-09T13:05:28+00:00"
       },
       "h24": {
         "views": 916,
@@ -6551,13 +6567,13 @@
       "has_photo": true,
       "scheduled": true,
       "latest": {
-        "views": 588,
+        "views": 589,
         "likes": 21,
         "replies": 10,
         "reposts": 0,
         "quotes": 1,
         "shares": 0,
-        "at": "2026-12-09T10:00:27+00:00"
+        "at": "2026-12-09T13:05:28+00:00"
       },
       "h24": {
         "views": 473,
@@ -6590,13 +6606,13 @@
       "has_photo": true,
       "scheduled": true,
       "latest": {
-        "views": 768,
+        "views": 770,
         "likes": 69,
         "replies": 10,
         "reposts": 4,
         "quotes": 0,
         "shares": 2,
-        "at": "2026-12-09T10:00:27+00:00"
+        "at": "2026-12-09T13:05:28+00:00"
       },
       "h24": {
         "views": 701,
@@ -6629,13 +6645,13 @@
       "has_photo": true,
       "scheduled": true,
       "latest": {
-        "views": 405,
+        "views": 411,
         "likes": 20,
         "replies": 12,
         "reposts": 0,
         "quotes": 0,
         "shares": 1,
-        "at": "2026-12-09T10:00:26+00:00"
+        "at": "2026-12-09T13:05:27+00:00"
       },
       "h24": {
         "views": 209,
@@ -6662,13 +6678,13 @@
       "origin": "manual",
       "has_photo": false,
       "latest": {
-        "views": 1851,
+        "views": 1860,
         "likes": 34,
         "replies": 19,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-09T10:00:26+00:00"
+        "at": "2026-12-09T13:05:27+00:00"
       },
       "h24": {
         "views": 1708,
@@ -6687,15 +6703,38 @@
       "origin": "manual",
       "has_photo": false,
       "latest": {
-        "views": 764,
+        "views": 800,
         "likes": 7,
         "replies": 8,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-09T10:00:26+00:00"
+        "at": "2026-12-09T13:05:27+00:00"
+      }
+    },
+    "18136125286785011": {
+      "timestamp": "2026-12-09T10:10:27+0000",
+      "permalink": "https://www.threads.com/@velimyr/post/DguVSTbG_oO",
+      "media_type": "TEXT_POST",
+      "text_len": 324,
+      "origin": "bot",
+      "idea": "2026-10-24-01",
+      "title": "Оголошення: «Прочитайте, що тут написано». Фото метрики з відблиском лампи, під кутом, пальцем на пів-запису.",
+      "stream": "provoke",
+      "topic": "",
+      "posts_count": 3,
+      "has_photo": false,
+      "scheduled": true,
+      "latest": {
+        "views": 241,
+        "likes": 7,
+        "replies": 16,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0,
+        "at": "2026-12-09T13:05:26+00:00"
       }
     }
   },
-  "updated_at": "2026-12-09T10:00:28+00:00"
+  "updated_at": "2026-12-09T13:05:29+00:00"
 }
