@@ -6650,7 +6650,7 @@
         "reposts": 4,
         "quotes": 0,
         "shares": 2,
-        "at": "2026-12-12T13:05:23+00:00"
+        "at": "2026-12-12T16:05:24+00:00"
       },
       "h24": {
         "views": 701,
@@ -6675,7 +6675,8 @@
         "reposts": 4,
         "quotes": 0,
         "shares": 2
-      }
+      },
+      "final": true
     },
     "18405955543164270": {
       "timestamp": "2026-12-05T09:30:29+0000",
@@ -6697,7 +6698,7 @@
         "reposts": 0,
         "quotes": 0,
         "shares": 1,
-        "at": "2026-12-12T13:05:23+00:00"
+        "at": "2026-12-12T16:05:24+00:00"
       },
       "h24": {
         "views": 209,
@@ -6738,7 +6739,7 @@
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-12T13:05:22+00:00"
+        "at": "2026-12-12T16:05:23+00:00"
       },
       "h24": {
         "views": 1708,
@@ -6771,7 +6772,7 @@
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-12T13:05:22+00:00"
+        "at": "2026-12-12T16:05:23+00:00"
       },
       "h24": {
         "views": 824,
@@ -6810,7 +6811,7 @@
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-12T13:05:22+00:00"
+        "at": "2026-12-12T16:05:23+00:00"
       },
       "h24": {
         "views": 581,
@@ -6837,15 +6838,40 @@
       "origin": "manual",
       "has_photo": false,
       "latest": {
-        "views": 248,
+        "views": 251,
         "likes": 6,
         "replies": 2,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-12T13:05:22+00:00"
+        "at": "2026-12-12T16:05:23+00:00"
+      },
+      "h24": {
+        "views": 251,
+        "likes": 6,
+        "replies": 2,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      }
+    },
+    "18615936667065810": {
+      "timestamp": "2026-12-12T15:02:13+0000",
+      "permalink": "https://www.threads.com/@velimyr/post/Dg2lEeCiGAb",
+      "media_type": "TEXT_POST",
+      "text_len": 356,
+      "origin": "manual",
+      "has_photo": false,
+      "latest": {
+        "views": 19,
+        "likes": 0,
+        "replies": 0,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0,
+        "at": "2026-12-12T16:05:23+00:00"
       }
     }
   },
-  "updated_at": "2026-12-12T13:05:23+00:00"
+  "updated_at": "2026-12-12T16:05:24+00:00"
 }
