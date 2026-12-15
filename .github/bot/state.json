@@ -8089,6 +8089,15 @@
       "kind": "thread",
       "idea": "2026-12-15-01",
       "sha": "ca30608932c6bb15"
+    },
+    "2679": {
+      "kind": "revise",
+      "idea": "2026-12-15-01",
+      "target": "research"
+    },
+    "2680": {
+      "kind": "base_url",
+      "idea": "2026-12-15-01"
     }
   },
   "approved_threads": {
@@ -10058,7 +10067,6 @@
     }
   },
   "processed": [
-    928737599,
     928737600,
     928737601,
     928737602,
@@ -10557,7 +10565,8 @@
     928738095,
     928738096,
     928738097,
-    928738098
+    928738098,
+    928738099
   ],
   "analytics_at": "2026-12-15T19:05:26+00:00",
   "reminded_slots": [
@@ -11055,11 +11064,19 @@
   "report_week": "2026-44",
   "dashboard": {
     "mid": 2611,
-    "sha": "2b7274eab6d69ee5",
-    "at": "2026-12-15T21:28:42+00:00"
+    "sha": "d7e3c4bab654693e",
+    "at": "2026-12-15T21:30:24+00:00"
   },
   "token_reminded": "2026-47",
   "auto_write_slot": "2026-12-15T21",
   "send_now": [],
-  "pending_revisions": {}
+  "pending_revisions": {},
+  "base_research_sent": {
+    "2026-12-15-01": "5fba27d3198c4d5d"
+  },
+  "awaiting": {
+    "kind": "base_url",
+    "idea": "2026-12-15-01",
+    "at": "2026-12-15T21:30:23+00:00"
+  }
 }
