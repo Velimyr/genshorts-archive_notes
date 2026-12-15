@@ -13591,7 +13591,29 @@
         "https://uk.wikipedia.org/wiki/Однодворці",
         "https://en.wikipedia.org/wiki/Szlachta"
       ],
-      "images": [],
+      "images": [
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/%D0%A6%D0%94%D0%86%D0%90%D0%9A_481-1-270._%D0%90%D0%BB%D1%84%D0%B0%D0%B2%D1%96%D1%82_%D0%B4%D0%BE%D0%BA%D0%B0%D0%B7%D1%96%D0%B2%2C_%D1%89%D0%BE_%D0%B1%D1%83%D0%BB%D0%B8_%D1%80%D0%BE%D0%B7%D0%B3%D0%BB%D1%8F%D0%BD%D1%83%D1%82%D1%96_%D0%9A%D0%B8%D1%97%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D1%8E_%D1%80%D0%B5%D0%B2%D1%96%D0%B7%D1%96%D0%B9%D0%BD%D0%BE%D1%8E_%D0%BA%D0%BE%D0%BC%D1%96%D1%81%D1%96%D1%94%D1%8E_%D0%BF%D0%BE_%D0%9A%D0%B8%D1%97%D0%B2%D1%81%D1%8C%D0%BA%D1%96%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D1%96%D1%97_1844.pdf/page3-1280px-%D0%A6%D0%94%D0%86%D0%90%D0%9A_481-1-270._%D0%90%D0%BB%D1%84%D0%B0%D0%B2%D1%96%D1%82_%D0%B4%D0%BE%D0%BA%D0%B0%D0%B7%D1%96%D0%B2%2C_%D1%89%D0%BE_%D0%B1%D1%83%D0%BB%D0%B8_%D1%80%D0%BE%D0%B7%D0%B3%D0%BB%D1%8F%D0%BD%D1%83%D1%82%D1%96_%D0%9A%D0%B8%D1%97%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D1%8E_%D1%80%D0%B5%D0%B2%D1%96%D0%B7%D1%96%D0%B9%D0%BD%D0%BE%D1%8E_%D0%BA%D0%BE%D0%BC%D1%96%D1%81%D1%96%D1%94%D1%8E_%D0%BF%D0%BE_%D0%9A%D0%B8%D1%97%D0%B2%D1%81%D1%8C%D0%BA%D1%96%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D1%96%D1%97_1844.pdf.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:ЦДІАК_481-1-270._Алфавіт_доказів,_що_були_розглянуті_Київською_ревізійною_комісією_по_Київській_губернії_1844.pdf",
+          "about": "Сторінка зі справи ЦДІАК 481-1-270 — алфавіт доказів шляхетства, які розглядала Київська ревізійна комісія по Київській губернії (1844): прізвища, дати 1840 року й рішення — саме той фонд 481, про який ідеться в дописі.",
+          "credit": "Київська ревізійна комісія / ЦДІАК / Wikimedia Commons, Public domain",
+          "license": "Public domain"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Poor-polish-nobleman--17th-century--by--kielisinski--kajetan-wincenty--1841.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Poor-polish-nobleman--17th-century--by--kielisinski--kajetan-wincenty--1841.jpg",
+          "about": "Малюнок Кайєтана Кєлісінського 1841 року «Бідний шляхтич» у жупані й із шаблею — образ тієї дрібної безземельної шляхти, яка найчастіше не могла довести походження під час розбору.",
+          "credit": "Kajetan Wincenty Kielisiński / Національна бібліотека Польщі / Wikimedia Commons, Public domain",
+          "license": "Public domain"
+        },
+        {
+          "url": "https://live.staticflickr.com/65535/52622735170_5d5e6495a8_b.jpg",
+          "page": "https://www.flickr.com/photos/152784923@N05/52622735170",
+          "about": "Мапа «Typus Generalis Ukrainae» (видання Йоганна Гофмана, Нюрнберг, бл. 1680) з Подільським, Київським і Брацлавським воєводствами — землі Правобережжя, де шляхта жила до поділів Речі Посполитої й де потім проводили розбір.",
+          "credit": "Johann Hoffmann (Нюрнберг) / скан Polona, Alexander Volok / Flickr, Public Domain Mark 1.0",
+          "license": "Public Domain Mark 1.0"
+        }
+      ],
       "status": "approved",
       "thread": {
         "status": "approved",
@@ -13639,9 +13661,13 @@
         {
           "at": "2026-12-15T08:08:55+00:00",
           "event": "photo search requested in telegram"
+        },
+        {
+          "at": "2026-12-15T08:44:53+00:00",
+          "event": "photos found"
         }
       ],
-      "photo_request": true,
+      "photo_request": false,
       "photo_error": "",
       "photo_keywords": "",
       "photo_requested_at": "2026-12-15T08:08:55+00:00"
