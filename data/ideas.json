@@ -18804,7 +18804,29 @@
         "name": "Репресовані предки",
         "issue": 1
       },
-      "images": [],
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/%D0%A4.%D0%A0.8840_%D0%9E%D0%BF.3_%D0%A1%D0%BF%D1%80.5525_00016.jpg/1280px-%D0%A4.%D0%A0.8840_%D0%9E%D0%BF.3_%D0%A1%D0%BF%D1%80.5525_00016.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:%D0%A4.%D0%A0.8840_%D0%9E%D0%BF.3_%D0%A1%D0%BF%D1%80.5525_00016.jpg",
+          "about": "Протокол допиту від 5 серпня 1937 року зі слідчої справи Олександра Прищепи (ДАЧО, ф. Р-8840, оп. 3, спр. 5525): бланк з анкетою заарештованого й відповіді, записані рукою слідчого, — саме той документ, якому, як пояснює текст, не можна вірити на слово.",
+          "credit": "НКВС / Державний архів Чернігівської області / Wikimedia Commons, суспільне надбання",
+          "license": "Public domain"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/%D0%A4.%D0%A0.8840_%D0%9E%D0%BF.3_%D0%A1%D0%BF%D1%80.5525_00001.jpg/1280px-%D0%A4.%D0%A0.8840_%D0%9E%D0%BF.3_%D0%A1%D0%BF%D1%80.5525_00001.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:%D0%A4.%D0%A0.8840_%D0%9E%D0%BF.3_%D0%A1%D0%BF%D1%80.5525_00001.jpg",
+          "about": "Обкладинка тієї самої слідчої справи 1937 року з архівними штампами КДБ і позначкою про завершення у 1962 році: видно, як справа «росла» під час перегляду й зрештою потрапила до обласного державного архіву.",
+          "credit": "МДБ / Державний архів Чернігівської області / Wikimedia Commons, суспільне надбання",
+          "license": "Public domain"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Bykivnia_Graves2.JPG/1280px-Bykivnia_Graves2.JPG",
+          "page": "https://commons.wikimedia.org/wiki/File:Bykivnia_Graves2.JPG",
+          "about": "Національний історико-меморіальний заповідник «Биківнянські могили» в Києві — місце поховання людей, розстріляних НКВС у Києві в 1937–1941 роках; образ того, що приховували фальшиві довідки про «смерть у таборі».",
+          "credit": "Аимаина хикари / Wikimedia Commons, CC0",
+          "license": "CC0"
+        }
+      ],
       "status": "approved",
       "thread": {
         "status": "approved",
@@ -18874,10 +18896,14 @@
         {
           "at": "2026-12-15T21:44:45+00:00",
           "event": "photo search requested in telegram"
+        },
+        {
+          "at": "2026-12-15T22:07:31+00:00",
+          "event": "photos found"
         }
       ],
       "photo_error": "",
-      "photo_request": true,
+      "photo_request": false,
       "photo_keywords": "",
       "photo_requested_at": "2026-12-15T21:44:45+00:00"
     },
