@@ -150,6 +150,7 @@ TG_CATS = ("T", "B")  # категорії, що виходять у Telegram-к
 BASE_PLACEHOLDER = "{{BASE_URL}}"
 BASE_HOSTS = ("base.monobank.ua", "monobase.com.ua")
 BASE_TIER = "Друг архівіста"  # рівень доступу до допису в Монобазі
+BASE_TARGETS = {"announce": "анонс", "research": "дослідження", "both": "анонс і дослідження"}
 BASE_ANNOUNCE_SOFT = 2500  # бажана межа анонсу; абсолютна — TG_POST_LIMIT
 BASE_URL_RE = re.compile(r"https?://\S+", re.IGNORECASE)
 
@@ -672,7 +673,7 @@ class Bot:
         if error:
             self.send(f"⚠️ Не вдалося надіслати дослідження «{idea['title']}» файлом: {error}")
             return False
-        self.state["messages"][str(result["message_id"])] = {"kind": "research", "idea": idea["id"]}
+        self.state["messages"][str(result["message_id"])] = {"kind": "revise", "idea": idea["id"], "target": "research"}
         self.state.setdefault("base_research_sent", {})[idea["id"]] = sha(research)
         return True
 
@@ -966,6 +967,8 @@ class Bot:
             lines.append(f"🔗 Монобаза: {idea['base_url']}" if idea.get("base_url") else "🔗 Посилання на Монобазу: немає")
             if thread in ("ready", "approved", "queued", "scheduled") and not item.get("test_id"):
                 rows.append([("🔗 Посилання на Монобазу", f"baseurl:{iid}"), ("📄 Дослідження файлом", f"basedoc:{iid}")])
+                if thread != "scheduled":
+                    rows.append(self.base_revise_row(idea))
         if thread in ("ready", "approved", "queued", "scheduled") and not item.get("test_id") \
                 and self.category(idea) not in ("P", "M"):
             count = len(idea.get("images", []))
@@ -1183,6 +1186,7 @@ class Bot:
             rows.append([("🔄 Інші фото", f"photos:{idea['id']}:more") if photos else ("🖼 Знайти фото", f"photos:{idea['id']}"),
                          ("🔎 Фото за словами", f"photokw:{idea['id']}")])
             rows.append([("🔗 Інше посилання", f"baseurl:{idea['id']}"), ("📄 Дослідження файлом", f"basedoc:{idea['id']}")])
+            rows.append(self.base_revise_row(idea))
             rows.append([("❌ Скасувати", "cancel")])
             size = len(self.announce_text(idea, body))
             left = BASE_PLACEHOLDER in self.announce_text(idea, body)
@@ -1536,6 +1540,22 @@ class Bot:
             idea = self.ideas.get(parts[1])
             if idea and self.category(idea) == "B":
                 self.ask_base_url(idea)
+        elif action == "revask":  # ✏️ Анонс / ✏️ Дослідження: далі автор описує правку текстом
+            idea = self.ideas.get(parts[1])
+            if idea and self.category(idea) == "B" and parts[2] in BASE_TARGETS:
+                self.state["awaiting"] = {"kind": "revise", "idea": idea["id"], "target": parts[2], "at": now()}
+                self.send(f"✏️ {BASE_TARGETS[parts[2]].capitalize()} «{idea['title']}»: опишіть наступним повідомленням "
+                          "(або відповіддю на це), що змінити. Задача «Тексти» змінить лише "
+                          f"{'анонс' if parts[2] == 'announce' else 'дослідження'} і лише потрібне місце.",
+                          None, {"kind": "revise", "idea": idea["id"], "target": parts[2]})
+        elif action == "revto":  # вибір, до чого належить уже написана правка
+            pending = self.state.get("pending_revisions", {}).pop(parts[1], None)
+            idea = self.ideas.get((pending or {}).get("idea"))
+            if not idea or parts[2] not in BASE_TARGETS:
+                self.close_buttons(mid, "Правка вже неактуальна")
+                return
+            self.close_buttons(mid, f"✏️ {BASE_TARGETS[parts[2]].capitalize()}")
+            self.request_revision(idea, pending["text"], parts[2], pending.get("reply_to"))
         elif action == "basedoc":
             idea = self.ideas.get(parts[1])
             if idea and self.category(idea) == "B":
@@ -1791,6 +1811,15 @@ class Bot:
             if idea:
                 self.request_photos(idea, keywords=text[:200])
             return
+        if text and record and record.get("kind") == "revise":  # відповідь на запит правки чи на файл дослідження
+            idea = self.ideas.get(record.get("idea"))
+            if idea:
+                self.state.pop("awaiting", None)
+                return self.request_revision(idea, text, record.get("target"), msg["message_id"])
+            return
+        if text and record and record.get("kind") in ("thread", "preview") and \
+                self.category(self.ideas.get(record.get("idea"))) == "B":
+            return self.ask_revision_target(self.ideas[record["idea"]], text, msg["message_id"])
         if text and record and record.get("kind") == "preview":
             idea = self.ideas.get(record["idea"])
             if idea and self.category(idea) in ("T", "B", "P", "M"):
@@ -1808,6 +1837,8 @@ class Bot:
                 return self.request_photos(idea, keywords=text[:200])
             if awaiting.get("kind") == "tag" and idea:
                 return self.apply_topic(idea, text)
+            if awaiting.get("kind") == "revise" and idea:
+                return self.request_revision(idea, text, awaiting.get("target"), msg["message_id"])
         if text and not reply_id:
             return self.propose_topic(text)
         if not text or not record or record.get("kind") != "thread":
@@ -1820,6 +1851,47 @@ class Bot:
             self.send_now().add(idea["id"])
             self.fire.setdefault("texts", set()).add(idea["id"])
             self.send("✏️ Правки прийнято, нова версія прийде сюди.", reply_to=msg["message_id"])
+
+    def base_revise_row(self, idea: dict) -> list:
+        """Кнопки правки своїми словами для Монобази: що саме міняти."""
+        if self.category(idea) != "B":
+            return []
+        return [("✏️ Анонс", f"revask:{idea['id']}:announce"), ("✏️ Дослідження", f"revask:{idea['id']}:research")]
+
+    def ask_revision_target(self, idea: dict, text: str, reply_to: int) -> None:
+        """Правка своїми словами без вказаної мети: питаємо кнопками, анонс це чи дослідження."""
+        pid = sha(text + now())[:8]
+        pending = self.state.setdefault("pending_revisions", {})
+        pending[pid] = {"idea": idea["id"], "text": text, "at": now(), "reply_to": reply_to}
+        for key in sorted(pending, key=lambda k: pending[k]["at"])[:-20]:  # не тримати старі
+            pending.pop(key, None)
+        self.send("✏️ Що змінюємо за цією правкою?",
+                  kb([("📰 Анонс", f"revto:{pid}:announce"), ("📄 Дослідження", f"revto:{pid}:research")],
+                     [("Обидва", f"revto:{pid}:both"), ("❌ Скасувати", "cancel")]),
+                  {"kind": "revto", "idea": idea["id"]}, reply_to=reply_to)
+
+    def request_revision(self, idea: dict, text: str, target: str | None, reply_to: int | None = None) -> None:
+        """Правка своїми словами → задача «Тексти» переписує лише вказане (анонс, дослідження чи обидва)."""
+        status = idea.get("thread", {}).get("status")
+        item = self.state["approved_threads"].get(idea["id"], {})
+        if status == "scheduled" or item.get("test_id") or item.get("posted"):
+            self.send("🕒 Анонс уже в розкладі чи опублікований. Щоб правити, спершу зніміть його з розкладу "
+                      "(↩️ у картці теми).", reply_to=reply_to)
+            return
+        if status not in ("ready", "revise", "approved", "queued"):
+            self.send("✍️ Зараз цей текст пишеться або вже недоступний для правок — спробуйте, щойно він прийде.",
+                      reply_to=reply_to)
+            return
+        target = target if target in BASE_TARGETS else "both"
+        idea.setdefault("revisions", []).append({"kind": "thread", "target": target, "text": text, "at": now()})
+        idea["thread"]["status"] = "revise"
+        idea["thread"].pop("approved_sha", None)
+        self.state["approved_threads"].pop(idea["id"], None)  # погоджене без часу — погоджувати знову
+        history(idea, f"thread revision requested ({target})")
+        self.send_now().add(idea["id"])
+        self.fire.setdefault("texts", set()).add(idea["id"])
+        self.send(f"✏️ Правку прийнято ({BASE_TARGETS[target]}). Нова версія прийде сюди — її треба буде погодити ще раз.",
+                  reply_to=reply_to)
 
     def base_url_target(self, text: str, record: dict | None) -> dict | None:
         """Ідея Монобази, для якої це повідомлення — посилання на допис, або None.
@@ -1924,11 +1996,16 @@ class Bot:
             size = (f" Розмір анонсу: {len(tg_post_text(body))} символів (бажано до {BASE_ANNOUNCE_SOFT}). "
                     + (f"Дослідження — файлом вище, {len(research)} символів." if research is not None
                        else "⚠️ Файлу дослідження (research.md) немає.")
-                    + "\nПравки до дослідження — рядками «старе → нове» відповіддю на анонс: фрагмент, якого немає "
-                      "в анонсі, бот шукає в дослідженні. Ширші зміни — своїми словами, задача «Тексти» перепише.")
+                    + "\n✏️ Правки своїми словами: кнопка «✏️ Анонс» чи «✏️ Дослідження» → опишіть, що змінити. "
+                      "Або просто відповідь на файл дослідження (правка дослідження) чи на анонс (бот спитає, що міняти). "
+                      "Точкові «старе → нове» теж працюють: фрагмент, якого немає в анонсі, бот шукає в дослідженні.")
             if research is not None:
-                tg_document(f"{idea['id']}-research.md", research.encode("utf-8"),
-                            f"💎 «{idea['title']}» — повне дослідження для Монобази (на погодження разом з анонсом нижче).")
+                result, _ = tg_document(f"{idea['id']}-research.md", research.encode("utf-8"),
+                                        f"💎 «{idea['title']}» — повне дослідження для Монобази (на погодження разом з "
+                                        "анонсом нижче). Відповідь на цей файл своїми словами — правка дослідження.")
+                if result:
+                    self.state["messages"][str(result["message_id"])] = {"kind": "revise", "idea": idea["id"],
+                                                                         "target": "research"}
             digest = self.review_digest(idea, body)
         return self.send_text_parts(
             idea, body,
@@ -1937,6 +2014,7 @@ class Bot:
             + edit_hint("побажання своїми словами (напр. «скороти вступ») — текст доопрацюють, "
                         "змінивши лише потрібне місце."),
             kb([("✅ Готово", f"done:{idea['id']}"), ("🔀 Змінити формат", f"fmt:{idea['id']}")],
+               self.base_revise_row(idea),
                [("🗑 Скасувати тему", f"drop:{idea['id']}")]),
             {"kind": "thread", "idea": idea["id"], "sha": digest})
 
