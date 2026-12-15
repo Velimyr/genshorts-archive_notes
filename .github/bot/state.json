@@ -591,7 +591,8 @@
     "idea:2026-12-15-09": 2653,
     "idea:2026-12-15-10": 2654,
     "thread:2026-12-15-01:83a071284d772acf": 2662,
-    "thread:2026-12-15-01:ea6badb26ed6a769": 2672
+    "thread:2026-12-15-01:ea6badb26ed6a769": 2672,
+    "thread:2026-12-15-01:ca30608932c6bb15": 2678
   },
   "messages": {
     "4": {
@@ -8068,6 +8069,26 @@
       "kind": "thread",
       "idea": "2026-12-15-01",
       "sha": "ea6badb26ed6a769"
+    },
+    "2675": {
+      "kind": "revise",
+      "idea": "2026-12-15-01",
+      "target": "research"
+    },
+    "2676": {
+      "kind": "thread",
+      "idea": "2026-12-15-01",
+      "sha": "ca30608932c6bb15"
+    },
+    "2677": {
+      "kind": "thread",
+      "idea": "2026-12-15-01",
+      "sha": "ca30608932c6bb15"
+    },
+    "2678": {
+      "kind": "thread",
+      "idea": "2026-12-15-01",
+      "sha": "ca30608932c6bb15"
     }
   },
   "approved_threads": {
@@ -11034,13 +11055,11 @@
   "report_week": "2026-44",
   "dashboard": {
     "mid": 2611,
-    "sha": "d9bc2907b8c59a6c",
-    "at": "2026-12-15T21:27:38+00:00"
+    "sha": "2b7274eab6d69ee5",
+    "at": "2026-12-15T21:28:42+00:00"
   },
   "token_reminded": "2026-47",
   "auto_write_slot": "2026-12-15T21",
-  "send_now": [
-    "2026-12-15-01"
-  ],
+  "send_now": [],
   "pending_revisions": {}
 }
