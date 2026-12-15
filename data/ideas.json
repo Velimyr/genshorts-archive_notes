@@ -18807,7 +18807,7 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "ready",
+        "status": "revise",
         "file": "data/texts/2026-12-15-01/thread.md",
         "research_file": "data/texts/2026-12-15-01/research.md"
       },
@@ -18819,7 +18819,14 @@
         "status": "none",
         "telegram_message_id": null
       },
-      "revisions": [],
+      "revisions": [
+        {
+          "kind": "thread",
+          "target": "announce",
+          "text": "Повну статтю з інструкцією як шукати і що можна знайти — читайте у Монобазі",
+          "at": "2026-12-15T21:18:07+00:00"
+        }
+      ],
       "history": [
         {
           "at": "2026-12-15T20:44:59+00:00",
@@ -18836,6 +18843,10 @@
         {
           "at": "2026-12-15T21:11:15+00:00",
           "event": "thread ready"
+        },
+        {
+          "at": "2026-12-15T21:18:07+00:00",
+          "event": "thread revision requested (announce)"
         }
       ],
       "photo_error": "Пошук фото не вдався: Wikimedia Commons відповідав «too many requests» (API і сервер файлів, HTTP 429, після кількох повторів із паузами), Openverse обмежив запити на ~4 години; кандидатів не вдалося перевірити."
