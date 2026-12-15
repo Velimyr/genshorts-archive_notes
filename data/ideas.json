@@ -18807,8 +18807,9 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "requested",
-        "file": null
+        "status": "ready",
+        "file": "data/texts/2026-12-15-01/thread.md",
+        "research_file": "data/texts/2026-12-15-01/research.md"
       },
       "script": {
         "status": "none",
@@ -18831,8 +18832,13 @@
         {
           "at": "2026-12-15T20:49:32+00:00",
           "event": "thread requested in telegram"
+        },
+        {
+          "at": "2026-12-15T21:11:15+00:00",
+          "event": "thread ready"
         }
-      ]
+      ],
+      "photo_error": "Пошук фото не вдався: Wikimedia Commons відповідав «too many requests» (API і сервер файлів, HTTP 429, після кількох повторів із паузами), Openverse обмежив запити на ~4 години; кандидатів не вдалося перевірити."
     },
     {
       "id": "2026-12-15-02",
