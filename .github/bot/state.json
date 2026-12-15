@@ -7957,6 +7957,9 @@
     },
     "2634": {
       "kind": "menu"
+    },
+    "2635": {
+      "kind": "when"
     }
   },
   "approved_threads": {
@@ -9892,7 +9895,12 @@
       },
       "approved_at": "2026-12-15T08:50:21+00:00",
       "posted": false,
-      "publish_at": "2026-12-15T16:00:00+02:00"
+      "publish_at": "2026-12-15T16:00:00+02:00",
+      "attempts": 0,
+      "test_id": "337",
+      "test_permalink": "https://t.me/testvelimyr/337",
+      "test_posted_at": "2026-12-15T14:00:26+00:00",
+      "main_at": "2026-12-15T18:51:00+02:00"
     }
   },
   "asked": {
@@ -10913,8 +10921,8 @@
   "report_week": "2026-44",
   "dashboard": {
     "mid": 2611,
-    "sha": "d5c01efc185a8d11",
-    "at": "2026-12-15T13:05:28+00:00"
+    "sha": "8c79a5061e24e181",
+    "at": "2026-12-15T14:00:27+00:00"
   },
   "token_reminded": "2026-47",
   "auto_write_slot": "2026-12-15T15",
