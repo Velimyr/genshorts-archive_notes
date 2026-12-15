@@ -10851,16 +10851,18 @@
   },
   "last_topic": "Генеалогія",
   "fired_at": {
-    "texts": "2026-12-05T10:00:47+00:00",
+    "texts": "2026-12-15T07:51:16+00:00",
     "ideas": "2026-11-25T07:08:50+00:00",
     "analytics": "2026-11-01T16:00:27+00:00"
   },
-  "revive_count": {},
+  "revive_count": {
+    "texts": 1
+  },
   "report_week": "2026-44",
   "dashboard": {
     "mid": 2611,
-    "sha": "b3ddf6cbc9afd5d0",
-    "at": "2026-12-15T07:51:00+00:00"
+    "sha": "c18846d39c2c72f6",
+    "at": "2026-12-15T07:51:16+00:00"
   },
   "token_reminded": "2026-47",
   "auto_write_slot": "2026-12-15T09",
