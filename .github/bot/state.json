@@ -9894,13 +9894,18 @@
         "credit": "Kajetan Wincenty Kielisiński / Національна бібліотека Польщі / Wikimedia Commons, Public domain"
       },
       "approved_at": "2026-12-15T08:50:21+00:00",
-      "posted": false,
+      "posted": true,
       "publish_at": "2026-12-15T16:00:00+02:00",
       "attempts": 0,
       "test_id": "337",
       "test_permalink": "https://t.me/testvelimyr/337",
       "test_posted_at": "2026-12-15T14:00:26+00:00",
-      "main_at": "2026-12-15T18:51:00+02:00"
+      "main_at": "2026-12-15T18:51:00+02:00",
+      "posted_at": "2026-12-15T16:55:26+00:00",
+      "permalink": "https://t.me/archivist_notes/631",
+      "posted_ids": [
+        "631"
+      ]
     }
   },
   "asked": {
@@ -10921,8 +10926,8 @@
   "report_week": "2026-44",
   "dashboard": {
     "mid": 2611,
-    "sha": "fc478c6f9f9d48d0",
-    "at": "2026-12-15T16:05:25+00:00"
+    "sha": "b629d3c129ea0da4",
+    "at": "2026-12-15T16:55:27+00:00"
   },
   "token_reminded": "2026-47",
   "auto_write_slot": "2026-12-15T18",
