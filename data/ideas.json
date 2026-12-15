@@ -18807,7 +18807,7 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "revise",
+        "status": "ready",
         "file": "data/texts/2026-12-15-01/thread.md",
         "research_file": "data/texts/2026-12-15-01/research.md"
       },
@@ -18847,6 +18847,10 @@
         {
           "at": "2026-12-15T21:18:07+00:00",
           "event": "thread revision requested (announce)"
+        },
+        {
+          "at": "2026-12-15T21:20:00+00:00",
+          "event": "thread ready"
         }
       ],
       "photo_error": "Пошук фото не вдався: Wikimedia Commons відповідав «too many requests» (API і сервер файлів, HTTP 429, після кількох повторів із паузами), Openverse обмежив запити на ~4 години; кандидатів не вдалося перевірити."
