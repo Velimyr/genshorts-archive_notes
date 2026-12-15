@@ -18777,6 +18777,507 @@
         "page": "https://imgflip.com/memegenerator/131158938/stand-up-dinosaur",
         "lines": 2
       }
+    },
+    {
+      "id": "2026-12-15-01",
+      "proposed_at": "2026-12-15",
+      "stream": "base",
+      "rubric": "document",
+      "title": "Як читати архівно-кримінальну справу репресованого предка (1930-ті)",
+      "summary": "Тип 8 «Репресовані предки». Розбір архівно-слідчої справи 1937–1938 рр. за дисертаційним авторефератом Е. Петровського й фондом 6 (Р) ГДА СБУ: частини справи, чому протоколам допитів не можна вірити на слово, як і до якого архіву подати запит. Читач навчиться скласти запит і перевіряти протокол іншими документами. Не верифіковано: Порядок і строки запиту до архіву перевірити на сайті архіву перед публікацією.",
+      "why_now": "",
+      "sources": [
+        "https://onu.edu.ua/pub/bank/userfiles/files/science/totalitarizm/doslid/petrovsky-avtoreferat.pdf",
+        "https://intranet.vspu.edu.ua/nzhist/index.php/nzhist/article/view/1069",
+        "https://uinp.gov.ua/dostup-do-arhivnoyi-informaciyi-represyvnyh-organiv/multymediyni-prezentaciyi/mayster-klas-yak-diznatys-istoriyu-svoyeyi-rodyny/mayster-klas-yak-diznatys-istoriyu-svoyeyi-rodyny-pdf/pdf",
+        "https://www.radiosvoboda.org/a/1467219.html",
+        "https://www.radiosvoboda.org/a/archive-kgb/31259206.html",
+        "https://armyinform.com.ua/2021/12/13/vidteper-dokumenty-nkvs-pro-represovanyh-u-krymu-dostupni-onlajn/"
+      ],
+      "refs": [
+        "ГДА СБУ, ф. 6 (Р) «Фонд кримінальних справ. Припинений» (за armyinform.com.ua, 13.12.2021)",
+        "Петровський Е. П. Архівно-слідчі справи як джерело вивчення історії репресій в Україні у 1937–1938 роках: автореф. дис. … канд. іст. наук. Київ, 2006",
+        "Караджиєв М. Fabrication of cases during the period of the «great terror»: the archival-investigative case of Petro Drozdenko // Наукові записки ВДПУ ім. М. Коцюбинського. Серія: Історія. 2025. № 52. С. 68–73. DOI 10.31652/2411-2143-2025-52-68-73"
+      ],
+      "base_type": 8,
+      "series": {
+        "name": "Репресовані предки",
+        "issue": 1
+      },
+      "images": [],
+      "status": "proposed",
+      "thread": {
+        "status": "none",
+        "file": null
+      },
+      "script": {
+        "status": "none",
+        "file": null
+      },
+      "video": {
+        "status": "none",
+        "telegram_message_id": null
+      },
+      "revisions": [],
+      "history": [
+        {
+          "at": "2026-12-15T20:44:59+00:00",
+          "event": "proposed by ideas routine"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-02",
+      "proposed_at": "2026-12-15",
+      "stream": "base",
+      "rubric": "military",
+      "title": "Вояк УГА й армії УНР 1917–1921: де шукати його документи",
+      "summary": "Тип 9 «Військові документи». Розподіл документів УГА й армії УНР між ЦДІАЛ у Львові (ф. 581, 749, 753) і ЦДАВО (ф. 1073, 1075, 1078): списки, відомості, накази, інтерновані. Читач навчиться за типом документа вибрати архів і фонд та читати шифр фонд-опис-справа. Не верифіковано: Особові й нагородні справи конкретними шифрами не верифіковано.",
+      "why_now": "",
+      "sources": [
+        "https://www.istorstudio.kubg.edu.ua/index.php/journal/article/download/262/347/866",
+        "https://uk.wikisource.org/wiki/Список_фондів_Центрального_державного_історичного_архіву_України,_м._Львів_(з_зазначенням_кількості_описів)",
+        "https://uk.wikisource.org/wiki/Архів:ЦДАВО",
+        "http://vnv.asv.gov.ua/article/view/153707",
+        "https://resource.history.org.ua/item/0014628",
+        "https://uk.wikipedia.org/wiki/Центральний_державний_історичний_архів_України_(Львів)"
+      ],
+      "refs": [
+        "ЦДІАЛ, ф. 581, оп. 1, спр. 205: списки військовослужбовців української армії у Відні (за Стецишином)",
+        "ЦДІАЛ, ф. 581, оп. 1, спр. 189: відомості про виплату допомоги військовослужбовцям та їхнім родинам",
+        "ЦДІАЛ, ф. 581, оп. 1, спр. 199: книга обліку видачі платні військовослужбовцям української армії у Відні",
+        "ЦДАВО, ф. 1075: Військове міністерство УНР (1918–1929, 1326 справ); ф. 1078: Головне управління Генерального штабу УНР (за Вікіджерелами)",
+        "Стецишин О. Діяльність Збірної станиці Української національної армії у Відні … // Київські історичні студії. 2021. № 1 (12). DOI 10.28925/2524-0757.2021.12",
+        "Бураков Ю. В. Військове будівництво ЗУНР // Військово-науковий вісник. 2018. № 30. DOI 10.33577/2313-5603.30.2018.70-81",
+        "Центральний державний історичний архів України, м. Львів: Путівник. Львів–Київ, 2001"
+      ],
+      "base_type": 9,
+      "series": {
+        "name": "Військові документи",
+        "issue": 1
+      },
+      "images": [],
+      "status": "proposed",
+      "thread": {
+        "status": "none",
+        "file": null
+      },
+      "script": {
+        "status": "none",
+        "file": null
+      },
+      "video": {
+        "status": "none",
+        "telegram_message_id": null
+      },
+      "revisions": [],
+      "history": [
+        {
+          "at": "2026-12-15T20:44:59+00:00",
+          "event": "proposed by ideas routine"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-03",
+      "proposed_at": "2026-12-15",
+      "stream": "base",
+      "rubric": "myths",
+      "title": "«Ми з козаків»: як перевірити легенду за описами, ревізіями й списками",
+      "summary": "Тип 17 «Родинна легенда проти документа». Різниця між реєстровими й виборними козаками, підпомічниками та посполитими і ланцюжок джерел: реєстр 1649 р., компути, описи Лівобережжя 1760–70-х, ревізії 1782 р. Читач навчиться відрізняти статус від прізвища «Козак» і шукати підтвердження в ЦДІАК та обласних архівах. Не верифіковано: Дати реєстру 1649 р. у джерелах розходяться; розбір козаків 1783 р. потребує додаткової наукової праці.",
+      "why_now": "",
+      "sources": [
+        "https://nashipredki.com/archive/tsgiau-kiev/fond-57/opis-1",
+        "https://periodicals.karazin.ua/history/article/download/25232/22592",
+        "https://history.znu.edu.ua/index.php/journal/article/download/1788/1665/3197",
+        "https://nasu-periodicals.org.ua/index.php/uhj/article/download/8002/2022-5-14/14686",
+        "https://uk.wikipedia.org/wiki/Виборні_козаки",
+        "https://uk.wikipedia.org/wiki/Реєстрове_козацтво",
+        "https://www.encyclopediaofukraine.com/pages%5CZ%5CB%5CZborivTreatyof.htm"
+      ],
+      "refs": [
+        "ЦДІАК, ф. 57, оп. 1, спр. 148: іменна відомість міщан, записаних у козаки (1768); назву фонду звірити з описом ЦДІАК (за nashipredki.com)",
+        "ЦДІАК, ф. 57, оп. 1, спр. 144: подвірний перепис жителів Ніжинського полку, 1771",
+        "ДАХО, ф. 31, оп. 141, спр. 39 і 51: ревізькі казки Харківського намісництва 1782 р. (за статтею Воротинцевої, DOI 10.26565/2220-7929-2024-66-02)",
+        "Мільчев В. І. Основні зібрання джерел з соціальної історії запорозького козацтва XVIII ст. в архівосховищах України",
+        "«Списки про шляхетство» 1762 р.: маловідоме джерело до історії козацької старшини // Український історичний журнал. 2022. № 5. DOI 10.15407/uhj2022.05.177"
+      ],
+      "base_type": 17,
+      "series": {
+        "name": "Родинна легенда проти документа",
+        "issue": 1
+      },
+      "images": [],
+      "status": "proposed",
+      "thread": {
+        "status": "none",
+        "file": null
+      },
+      "script": {
+        "status": "none",
+        "file": null
+      },
+      "video": {
+        "status": "none",
+        "telegram_message_id": null
+      },
+      "revisions": [],
+      "history": [
+        {
+          "at": "2026-12-15T20:44:59+00:00",
+          "event": "proposed by ideas routine"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-04",
+      "proposed_at": "2026-12-15",
+      "stream": "base",
+      "rubric": "women",
+      "title": "Жіноча лінія: дівоче прізвище, посаг і віно в метриках та актових книгах",
+      "summary": "Тип 20 «Жіноча лінія». Як дійти до дівочого прізвища через записи про шлюб, батьків і хрещених та через посаг і віно в актових книгах; жіночі форми прізвищ. Опора: FamilySearch Wiki про церковні книги (ЦДІАЛ, ф. 618 і 201), стаття М. Гарасимчук про посаг у Самбірській економії та праця П. Злотковського про жіночі антропоніми. Читач навчиться будувати пошук по матері й бабусі. Не верифіковано: Шифри шлюбних обшуків і духівниць не верифіковано.",
+      "why_now": "",
+      "sources": [
+        "https://www.familysearch.org/en/wiki/Ukraine_Genealogy",
+        "https://www.familysearch.org/en/wiki/Ukraine_Naming_Customs",
+        "https://www.familysearch.org/en/wiki/Ukraine_Church_Records",
+        "https://www.familysearch.org/search/collection/1771086",
+        "https://journals.umcs.pl/sb/article/download/8600/7281",
+        "https://nasu-periodicals.org.ua/index.php/uhj/article/download/29589/23679/46851"
+      ],
+      "refs": [
+        "ЦДІАЛ, ф. 618 «Римо-католицькі метричні книги», оп. 2 (за FamilySearch Wiki)",
+        "ЦДІАЛ, ф. 201 «Греко-католицька митрополича консисторія» (за FamilySearch Wiki)",
+        "Гарасимчук М. Є. Посаг, віно та «внесення» у шлюбній практиці мешканців Самбірської економії першої третини XVII ст. // Український історичний журнал. 2015. № 6. С. 29–",
+        "Złotkowski P. Structural and Semantic Types of Historical Female Anthroponyms … // Studia Białorutenistyczne. 2019. Vol. 13. P. 365–385. DOI 10.17951/sb.2019.13.365-385"
+      ],
+      "base_type": 20,
+      "series": {
+        "name": "Жіноча лінія",
+        "issue": 1
+      },
+      "images": [],
+      "status": "proposed",
+      "thread": {
+        "status": "none",
+        "file": null
+      },
+      "script": {
+        "status": "none",
+        "file": null
+      },
+      "video": {
+        "status": "none",
+        "telegram_message_id": null
+      },
+      "revisions": [],
+      "history": [
+        {
+          "at": "2026-12-15T20:44:59+00:00",
+          "event": "proposed by ideas routine"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-05",
+      "proposed_at": "2026-12-15",
+      "stream": "base",
+      "rubric": "migrations",
+      "title": "Українці в Канаді 1891–1914: від гомстеду до пасажирських списків",
+      "summary": "Тип 15 «Розшук за кордоном». Маршрут пошуку в Library and Archives Canada й провінційних архівах: база Land Grants of Western Canada (RG 15, RG 68), пасажирські списки, homestead files в Альберті. Читач навчиться йти від прізвища до файлу гомстеду і розуміти позначки «Austrian», «Galician», «Bukovinian», «Ruthenian». Не верифіковано: Номери RG для пасажирських списків і сторінки LAC про переписи не верифіковано.",
+      "why_now": "",
+      "sources": [
+        "https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history/immigration/ukrainian-immigrants-1891-1930.html",
+        "https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history/ethno-cultural/ukrainian-canadians.html",
+        "https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history/immigration/passenger-lists-1865-1935.html",
+        "https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history/land-records.html",
+        "https://www.provincialarchives.alberta.ca/sites/default/files/2020-09/Homestead Records.pdf",
+        "https://journals.uvic.ca/index.php/corvette/article/view/13532/4343"
+      ],
+      "refs": [
+        "LAC, база «Land Grants of Western Canada, 1870–1930»: патенти в серіях RG 15 і RG 68",
+        "LAC, MG31 D69: Vladimir Julian Kaye fonds (нотатки про ранніх українських поселенців)",
+        "Provincial Archives of Alberta: homestead application files (мікрофільми)",
+        "Hufnagel M. By Force or By Choice: Ukrainian Settlement Patterns on the Canadian Prairies // The Corvette. 2014–2015. Vol. 3, No. 1"
+      ],
+      "base_type": 15,
+      "series": {
+        "name": "Розшук за кордоном",
+        "issue": 1
+      },
+      "images": [],
+      "status": "proposed",
+      "thread": {
+        "status": "none",
+        "file": null
+      },
+      "script": {
+        "status": "none",
+        "file": null
+      },
+      "video": {
+        "status": "none",
+        "telegram_message_id": null
+      },
+      "revisions": [],
+      "history": [
+        {
+          "at": "2026-12-15T20:44:59+00:00",
+          "event": "proposed by ideas routine"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-06",
+      "proposed_at": "2026-12-15",
+      "stream": "base",
+      "rubric": "document",
+      "title": "Польські переписи 1921 і 1931: що питали й де шукати родину на Волині",
+      "summary": "Тип 18 «Переписи й статистика». Що питали в 1921 р. (віросповідання, narodowość) і в 1931 р. (віросповідання, мова), що зберіглося (зведені підсумки Statystyka Polski, Skorowidz miejscowości) і чого не варто чекати (іменні аркуші, найімовірніше, не збереглися). Читач навчиться користуватися таблицями по гмінах і селах. Не верифіковано: Архівних шифрів не верифіковано: потрібно знайти в szukajwarchiwach перед публікацією.",
+      "why_now": "",
+      "sources": [
+        "https://polishorigins.com/blog/general-censuses-of-poland/",
+        "https://stat.gov.pl/en/news/90-years-ago-on-december-9-1931-statistics-poland-conducted-the-second-census-%2C80%2C1.html",
+        "https://stat.gov.pl/portal-edukacyjny/historia-statystyki/historia-spisow-powszechnych/powolanie-gus-i-spis-ludnosci-w-1931-roku",
+        "https://en.wikipedia.org/wiki/1921_Polish_census",
+        "https://en.wikipedia.org/wiki/1931_Polish_census",
+        "https://zbc.uz.zgora.pl/repozytorium//Content/83921/17_vaculik_wolyn.pdf",
+        "https://www.czasopisma.uni.lodz.pl/zwiej/article/download/26282/26036/65227",
+        "https://bazhum.muzhp.pl/media/texts/niepodlegosc-i-pamiec/2008-tom-15-numer-1-27-1/niepodleglosc_i_pamiec-r2008-t15-n1_27_1_-s177-203.pdf"
+      ],
+      "refs": [
+        "Vaculík J. Wołyń – poszukiwania tożsamości wśród ludności // Rocznik Lubuski. T. 35, cz. 1. 2009. S. 245–247",
+        "Drugi powszechny spis ludności z dnia 9 XII 1931 r. Statystyka Polski, seria C, z. 70: Województwo Wołyńskie. Warszawa, 1938",
+        "Skorowidz miejscowości Rzeczypospolitej Polskiej, t. IX: Województwo Wołyńskie",
+        "Rzepkowski A. Organizacja i przebieg pierwszego powszechnego spisu ludności w II Rzeczypospolitej // Zeszyty Wiejskie. DOI 10.18778/1506-6541.6.17",
+        "Kęsik J. Województwo wołyńskie pod rządami Henryka Józewskiego // Niepodległość i Pamięć. 2008. 15/1 (27). S. 177–203"
+      ],
+      "base_type": 18,
+      "series": {
+        "name": "Переписи й статистика",
+        "issue": 1
+      },
+      "images": [],
+      "status": "proposed",
+      "thread": {
+        "status": "none",
+        "file": null
+      },
+      "script": {
+        "status": "none",
+        "file": null
+      },
+      "video": {
+        "status": "none",
+        "telegram_message_id": null
+      },
+      "revisions": [],
+      "history": [
+        {
+          "at": "2026-12-15T20:44:59+00:00",
+          "event": "proposed by ideas routine"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-07",
+      "proposed_at": "2026-12-15",
+      "stream": "base",
+      "rubric": "ancestors",
+      "title": "Юдейські метрики в Україні: де лежать книги казенних рабинів і як їх знайти",
+      "summary": "Тип 13 «Конфесійні метрики». Юдейські метричні книги імперської частини України й Галичини: що де зберігається (інвентар Gesher Galicia для ЦДІАЛ ф. 701, FHL-мікрофільми за переліком JewishGen), чим вони відрізняються від християнських. Читач навчиться знаходити книги за містечком через FamilySearch, JewishGen і Gesher Galicia. Не верифіковано: Шифри ЦДІАК/обласних архівів для юдейських книг і наукової статті українською не знайдено.",
+      "why_now": "",
+      "sources": [
+        "https://www.jewishgen.org/Ukraine/OTW_MicrofilmsFHL.asp",
+        "https://geshergalicia.org/vital-records",
+        "https://jri-poland.org/blog/lviv-metrical-records/",
+        "https://www.geshergalicia.org/projects/vital-records-census/",
+        "https://www.jewishgen.org/Ukraine/GST_SIGProjects.asp",
+        "https://en.wikipedia.org/wiki/Crown_rabbi_(Russia)",
+        "https://www.familysearch.org/en/search/collection/4426190"
+      ],
+      "refs": [
+        "ЦДІАЛ, ф. 701, серія 1: єврейські метричні записи галицьких містечок (за інвентарем Gesher Galicia)",
+        "AGAD, ф. 300 і ф. 307: індексні книги й документи про метричні записи (за інвентарем Gesher Galicia)",
+        "FHL, мікрофільми «Metrical books 1875–1918» (Чернігівщина, Таврія) за переліком JewishGen Ukraine SIG",
+        "Gesher Galicia: Vital Records Inventory"
+      ],
+      "base_type": 13,
+      "series": {
+        "name": "Конфесійні метрики",
+        "issue": 1
+      },
+      "images": [],
+      "status": "proposed",
+      "thread": {
+        "status": "none",
+        "file": null
+      },
+      "script": {
+        "status": "none",
+        "file": null
+      },
+      "video": {
+        "status": "none",
+        "telegram_message_id": null
+      },
+      "revisions": [],
+      "history": [
+        {
+          "at": "2026-12-15T20:44:59+00:00",
+          "event": "proposed by ideas routine"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-08",
+      "proposed_at": "2026-12-15",
+      "stream": "base",
+      "rubric": "language",
+      "title": "Цифри, титла й дати «від створення світу» в кириличних записах",
+      "summary": "Тип 10 «Палеографія». Кирилична система числення (а=1, в=2, знак ҂ для тисяч), дати «від створення світу» (віднімати 5508 або 5509, рік починався 1 вересня), різниця юліанського й григоріанського календарів. Читач навчиться переводити запис на кшталт ҂ЗРИІ у сучасну дату. Не верифіковано: Практикум на реальному аркуші потребує оцифрованої справи з шифром: перед написанням знайти.",
+      "why_now": "",
+      "sources": [
+        "https://uk.wikipedia.org/wiki/Кирилична_система_числення",
+        "https://uk.wikisource.org/wiki/Краєзнавцю_про_вимірювання/Неправду_кажуть_всі_календарі",
+        "https://www.encyclopediaofukraine.com/pages/P/A/Paleography.htm",
+        "https://en.wikipedia.org/wiki/Byzantine_calendar",
+        "https://uk.wikipedia.org/wiki/Юліанський_календар",
+        "https://www.myheritage.com/wiki/Church_records_in_Ukraine"
+      ],
+      "refs": [
+        "Каленюк С. П. Краєзнавцю про вимірювання / Неправду кажуть всі календарі. Лисичанськ, 2011. С. 100–113",
+        "Bilokin S., Horbach O. Paleography // Encyclopedia of Ukraine. Vol. 3. 1993",
+        "Панашенко В. Палеографія українського скоропису другої половини XVII ст. Київ, 1974",
+        "Різник М. Письмо і шрифт. Київ, 1978"
+      ],
+      "base_type": 10,
+      "series": {
+        "name": "Палеографія і читання документа",
+        "issue": 1
+      },
+      "images": [],
+      "status": "proposed",
+      "thread": {
+        "status": "none",
+        "file": null
+      },
+      "script": {
+        "status": "none",
+        "file": null
+      },
+      "video": {
+        "status": "none",
+        "telegram_message_id": null
+      },
+      "revisions": [],
+      "history": [
+        {
+          "at": "2026-12-15T20:44:59+00:00",
+          "event": "proposed by ideas routine"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-09",
+      "proposed_at": "2026-12-15",
+      "stream": "base",
+      "rubric": "local",
+      "title": "Махнівка: від інвентарів 1773–1846 до метрик і ревізій — містечко за століття",
+      "summary": "Тип 4 «Мікроісторія села за століття». Махнівка (тепер село Хмільницького р-ну): інвентарі ЦДІАК 2-1-73 (1773), ЦДІАК 49-3-212 (1795), ДАКО 11-1-15 (1846), ревізькі казки ДАКО 280-2-267 (1811) і метрики ЦДІАК 1046-1. Читач навчиться зшивати історію одного поселення з інвентарів, ревізій і метрик. Не верифіковано: Дані Вікіпедії про заснування (1410) і власників потребують підтвердження; Słownik geograficzny не відкрито.",
+      "why_now": "",
+      "sources": [
+        "https://inventarium.org.ua/record/62a87f87-8156-4263-944c-d09011184b93",
+        "https://inventarium.org.ua/record/86497ec3-f72a-4def-b7bf-66b5a299a92e",
+        "https://inventarium.org.ua/record/925b6c61-4656-41e4-a3e6-4daa1d886a7c",
+        "https://uk.wikipedia.org/wiki/Махнівка_(Хмільницький_район)",
+        "https://uk.wikisource.org/wiki/Архів:ДАКО/280/2/267",
+        "https://genealogia.com.ua/naseleni-punkty/makhnivka-makhnivskyi-povit/"
+      ],
+      "refs": [
+        "ЦДІАК 2-1-73: актова книга 1773 р., інвентар Махнівки (Інвентаріум)",
+        "ЦДІАК 49-3-212: інвентар Махнівського ключа, 1795",
+        "ДАКО 11-1-15: інвентарі по Махнівському повіту, 1846",
+        "ДАКО 280-2-267: ревізькі казки шляхти Махнівського повіту, 1811",
+        "ЦДІАК 1046-1: метричні книги Махнівки, 1836–1916 (за каталогом genealogia.com.ua)",
+        "Історія міст і сіл Української РСР: Вінницька область. Київ, 1972"
+      ],
+      "base_type": 4,
+      "series": {
+        "name": "Мікроісторія села",
+        "issue": 1
+      },
+      "images": [],
+      "status": "proposed",
+      "thread": {
+        "status": "none",
+        "file": null
+      },
+      "script": {
+        "status": "none",
+        "file": null
+      },
+      "video": {
+        "status": "none",
+        "telegram_message_id": null
+      },
+      "revisions": [],
+      "history": [
+        {
+          "at": "2026-12-15T20:44:59+00:00",
+          "event": "proposed by ideas routine"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-15-10",
+      "proposed_at": "2026-12-15",
+      "stream": "base",
+      "rubric": "names",
+      "title": "Як писарі змінювали імена й прізвища: варіанти написання й пошук за ними",
+      "summary": "Тип 11 «Імена й прізвища в документах». Нестійкі пари імен (Fedor/Teodor, Semen/Shymon), польський вплив у антропонімії XVI–XVII ст., варіанти суфіксів і транслітерації. Читач навчиться добирати варіанти прізвища для пошуку в індексах і книгах. Не верифіковано: Мадяризацію, латинізацію й первинні шифри справ не верифіковано.",
+      "why_now": "",
+      "sources": [
+        "https://ceeol.com/search/article-detail?id=994324",
+        "https://www.czasopisma.pan.pl//Content/124139/PDF/2022-01-SOR-13-Yashchuk.pdf",
+        "https://philology.lnu.edu.ua/wp-content/uploads/2022/12/Smolianska-Antroponimiia-Opysiv-Livoberezhnoi-Ukrainy-.pdf",
+        "https://eprints.zu.edu.ua/44703/1/1.pdf",
+        "https://teletype.in/@ukr_free_genealogy/Poshuk-na-FS-2-11-08",
+        "https://teletype.in/@ukr_free_genealogy/Hreko-katolycki-metryky-Vstup-02-02",
+        "https://uk.wikipedia.org/wiki/Прізвище"
+      ],
+      "refs": [
+        "Ящук Л. Відображення українсько-польських мовних контактів в антропонімії Житомирщини XVI–XVII ст. // Studia Interkulturowe Europy Środkowo-Wschodniej. 2021. Вип. 14. С. 148–160",
+        "Ящук Л., Литвинчук О. Словотвірні варіанти чоловічих власних особових імен луцької замкової книги 1560–1561 рр. // Slavia Orientalis. 2022. T. LXXI, № 1. DOI 10.24425/slo.2022.141154",
+        "Смолянська А. В. Антропонімія «Описів Лівобережної України кінця XVIII – початку XIX ст.». Львів, 2022",
+        "Масенко Л. Т. Українські імена і прізвища. Київ, 1990"
+      ],
+      "base_type": 11,
+      "series": {
+        "name": "Імена й прізвища в документах",
+        "issue": 1
+      },
+      "images": [],
+      "status": "proposed",
+      "thread": {
+        "status": "none",
+        "file": null
+      },
+      "script": {
+        "status": "none",
+        "file": null
+      },
+      "video": {
+        "status": "none",
+        "telegram_message_id": null
+      },
+      "revisions": [],
+      "history": [
+        {
+          "at": "2026-12-15T20:44:59+00:00",
+          "event": "proposed by ideas routine"
+        }
+      ]
     }
   ]
 }
