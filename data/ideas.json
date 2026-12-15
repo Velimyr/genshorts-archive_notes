@@ -17785,8 +17785,8 @@
       },
       "status": "approved",
       "thread": {
-        "status": "requested",
-        "file": null
+        "status": "ready",
+        "file": "data/texts/2026-11-18-13/thread.md"
       },
       "script": {
         "status": "none",
@@ -17809,6 +17809,10 @@
         {
           "at": "2026-12-15T10:00:30+00:00",
           "event": "thread requested automatically"
+        },
+        {
+          "at": "2026-12-15T10:05:00+00:00",
+          "event": "thread ready"
         }
       ]
     },
