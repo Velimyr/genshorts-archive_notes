@@ -18807,7 +18807,7 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "ready",
+        "status": "revise",
         "file": "data/texts/2026-12-15-01/thread.md",
         "research_file": "data/texts/2026-12-15-01/research.md"
       },
@@ -18825,6 +18825,12 @@
           "target": "announce",
           "text": "Повну статтю з інструкцією як шукати і що можна знайти — читайте у Монобазі",
           "at": "2026-12-15T21:18:07+00:00"
+        },
+        {
+          "kind": "thread",
+          "target": "research",
+          "text": "Розділ \"Розбір кейсу: справа Петра Дрозденка\" прибери він зайвий",
+          "at": "2026-12-15T21:27:37+00:00"
         }
       ],
       "history": [
@@ -18851,6 +18857,10 @@
         {
           "at": "2026-12-15T21:20:00+00:00",
           "event": "thread ready"
+        },
+        {
+          "at": "2026-12-15T21:27:37+00:00",
+          "event": "thread revision requested (research)"
         }
       ],
       "photo_error": "Пошук фото не вдався: Wikimedia Commons відповідав «too many requests» (API і сервер файлів, HTTP 429, після кількох повторів із паузами), Openverse обмежив запити на ~4 години; кандидатів не вдалося перевірити."
