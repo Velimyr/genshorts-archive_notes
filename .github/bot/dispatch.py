@@ -152,6 +152,7 @@ BASE_HOSTS = ("base.monobank.ua", "monobase.com.ua")
 BASE_TIER = "Друг архівіста"  # рівень доступу до допису в Монобазі
 BASE_TARGETS = {"announce": "анонс", "research": "дослідження", "both": "анонс і дослідження"}
 BASE_ANNOUNCE_SOFT = 2500  # бажана межа анонсу; абсолютна — TG_POST_LIMIT
+BASE_REMIND_HOURS = (10, 15)  # у день анонсу без посилання — нагадати опублікувати допис у Монобазі (за Києвом)
 BASE_URL_RE = re.compile(r"https?://\S+", re.IGNORECASE)
 
 
@@ -658,7 +659,8 @@ class Bot:
         return tg_post_text(body)
 
     def base_waiting(self, idea: dict | None) -> bool:
-        """Анонс Монобази погоджено, але посилання на допис у Монобазі ще немає."""
+        """Анонс Монобази погоджено (можливо, вже заплановано), але посилання на допис у Монобазі ще немає.
+        Планувати це не заважає: допис у Монобазі автор публікує в день анонсу, а анонс без посилання не виходить."""
         thread = (idea or {}).get("thread", {}).get("status")
         return self.category(idea) == "B" and not (idea or {}).get("base_url") \
             and thread in ("approved", "queued", "scheduled")
@@ -682,19 +684,16 @@ class Bot:
         self.state["awaiting"] = {"kind": "base_url", "idea": idea["id"], "at": now()}
         self.send(f"🔗 Надішли посилання на допис у Монобазі для «{idea['title']}» — відповіддю на це "
                   f"повідомлення або просто наступним повідомленням.\nПриймаю лише https:// на "
-                  f"{' або '.join(BASE_HOSTS)}. Доки посилання немає, анонс не планується.",
+                  f"{' або '.join(BASE_HOSTS)}. Без посилання анонс не публікується.",
                   None, {"kind": "base_url", "idea": idea["id"]})
 
     def after_base_approved(self, idea: dict) -> None:
-        """Після «✅ Готово» для Монобази: дослідження файлом → посилання → фінальна перевірка анонсу."""
+        """Після «✅ Готово» для Монобази — одразу фінальна перевірка й планування анонсу.
+        Посилання на допис для планування не потрібне: автор публікує допис у Монобазі в день анонсу
+        (бот нагадає й надішле дослідження файлом) і надсилає посилання; без нього анонс не вийде."""
         research = self.research_text(idea) or ""
         changed = self.state.get("base_research_sent", {}).get(idea["id"]) != sha(research)
-        if not idea.get("base_url"):
-            self.send_research(idea, f"💎 «{idea['title']}» — повне дослідження. Скопіюй його в новий допис "
-                                     f"Монобази з доступом для рівня «{BASE_TIER}» і опублікуй.")
-            self.ask_base_url(idea)
-            return
-        if changed:
+        if idea.get("base_url") and changed:  # допис уже є — його треба оновити
             self.send_research(idea, f"💎 «{idea['title']}»: дослідження змінилося — онови допис у Монобазі "
                                      f"({idea['base_url']}).")
         body = self.thread_text(idea)
@@ -716,9 +715,16 @@ class Bot:
         if item and (item.get("posted") or item.get("test_id")):
             self.send(note + "\nℹ️ Анонс уже вийшов у канал — у ньому лишилося попереднє посилання.", reply_to=reply_to)
             return
+        at = (item or {}).get("publish_at")
+        if idea.get("thread", {}).get("status") == "scheduled" and at not in (None, "pending"):
+            moment = parse_time(at)
+            self.send(note + ("\n📣 Анонс публікую зараз: спершу тестовий канал, потім основний (17:00–19:00)."
+                              if moment <= datetime.now(timezone.utc) else
+                              f"\n🕒 Анонс вийде за розкладом: {fmt_slot(moment)}."), reply_to=reply_to)
+            return
         self.send(note, reply_to=reply_to)
         body = self.thread_text(idea)
-        if body and idea.get("thread", {}).get("status") in ("approved", "queued", "scheduled"):
+        if body and idea.get("thread", {}).get("status") in ("approved", "queued"):
             self.send_preview(idea, body, "")
 
     # ------------------------------------------------------------ списки тем
@@ -932,8 +938,6 @@ class Bot:
                 and self.category(idea) == "M":
             lines.append("✅ Мем готовий. Публікується лише вручну, без теми.")
             rows = [[("⚡ Опублікувати", f"pub:{iid}")]]
-        elif self.base_waiting(idea) and thread != "scheduled":
-            lines.append("🔗 Анонс погоджено, але посилання на допис у Монобазі ще немає — доти анонс не планується.")
         elif (thread == "approved" or (thread == "queued" and item.get("publish_at") == "pending")) \
                 and self.category(idea) == "B":
             lines.append("✅ Анонс готовий, час публікації не обрано.")
@@ -1173,28 +1177,29 @@ class Bot:
                            kb([("⚡ Опублікувати зараз", f"confirm:{idea['id']}:{digest}:now")], [("❌ Не зараз", "cancel")]),
                            {"kind": "preview", "idea": idea["id"], "sha": digest, "text": body, "topic": ""}, final=True)
             return
-        if self.base_waiting(idea):  # без посилання на Монобазу анонс не планується
-            self.send(f"🔗 «{idea['title']}»: анонс чекає посилання на допис у Монобазі.",
-                      kb([("🔗 Надіслати посилання", f"baseurl:{idea['id']}"),
-                          ("📄 Дослідження файлом", f"basedoc:{idea['id']}")]),
-                      {"kind": "base_url", "idea": idea["id"]})
-            return
         photos = self.show_photos(idea) if self.category(idea) != "P" else []
         if self.category(idea) == "B":
             rows = [[(f"🕒 Запланувати з фото {n}", f"confirm:{idea['id']}:{digest}:{n}")] for n in photos]
             rows.append([("🕒 Запланувати без фото", f"confirm:{idea['id']}:{digest}:0")])
             rows.append([("🔄 Інші фото", f"photos:{idea['id']}:more") if photos else ("🖼 Знайти фото", f"photos:{idea['id']}"),
                          ("🔎 Фото за словами", f"photokw:{idea['id']}")])
-            rows.append([("🔗 Інше посилання", f"baseurl:{idea['id']}"), ("📄 Дослідження файлом", f"basedoc:{idea['id']}")])
+            rows.append([("🔗 Інше посилання" if idea.get("base_url") else "🔗 Посилання на Монобазу", f"baseurl:{idea['id']}"),
+                         ("📄 Дослідження файлом", f"basedoc:{idea['id']}")])
             rows.append(self.base_revise_row(idea))
             rows.append([("❌ Скасувати", "cancel")])
             size = len(self.announce_text(idea, body))
-            left = BASE_PLACEHOLDER in self.announce_text(idea, body)
+            left = bool(idea.get("base_url")) and BASE_PLACEHOLDER in self.announce_text(idea, body)
+            link = (f"\n\n🔗 Допис у Монобазі: {idea['base_url']}" if idea.get("base_url") else
+                    f"\n\n🔗 Посилання на Монобазу ще немає — це нормально: допис публікуєш у день анонсу. "
+                    f"Того дня о {' і о '.join(f'{h}:00' for h in BASE_REMIND_HOURS)} нагадаю й надішлю дослідження "
+                    f"файлом; без посилання анонс не вийде, а щойно надішлеш його — опублікую.")
             self.send_text_parts(idea, body,
                       f"{stream_label(idea.get('stream'))} · фінальна перевірка анонсу — «{idea['title']}»"
-                      f"\n\n🔗 Допис у Монобазі: {idea.get('base_url')}"
-                      f"\nℹ️ Анонс — у повідомленні вище, з уже підставленим посиланням; блок «Джерела» в канал не публікується. "
-                      f"Розмір анонсу: {size} символів (бажано до {BASE_ANNOUNCE_SOFT}, межа {TG_POST_LIMIT})."
+                      + link +
+                      ("\nℹ️ Анонс — у повідомленні вище, з уже підставленим посиланням; " if idea.get("base_url") else
+                       f"\nℹ️ Анонс — у повідомленні вище; замість {BASE_PLACEHOLDER} підставлю посилання на допис; ")
+                      + "блок «Джерела» в канал не публікується. "
+                        f"Розмір анонсу: {size} символів (бажано до {BASE_ANNOUNCE_SOFT}, межа {TG_POST_LIMIT})."
                       + (f"\n⚠️ Анонс довший за {BASE_ANNOUNCE_SOFT} символів." if size > BASE_ANNOUNCE_SOFT else "")
                       + (f"\n⚠️ У тексті лишився {BASE_PLACEHOLDER} — так анонс не вийде." if left else "")
                       + (f"\n📷 Фото над текстом: варіанти {', '.join(map(str, photos))} вище." if photos else "")
@@ -1427,10 +1432,19 @@ class Bot:
         item["publish_at"] = slots[0].isoformat()
         idea["thread"]["status"] = "scheduled"
         history(idea, f"thread auto-scheduled: {item['publish_at']}")
-        self.send(f"🕒 «{idea['title']}» заплановано на {fmt_slot(slots[0])} — найближчу вільну рекомендовану годину.",
+        self.send(f"🕒 «{idea['title']}» заплановано на {fmt_slot(slots[0])} — найближчу вільну рекомендовану годину."
+                  + self.base_note(idea),
                   kb([("⚡ Опублікувати зараз", f"when:{idea['id']}:now")],
                      [("🕒 Інший час", f"askwhen:{idea['id']}"), ("↩️ Зняти з розкладу", f"unq:{idea['id']}")]),
                   {"kind": "when"})
+
+    def base_note(self, idea: dict) -> str:
+        """Підказка до планування анонсу Монобази без посилання."""
+        if self.category(idea) != "B" or idea.get("base_url"):
+            return ""
+        return (f"\n💎 Допис у Монобазі публікуєш у день анонсу: того дня о "
+                f"{' і о '.join(f'{h}:00' for h in BASE_REMIND_HOURS)} нагадаю й надішлю дослідження файлом. "
+                "Без посилання на допис анонс не вийде.")
 
     def ask_when(self, idea: dict) -> None:
         rows = [[(f"🕒 {fmt_slot(s)}", f"when:{idea['id']}:{int(s.timestamp())}")] for s in self.free_slots(3, idea)]
@@ -1579,9 +1593,6 @@ class Bot:
             previous = self.state["approved_threads"].get(idea["id"], {})
             if previous.get("posted") or previous.get("posted_ids") or previous.get("test_id"):
                 return
-            if self.base_waiting(idea):  # анонс Монобази без посилання не планується
-                self.ask_base_url(idea)
-                return
             keep_time = previous.get("publish_at") if previous.get("publish_at") not in (None, "pending") else None
             # У чергу йде саме той текст, який користувач щойно бачив.
             photo = int(parts[3]) if len(parts) > 3 and parts[3].isdigit() else 0
@@ -1653,7 +1664,8 @@ class Bot:
             else:
                 self.close_buttons(mid, label)
             if parts[2] != "now":
-                self.send(f"🕒 «{idea['title']}» заплановано на {label[2:]}. Змінити чи зняти — у 📋 Черга.")
+                self.send(f"🕒 «{idea['title']}» заплановано на {label[2:]}. Змінити чи зняти — у 📋 Черга."
+                          + self.base_note(idea))
         elif action == "unq":
             idea, item = self.ideas.get(parts[1]), self.state["approved_threads"].get(parts[1])
             if not idea or not item or item.get("posted") or item.get("posted_ids") or item.get("test_id"):
@@ -2018,6 +2030,93 @@ class Bot:
                [("🗑 Скасувати тему", f"drop:{idea['id']}")]),
             {"kind": "thread", "idea": idea["id"], "sha": digest})
 
+    def base_hold(self, idea_id: str, item: dict) -> bool:
+        """Анонс Монобази, якому настав час, але посилання на допис немає (або лишився плейсхолдер).
+        У день анонсу він чекає посилання (True — нічого не публікувати, але й не блокувати чергу);
+        коли день минув — знімається з часу, щоб автор обрав новий вівторок."""
+        idea = self.ideas.get(idea_id, {"title": idea_id})
+        if self.category(idea) != "B" or item.get("test_id"):
+            return False
+        text = self.announce_text(idea, item["text"])
+        if idea.get("base_url") and BASE_PLACEHOLDER not in text:
+            return False
+        at = item.get("publish_at")
+        why = ("немає посилання на допис у Монобазі" if not idea.get("base_url")
+               else f"у тексті лишився {BASE_PLACEHOLDER}")
+        if at and at != "pending" and parse_time(at).astimezone(KYIV).date() >= datetime.now(KYIV).date():
+            key = f"basewait:{idea_id}:{at}"
+            if key not in self.state["sent"]:
+                self.state["sent"][key] = 1
+                self.send(f"⏸ Анонс «{idea['title']}» чекає: {why}. Опублікуй дослідження в Монобазі й надішли "
+                          "посилання — анонс одразу піде в тестовий канал, а потім в основний (17:00–19:00; "
+                          "якщо вікно вже минуло — завтра в той самий час).",
+                          kb([("🔗 Надіслати посилання", f"baseurl:{idea_id}"),
+                              ("📄 Дослідження файлом", f"basedoc:{idea_id}")]),
+                          {"kind": "base_url", "idea": idea_id})
+            return True
+        # День анонсу минув без посилання — знімаємо з часу (не помилка).
+        item["publish_at"] = "pending"
+        if idea_id in self.ideas:
+            self.ideas[idea_id]["thread"]["status"] = "queued"
+            history(self.ideas[idea_id], "monobase announce unscheduled: no monobase url on announce day")
+        self.send(f"↩️ Анонс «{idea['title']}» знято з розкладу: у день анонсу так і не з'явилося посилання "
+                  f"({why}). Обери новий вівторок — у день анонсу знову нагадаю.",
+                  kb([("🕒 Запланувати", f"askwhen:{idea_id}"), ("🔗 Надіслати посилання", f"baseurl:{idea_id}")]),
+                  {"kind": "base_url", "idea": idea_id})
+        return True
+
+    def base_reminders(self) -> None:
+        """У день анонсу Монобази без посилання — о BASE_REMIND_HOURS нагадує опублікувати допис
+        у Монобазі й надсилає дослідження файлом (щоб одразу скопіювати)."""
+        current = datetime.now(KYIV)
+        for idea_id, item in self.state["approved_threads"].items():
+            idea = self.ideas.get(idea_id)
+            at = item.get("publish_at")
+            if self.category(idea) != "B" or idea.get("base_url") or item.get("posted") or item.get("failed") \
+                    or item.get("test_id") or at in (None, "pending"):
+                continue
+            slot = parse_time(at).astimezone(KYIV)
+            if slot.date() != current.date():
+                continue
+            due = [h for h in BASE_REMIND_HOURS if current.hour >= h]
+            if not due:
+                continue
+            key = f"baseremind:{idea_id}:{slot.date().isoformat()}:{due[-1]}"
+            if key in self.state["sent"]:
+                continue
+            for h in due:  # пропущені раніші нагадування окремо вже не надсилаємо
+                self.state["sent"][f"baseremind:{idea_id}:{slot.date().isoformat()}:{h}"] = 1
+            self.send(f"💎 Сьогодні анонс «{idea['title']}» — {fmt_slot(slot)} у тестовому каналі, потім в основному. "
+                      f"Опублікуй дослідження в Монобазі (рівень «{BASE_TIER}») і надішли посилання на допис — "
+                      "відповіддю на це повідомлення. Без посилання анонс не вийде."
+                      + ("" if slot > current else " ⏸ Час анонсу вже настав — він чекає лише на посилання."),
+                      kb([("🔗 Надіслати посилання", f"baseurl:{idea_id}"),
+                          ("📄 Дослідження файлом", f"basedoc:{idea_id}")]),
+                      {"kind": "base_url", "idea": idea_id})
+            self.state["awaiting"] = {"kind": "base_url", "idea": idea_id, "at": now()}
+            doc_key = f"basedoc:{idea_id}:{slot.date().isoformat()}"
+            if doc_key not in self.state["sent"]:  # файл дослідження — раз на день анонсу
+                self.state["sent"][doc_key] = 1
+                self.send_research(idea, f"💎 «{idea['title']}» — дослідження для допису в Монобазі.")
+
+    def base_moments(self, current: datetime) -> list[datetime]:
+        """Коли розбудити диспетчер заради анонсів Монобази без посилання: нагадування в день анонсу
+        і початок наступного дня (зняти з часу, якщо посилання так і не надійшло)."""
+        moments = []
+        for idea_id, item in self.state["approved_threads"].items():
+            idea = self.ideas.get(idea_id)
+            at = item.get("publish_at")
+            if self.category(idea) != "B" or idea.get("base_url") or item.get("posted") or item.get("failed") \
+                    or item.get("test_id") or at in (None, "pending"):
+                continue
+            day = parse_time(at).astimezone(KYIV).date()
+            for h in BASE_REMIND_HOURS:
+                if f"baseremind:{idea_id}:{day.isoformat()}:{h}" not in self.state["sent"]:
+                    moments.append(datetime(day.year, day.month, day.day, h, 0, tzinfo=KYIV))
+            nxt = day + timedelta(days=1)
+            moments.append(datetime(nxt.year, nxt.month, nxt.day, 0, 5, tzinfo=KYIV))
+        return [m for m in moments if m > current]
+
     def publish_tg(self, idea_id: str, item: dict) -> None:
         """Telegram-допис: спершу тестовий канал, потім той самий текст в основний у випадковий час
         вікна TG_MAIN_WINDOW. Одне повідомлення, фото — великим прев'ю над текстом."""
@@ -2027,20 +2126,6 @@ class Bot:
             self.send(f"⚠️ Не публікую «{idea['title']}»: у тексті є [ПЕРЕВІРИТИ].")
             return
         text = self.announce_text(idea, item["text"])
-        if self.category(idea) == "B" and (not idea.get("base_url") or BASE_PLACEHOLDER in text):
-            # Без посилання анонс не виходить; чекаємо, поки автор його надішле (не помилка).
-            key = f"basewait:{idea_id}:{item.get('publish_at')}"
-            if key not in self.state["sent"]:
-                self.state["sent"][key] = 1
-                self.send(f"⏸ Анонс «{idea['title']}» не опубліковано: "
-                          + ("немає посилання на допис у Монобазі." if not idea.get("base_url")
-                             else f"у тексті лишився {BASE_PLACEHOLDER}.")
-                          + " Надішліть посилання — анонс вийде в наступний вільний слот.",
-                          kb([("🔗 Надіслати посилання", f"baseurl:{idea_id}")]), {"kind": "base_url", "idea": idea_id})
-            item["publish_at"] = "pending"
-            if idea_id in self.ideas:
-                self.ideas[idea_id]["thread"]["status"] = "queued"
-            return
         if not text or len(text) > TG_POST_LIMIT:
             item["failed"] = f"допис довший за {TG_POST_LIMIT} символів ({len(text)})" if text else "порожній допис"
             self.send(f"⚠️ Не публікую «{idea['title']}»: {item['failed']}.")
@@ -2104,6 +2189,8 @@ class Bot:
             if at == "pending" or (at and parse_time(at) > current):
                 continue
             if self.category(self.ideas.get(idea_id)) in TG_CATS:
+                if self.base_hold(idea_id, item):  # анонс чекає посилання на Монобазу — решта черги йде далі
+                    continue
                 self.publish_tg(idea_id, item)
                 return
             if not (THREADS_TOKEN and THREADS_USER_ID):
@@ -2289,7 +2376,7 @@ class Bot:
                     or key in reminded or slot.date() in tg_taken:
                 continue
             reminded.append(key)
-            ready = self.grouped(lambda i: i.get("stream") in ("tg", "base") and not self.base_waiting(i)
+            ready = self.grouped(lambda i: i.get("stream") in ("tg", "base")
                                  and i.get("thread", {}).get("status") == "approved")
             self.send(f"⏰ {slot:%H:%M} — час Telegram-допису чи анонсу Монобази, але нічого не заплановано"
                       + ("." if ready else ", і готових дописів немає."),
@@ -2303,6 +2390,7 @@ class Bot:
         current = datetime.now(KYIV)
         moments = [m for m, _, _ in self.scheduled() if m > current]
         moments += self.planned_moments(current)
+        moments += self.base_moments(current)
         busy = [m for m, _ in self.bot_publications()]
         reminded = set(self.state.get("reminded_slots", []))
         tg_taken = {m.astimezone(KYIV).date() for m, _ in self.bot_publications(channel="tg")}
@@ -2846,6 +2934,7 @@ class Bot:
                         print("[linger] new commit in main — finishing")
                         break
                     self.publish_queued()
+                    self.base_reminders()
                     self.slot_reminders()
                 if not self.fire:
                     time.sleep(LINGER_POLL)
@@ -2880,6 +2969,7 @@ class Bot:
         self.token_reminder()
         self.scheduled_prompts()
         self.auto_write_slot()
+        self.base_reminders()
         self.slot_reminders()
 
         self.revive_stale_work()
