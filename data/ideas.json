@@ -18805,7 +18805,7 @@
         "issue": 1
       },
       "images": [],
-      "status": "proposed",
+      "status": "approved",
       "thread": {
         "status": "none",
         "file": null
@@ -18823,6 +18823,10 @@
         {
           "at": "2026-12-15T20:44:59+00:00",
           "event": "proposed by ideas routine"
+        },
+        {
+          "at": "2026-12-15T20:46:14+00:00",
+          "event": "idea approved in telegram"
         }
       ]
     },
@@ -18857,7 +18861,7 @@
         "issue": 1
       },
       "images": [],
-      "status": "proposed",
+      "status": "approved",
       "thread": {
         "status": "none",
         "file": null
@@ -18875,6 +18879,10 @@
         {
           "at": "2026-12-15T20:44:59+00:00",
           "event": "proposed by ideas routine"
+        },
+        {
+          "at": "2026-12-15T20:46:24+00:00",
+          "event": "idea approved in telegram"
         }
       ]
     },
@@ -18908,7 +18916,7 @@
         "issue": 1
       },
       "images": [],
-      "status": "proposed",
+      "status": "approved",
       "thread": {
         "status": "none",
         "file": null
@@ -18926,6 +18934,10 @@
         {
           "at": "2026-12-15T20:44:59+00:00",
           "event": "proposed by ideas routine"
+        },
+        {
+          "at": "2026-12-15T20:46:28+00:00",
+          "event": "idea approved in telegram"
         }
       ]
     },
