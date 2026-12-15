@@ -4,7 +4,8 @@
 після змін у data/ і вручну. Рішень не приймає — веде діалог з користувачем кнопками
 й переносить його вибір у data/, а хмарні задачі запускає через API.
 
-Потоки: 🧵 серйозний тред, 😏 жартівливий, 🌶 провокація, 📰 Telegram-допис.
+Потоки: 🧵 серйозний тред, 😏 жартівливий, 🌶 провокація, 📰 Telegram-допис, 🖼 мем,
+💎 Монобаза (велике дослідження вручну в Монобазі + анонс у Telegram-каналі).
 Кожна ідея належить одному потоку.
 
 1. Ідеї (09:00): «Готовий до ідей?» → користувач обирає потік → запит у
@@ -96,7 +97,7 @@ MAIN_KEYBOARD = {"keyboard": [[{"text": "💡 Ідеї"}, {"text": "✍️ Те�
                               [{"text": "📰 TG-черга"}, {"text": "📤 Опубліковані"}], [{"text": "📊 Дашборд"}]],
                  "is_persistent": True, "resize_keyboard": True}
 HELP = ("Кнопки внизу: 💡 Ідеї — нові ідеї, ✍️ Тексти — написати тред, 📣 Публікація — опублікувати, "
-        "📋 Черга — треди Threads, 📰 TG-черга — Telegram-дописи, 📤 Опубліковані — що вже вийшло, "
+        "📋 Черга — треди Threads, 📰 TG-черга — Telegram-дописи й анонси 💎 Монобази, 📤 Опубліковані — що вже вийшло, "
         "📊 Дашборд — закріплене зведення (конвеєр, розклад, стан системи), що оновлюється само.\n"
         "Своя тема — просто напишіть її звичайним повідомленням.")
 # Дашборд — закріплене rich-повідомлення (Bot API 10.1+, sendRichMessage). Диспетчер редагує
@@ -125,6 +126,7 @@ STREAMS = {
     "provoke": ("🌶", "Провокація"),
     "tg": ("📰", "Telegram-допис"),
     "meme": ("🖼", "Мем"),
+    "base": ("💎", "Монобаза"),
 }
 # Меми: відомий шаблон (api.memegen.link/templates) з генеалогічним текстом. Картинку малює
 # memegen.link за адресою — її ж забирає Threads. У розклад меми не потрапляють: лише вручну.
@@ -141,6 +143,16 @@ TG_MAIN_WINDOW = ((17, 0), (19, 0))  # основний канал — випа�
 TG_POST_LIMIT = 4096
 # Рубрика вівторкових дописів: перший рядок кожного допису (клікабельний хештег у каналі).
 TG_RUBRIC = "#РодовіднаПросвіта"
+# Монобаза: повне дослідження автор публікує в Монобазі вручну (API Монобази лише читає дані),
+# у Telegram-канал виходить анонс у тому самому вівторковому слоті, що й tg-дописи: на кожен
+# вівторок — або tg-допис, або анонс Монобази. Анонс не планується, доки немає посилання на допис.
+TG_CATS = ("T", "B")  # категорії, що виходять у Telegram-канал (спільний слот TG_SLOT)
+BASE_PLACEHOLDER = "{{BASE_URL}}"
+BASE_HOSTS = ("base.monobank.ua", "monobase.com.ua")
+BASE_TIER = "Друг архівіста"  # рівень доступу до допису в Монобазі
+BASE_TARGETS = {"announce": "анонс", "research": "дослідження", "both": "анонс і дослідження"}
+BASE_ANNOUNCE_SOFT = 2500  # бажана межа анонсу; абсолютна — TG_POST_LIMIT
+BASE_URL_RE = re.compile(r"https?://\S+", re.IGNORECASE)
 
 
 def now() -> str:
@@ -513,6 +525,53 @@ def tg_post_text(text: str) -> str:
     return f"{TG_RUBRIC}\n{body}"
 
 
+def base_url_ok(url: str) -> bool:
+    """Посилання на допис у Монобазі: лише https і лише домени BASE_HOSTS (або їхні www.)."""
+    try:
+        parsed = urllib.parse.urlparse(url.strip())
+    except ValueError:
+        return False
+    host = (parsed.hostname or "").lower()
+    host = host[4:] if host.startswith("www.") else host
+    return parsed.scheme == "https" and host in BASE_HOSTS and not any(c.isspace() for c in url.strip())
+
+
+def fill_base_url(text: str, url: str | None) -> str:
+    """Підставляє посилання на Монобазу замість BASE_PLACEHOLDER (без посилання — текст як є)."""
+    if not url:
+        return text
+    if BASE_PLACEHOLDER in text:
+        return text.replace(BASE_PLACEHOLDER, url)
+    return text if url in text else f"{text.rstrip()}\n\n{url}"
+
+
+def tg_document(filename: str, content: bytes, caption: str = "", reply_markup=None):
+    """sendDocument з файлом (multipart/form-data). (результат, None) або (None, опис помилки)."""
+    boundary = f"----genshorts{sha(filename + now())}"
+    fields = {"chat_id": str(CHAT_ID), "caption": caption[:1024]}
+    if reply_markup:
+        fields["reply_markup"] = json.dumps(reply_markup, ensure_ascii=False)
+    body = b""
+    for name, value in fields.items():
+        body += (f"--{boundary}\r\nContent-Disposition: form-data; name=\"{name}\"\r\n\r\n").encode() \
+            + value.encode("utf-8") + b"\r\n"
+    body += (f"--{boundary}\r\nContent-Disposition: form-data; name=\"document\"; filename=\"{filename}\"\r\n"
+             "Content-Type: text/markdown; charset=utf-8\r\n\r\n").encode() + content + b"\r\n"
+    body += f"--{boundary}--\r\n".encode()
+    request = urllib.request.Request(f"https://api.telegram.org/bot{TOKEN}/sendDocument", data=body,
+                                     headers={"Content-Type": f"multipart/form-data; boundary={boundary}"})
+    try:
+        with urllib.request.urlopen(request, timeout=60) as response:
+            return json.load(response).get("result"), None
+    except urllib.error.HTTPError as exc:
+        try:
+            return None, json.load(exc).get("description", f"HTTP {exc.code}")
+        except ValueError:
+            return None, f"HTTP {exc.code}"
+    except (urllib.error.URLError, OSError) as exc:
+        return None, str(exc)
+
+
 class Bot:
     def __init__(self):
         self.ideas_doc = load_json(IDEAS_FILE, {"ideas": []})
@@ -568,6 +627,99 @@ class Bot:
         if path and (ROOT / path).is_file():
             return (ROOT / path).read_text(encoding="utf-8").strip()
         return None
+
+    def research_text(self, idea: dict | None) -> str | None:
+        """Повне дослідження Монобази (thread.research_file або research.md поруч з анонсом)."""
+        thread = (idea or {}).get("thread", {})
+        path = thread.get("research_file")
+        if not path and thread.get("file"):
+            path = str(Path(thread["file"]).parent / "research.md")
+        if path and (ROOT / path).is_file():
+            return (ROOT / path).read_text(encoding="utf-8").strip()
+        return None
+
+    def review_digest(self, idea: dict, body: str) -> str:
+        """Відбиток тексту на погодженні; для Монобази — анонс разом із дослідженням."""
+        if self.category(idea) == "B":
+            return sha(body + "\n\0\n" + (self.research_text(idea) or ""))
+        return sha(body)
+
+    def all_text(self, idea: dict | None) -> str:
+        """Усе, що треба перевірити на [ПЕРЕВІРИТИ]: текст, а для Монобази — ще й дослідження."""
+        text = (self.thread_text(idea) or "") if idea else ""
+        if idea and self.category(idea) == "B":
+            text += "\n" + (self.research_text(idea) or "")
+        return text
+
+    def announce_text(self, idea: dict | None, body: str) -> str:
+        """Текст для каналу: рубрика + (для Монобази) підставлене посилання на допис."""
+        if self.category(idea) == "B":
+            body = fill_base_url(body, (idea or {}).get("base_url"))
+        return tg_post_text(body)
+
+    def base_waiting(self, idea: dict | None) -> bool:
+        """Анонс Монобази погоджено, але посилання на допис у Монобазі ще немає."""
+        thread = (idea or {}).get("thread", {}).get("status")
+        return self.category(idea) == "B" and not (idea or {}).get("base_url") \
+            and thread in ("approved", "queued", "scheduled")
+
+    def send_research(self, idea: dict, caption: str) -> bool:
+        """Надсилає research.md документом (щоб скопіювати в Монобазу). False — не вдалося."""
+        research = self.research_text(idea)
+        if research is None:
+            self.send(f"⚠️ «{idea['title']}»: файлу дослідження (research.md) немає.")
+            return False
+        result, error = tg_document(f"{idea['id']}-research.md", research.encode("utf-8"), caption)
+        if error:
+            self.send(f"⚠️ Не вдалося надіслати дослідження «{idea['title']}» файлом: {error}")
+            return False
+        self.state["messages"][str(result["message_id"])] = {"kind": "revise", "idea": idea["id"], "target": "research"}
+        self.state.setdefault("base_research_sent", {})[idea["id"]] = sha(research)
+        return True
+
+    def ask_base_url(self, idea: dict) -> None:
+        """Просить посилання на допис у Монобазі (відповіддю або наступним повідомленням)."""
+        self.state["awaiting"] = {"kind": "base_url", "idea": idea["id"], "at": now()}
+        self.send(f"🔗 Надішли посилання на допис у Монобазі для «{idea['title']}» — відповіддю на це "
+                  f"повідомлення або просто наступним повідомленням.\nПриймаю лише https:// на "
+                  f"{' або '.join(BASE_HOSTS)}. Доки посилання немає, анонс не планується.",
+                  None, {"kind": "base_url", "idea": idea["id"]})
+
+    def after_base_approved(self, idea: dict) -> None:
+        """Після «✅ Готово» для Монобази: дослідження файлом → посилання → фінальна перевірка анонсу."""
+        research = self.research_text(idea) or ""
+        changed = self.state.get("base_research_sent", {}).get(idea["id"]) != sha(research)
+        if not idea.get("base_url"):
+            self.send_research(idea, f"💎 «{idea['title']}» — повне дослідження. Скопіюй його в новий допис "
+                                     f"Монобази з доступом для рівня «{BASE_TIER}» і опублікуй.")
+            self.ask_base_url(idea)
+            return
+        if changed:
+            self.send_research(idea, f"💎 «{idea['title']}»: дослідження змінилося — онови допис у Монобазі "
+                                     f"({idea['base_url']}).")
+        body = self.thread_text(idea)
+        if body:
+            self.send_preview(idea, body, "")
+
+    def set_base_url(self, idea: dict, url: str, reply_to: int | None = None) -> None:
+        url = url.strip().rstrip(").,;»\"'")
+        if not base_url_ok(url):
+            self.state["awaiting"] = {"kind": "base_url", "idea": idea["id"], "at": now()}
+            self.send(f"⚠️ Це не посилання на Монобазу. Потрібне https:// на {' або '.join(BASE_HOSTS)}. "
+                      "Надішли ще раз.", reply_to=reply_to)
+            return
+        old = idea.get("base_url")
+        idea["base_url"] = url
+        history(idea, f"monobase url set in telegram: {url}")
+        item = self.state["approved_threads"].get(idea["id"])
+        note = f"🔗 Посилання на Монобазу {'оновлено' if old else 'збережено'}: {url}"
+        if item and (item.get("posted") or item.get("test_id")):
+            self.send(note + "\nℹ️ Анонс уже вийшов у канал — у ньому лишилося попереднє посилання.", reply_to=reply_to)
+            return
+        self.send(note, reply_to=reply_to)
+        body = self.thread_text(idea)
+        if body and idea.get("thread", {}).get("status") in ("approved", "queued", "scheduled"):
+            self.send_preview(idea, body, "")
 
     # ------------------------------------------------------------ списки тем
 
@@ -647,6 +799,13 @@ class Bot:
         text = f"{stream_label(idea.get('stream'))}{rubric_line}\n💡 {idea['title']}\n\n{idea.get('summary', '')}"
         if idea.get("why_now"):
             text += f"\n\nЧому зараз: {idea['why_now']}"
+        series = idea.get("series") or {}
+        if idea.get("base_type") or series.get("name"):
+            text += (f"\n\n📚 Тип {idea.get('base_type', '?')}"
+                     + (f" · серія «{series['name']}», випуск {series.get('issue', '?')}" if series.get("name") else ""))
+        refs = "\n".join(f"• {r}" for r in idea.get("refs", [])[:6])
+        if refs:
+            text += f"\n\nАрхівні шифри й праці:\n{refs}"
         if sources:
             text += f"\n\nДжерела:\n{sources}"
         return text
@@ -697,7 +856,7 @@ class Bot:
             thread = idea.get("thread", {}).get("status", "none")
             if idea.get("test") or idea.get("status") != "approved" or thread == "posted":
                 continue
-            if (self.category(idea) == "T") != (channel == "tg"):
+            if (self.category(idea) in TG_CATS) != (channel == "tg"):
                 continue
             item = items.get(idea["id"], {})
             if thread == "none":
@@ -707,14 +866,15 @@ class Bot:
             elif thread == "ready":
                 stages[2][3].append((idea, ""))
             elif thread == "approved" or (thread == "queued" and item.get("publish_at") == "pending"):
-                stages[3][3].append((idea, ""))
+                stages[3][3].append((idea, "🔗 чекає посилання на Монобазу" if self.base_waiting(idea) else ""))
             elif thread == "scheduled" and item.get("test_id") and item.get("main_at"):
                 stages[4][3].append((idea, f"🧪→ основний {fmt_slot(parse_time(item['main_at']))}"))
             elif thread == "scheduled" and item.get("publish_at") not in (None, "pending"):
                 stages[4][3].append((idea, fmt_slot(parse_time(item["publish_at"]))))
         due = {i: m for m, i, _ in self.scheduled()}
         stages[4][3].sort(key=lambda x: due.get(x[0]["id"]) or parse_time(items[x[0]["id"]]["publish_at"]))
-        lines, buttons, n = ["📰 Черга Telegram-дописів" if channel == "tg" else "📋 Черга тредів Threads"], [], 0
+        lines, buttons, n = ["📰 Черга Telegram-дописів і анонсів 💎 Монобази" if channel == "tg"
+                             else "📋 Черга тредів Threads"], [], 0
         for title, icon, action, rows in stages:
             if not rows:
                 continue
@@ -726,7 +886,8 @@ class Bot:
                 lines.append(f"{stream_icon.get(idea.get('stream'), '•')} {n}. {label}{idea['title']}{suffix}")
                 buttons.append((str(n), f"item:{idea['id']}"))
         if n == 0:
-            self.send("📰 Погоджених тем для Telegram-дописів немає. Нові ідеї — 💡 Ідеї → 📰." if channel == "tg"
+            self.send("📰 Погоджених тем для Telegram-дописів і Монобази немає. Нові ідеї — 💡 Ідеї → 📰 чи 💎."
+                      if channel == "tg"
                       else "📋 Погоджених тем для Threads немає. Нові ідеї — 💡 Ідеї.")
             return
         lines.append("\nНатисніть номер теми, щоб побачити, що з нею можна зробити.")
@@ -771,6 +932,12 @@ class Bot:
                 and self.category(idea) == "M":
             lines.append("✅ Мем готовий. Публікується лише вручну, без теми.")
             rows = [[("⚡ Опублікувати", f"pub:{iid}")]]
+        elif self.base_waiting(idea) and thread != "scheduled":
+            lines.append("🔗 Анонс погоджено, але посилання на допис у Монобазі ще немає — доти анонс не планується.")
+        elif (thread == "approved" or (thread == "queued" and item.get("publish_at") == "pending")) \
+                and self.category(idea) == "B":
+            lines.append("✅ Анонс готовий, час публікації не обрано.")
+            rows = [[("🕒 Запланувати", f"pub:{iid}")]]
         elif (thread == "approved" or (thread == "queued" and item.get("publish_at") == "pending")) \
                 and self.category(idea) == "P":
             lines.append("✅ Провокація готова, час публікації не обрано. Виходить без теми й без фото.")
@@ -796,6 +963,12 @@ class Bot:
             lines.append(f"📤 Опубліковано{(' ' + fmt_slot(parse_time(item['posted_at']))) if item.get('posted_at') else ''}."
                          + (f"\n{stats}" if stats else "")
                          + (f"\n{idea['thread'].get('permalink')}" if idea["thread"].get("permalink") else ""))
+        if self.category(idea) == "B" and thread not in ("cancelled",):
+            lines.append(f"🔗 Монобаза: {idea['base_url']}" if idea.get("base_url") else "🔗 Посилання на Монобазу: немає")
+            if thread in ("ready", "approved", "queued", "scheduled") and not item.get("test_id"):
+                rows.append([("🔗 Посилання на Монобазу", f"baseurl:{iid}"), ("📄 Дослідження файлом", f"basedoc:{iid}")])
+                if thread != "scheduled":
+                    rows.append(self.base_revise_row(idea))
         if thread in ("ready", "approved", "queued", "scheduled") and not item.get("test_id") \
                 and self.category(idea) not in ("P", "M"):
             count = len(idea.get("images", []))
@@ -902,7 +1075,7 @@ class Bot:
             return
         current = parse_time(item["publish_at"])
         earliest = datetime.now(KYIV) + timedelta(minutes=15)
-        source = self.tg_slots() if self.category(idea) == "T" else self.recommended_slots(days=120)
+        source = self.tg_slots() if self.category(idea) in TG_CATS else self.recommended_slots(days=120)
         slots = [s for s in source if s >= earliest]
         if direction == "down":
             target = next((s for s in slots if s > current + timedelta(minutes=1)), None)
@@ -923,7 +1096,7 @@ class Bot:
                 history(self.ideas[other], f"thread swapped to {other_item['publish_at']}")
             notes.append(f"🔁 Обмін: «{self.ideas.get(other, {}).get('title', other)}» → {fmt_slot(current)}.")
         for idea_id, moment in [(idea["id"], target)] + ([(other, current)] if other else []):
-            if self.category(self.ideas.get(idea_id)) == "T":
+            if self.category(self.ideas.get(idea_id)) in TG_CATS:
                 continue
             warning = self.rule_warning(idea_id, moment)
             if warning:
@@ -978,8 +1151,8 @@ class Bot:
     def send_text_parts(self, idea: dict, body: str, info: str, markup, record: dict) -> int:
         """Текст, джерела й пояснення — окремими повідомленнями, щоб було видно, чи текст влазить
         в одне повідомлення Telegram. Запис (для правок відповіддю) — на всіх, кнопки — на поясненні."""
-        if self.category(idea) == "T":
-            text = tg_post_text(body)
+        if self.category(idea) in TG_CATS:
+            text = self.announce_text(idea, body)
         else:
             text = "\n---\n".join(thread_posts(body))
         # Текст — до повної межі повідомлення Telegram (4096), щоб його поділ означав «не влазить».
@@ -1000,7 +1173,36 @@ class Bot:
                            kb([("⚡ Опублікувати зараз", f"confirm:{idea['id']}:{digest}:now")], [("❌ Не зараз", "cancel")]),
                            {"kind": "preview", "idea": idea["id"], "sha": digest, "text": body, "topic": ""}, final=True)
             return
+        if self.base_waiting(idea):  # без посилання на Монобазу анонс не планується
+            self.send(f"🔗 «{idea['title']}»: анонс чекає посилання на допис у Монобазі.",
+                      kb([("🔗 Надіслати посилання", f"baseurl:{idea['id']}"),
+                          ("📄 Дослідження файлом", f"basedoc:{idea['id']}")]),
+                      {"kind": "base_url", "idea": idea["id"]})
+            return
         photos = self.show_photos(idea) if self.category(idea) != "P" else []
+        if self.category(idea) == "B":
+            rows = [[(f"🕒 Запланувати з фото {n}", f"confirm:{idea['id']}:{digest}:{n}")] for n in photos]
+            rows.append([("🕒 Запланувати без фото", f"confirm:{idea['id']}:{digest}:0")])
+            rows.append([("🔄 Інші фото", f"photos:{idea['id']}:more") if photos else ("🖼 Знайти фото", f"photos:{idea['id']}"),
+                         ("🔎 Фото за словами", f"photokw:{idea['id']}")])
+            rows.append([("🔗 Інше посилання", f"baseurl:{idea['id']}"), ("📄 Дослідження файлом", f"basedoc:{idea['id']}")])
+            rows.append(self.base_revise_row(idea))
+            rows.append([("❌ Скасувати", "cancel")])
+            size = len(self.announce_text(idea, body))
+            left = BASE_PLACEHOLDER in self.announce_text(idea, body)
+            self.send_text_parts(idea, body,
+                      f"{stream_label(idea.get('stream'))} · фінальна перевірка анонсу — «{idea['title']}»"
+                      f"\n\n🔗 Допис у Монобазі: {idea.get('base_url')}"
+                      f"\nℹ️ Анонс — у повідомленні вище, з уже підставленим посиланням; блок «Джерела» в канал не публікується. "
+                      f"Розмір анонсу: {size} символів (бажано до {BASE_ANNOUNCE_SOFT}, межа {TG_POST_LIMIT})."
+                      + (f"\n⚠️ Анонс довший за {BASE_ANNOUNCE_SOFT} символів." if size > BASE_ANNOUNCE_SOFT else "")
+                      + (f"\n⚠️ У тексті лишився {BASE_PLACEHOLDER} — так анонс не вийде." if left else "")
+                      + (f"\n📷 Фото над текстом: варіанти {', '.join(map(str, photos))} вище." if photos else "")
+                      + "\n🕒 Після вибору фото анонс стане на найближчий вільний вівторок (слот спільний з Telegram-дописами): "
+                        "о 16:00 — тестовий канал, потім у випадковий час 17:00–19:00 — основний."
+                      "\n\n" + edit_hint("ширші зміни — у повідомленні з текстом і кнопкою «✅ Готово»."),
+                      kb(*rows), {"kind": "preview", "idea": idea["id"], "sha": digest, "text": body, "topic": ""})
+            return
         if self.category(idea) == "T":
             rows = [[(f"🕒 Запланувати з фото {n}", f"confirm:{idea['id']}:{digest}:{n}")] for n in photos]
             rows.append([("🕒 Запланувати без фото", f"confirm:{idea['id']}:{digest}:0")])
@@ -1140,19 +1342,20 @@ class Bot:
 
     @staticmethod
     def category(idea: dict | None) -> str:
-        """«S» — серйозний тред, «F» — жартівливий, «P» — провокація, «T» — Telegram-допис, «M» — мем (лише вручну)."""
+        """«S» — серйозний тред, «F» — жартівливий, «P» — провокація, «T» — Telegram-допис, «M» — мем (лише вручну),
+        «B» — Монобаза: дослідження вручну в Монобазі, анонс у Telegram-каналі (слот спільний з «T»)."""
         stream = (idea or {}).get("stream")
-        return {"tg": "T", "fun": "F", "provoke": "P", "meme": "M"}.get(stream, "S")
+        return {"tg": "T", "fun": "F", "provoke": "P", "meme": "M", "base": "B"}.get(stream, "S")
 
     def bot_publications(self, exclude: str | None = None, channel: str = "threads") -> list[tuple[datetime, str]]:
         """Заплановані й уже опубліковані публікації бота: (момент, категорія).
-        channel="threads" — треди (S/F/P), channel="tg" — Telegram-дописи (T)."""
+        channel="threads" — треди (S/F/P), channel="tg" — Telegram-дописи й анонси Монобази (T, B)."""
         result = []
         for idea_id, item in self.state["approved_threads"].items():
             if idea_id == exclude or item.get("failed"):
                 continue
             cat = self.category(self.ideas.get(idea_id))
-            if cat == "M" or (cat == "T") != (channel == "tg"):  # меми — поза розкладом
+            if cat == "M" or (cat in TG_CATS) != (channel == "tg"):  # меми — поза розкладом
                 continue
             at = item.get("posted_at") if item.get("posted") else item.get("publish_at")
             if at and at != "pending":
@@ -1188,7 +1391,7 @@ class Bot:
         moved = []
         future = sorted((m, i) for m, i, item in self.scheduled()
                         if m > datetime.now(KYIV) + timedelta(minutes=15) and not item.get("posted_ids")
-                        and self.category(self.ideas.get(i)) != "T")
+                        and self.category(self.ideas.get(i)) not in TG_CATS)
         for moment, idea_id in future:
             item = self.state["approved_threads"][idea_id]
             item["publish_at"] = "pending"
@@ -1204,7 +1407,7 @@ class Bot:
         """Рекомендовані слоти за правилами: ліміт на день, проміжок, чергування категорій.
         Чергування поступається лише тоді, коли в найближчі дні підходящого слоту немає."""
         cat = self.category(idea)
-        if cat == "T":
+        if cat in TG_CATS:  # tg-допис і анонс Монобази ділять один вівторковий слот
             taken = {m.astimezone(KYIV).date() for m, _ in self.bot_publications((idea or {}).get("id"), "tg")}
             return [s for s in self.tg_slots() if s.date() not in taken][:count]
         pubs = self.bot_publications(exclude=(idea or {}).get("id"))
@@ -1232,8 +1435,10 @@ class Bot:
     def ask_when(self, idea: dict) -> None:
         rows = [[(f"🕒 {fmt_slot(s)}", f"when:{idea['id']}:{int(s.timestamp())}")] for s in self.free_slots(3, idea)]
         rows += [[("⚡ Опублікувати зараз", f"when:{idea['id']}:now")], [("↩️ Не публікувати", f"unq:{idea['id']}")]]
+        rule = ("Telegram-канал — щовівторка о 16:00 (тестовий), один допис чи анонс Монобази на вівторок"
+                if self.category(idea) in TG_CATS else "Threads — одна публікація на тиждень, у середу")
         self.send(f"🕒 Коли публікуємо «{idea['title']}»?\nЗапропоновано найближчі рекомендовані години за правилами розкладу "
-                  "(Threads — одна публікація на тиждень, у середу).",
+                  f"({rule}).",
                   kb(*rows), {"kind": "when"})
 
     # ------------------------------------------------------------ вхідні
@@ -1312,9 +1517,13 @@ class Bot:
         elif action in ("done", "thread"):
             # «✅ Готово» під тредом (і кнопка старого формату «thread:<id>:yes»).
             idea = self.ideas.get(parts[1])
-            marks = unverified(self.thread_text(idea) or "") if idea else 0
+            marks = unverified(self.all_text(idea)) if idea else 0
             if marks:
                 self.send(f"⚠️ У треді є позначки [ПЕРЕВІРИТИ] ({marks}). {UNVERIFIED_HINT}", reply_to=mid)
+                return
+            if idea and self.category(idea) == "B" and self.research_text(idea) is None:
+                self.send("⚠️ Файлу дослідження (research.md) немає — без нього погодити анонс Монобази не можна. "
+                          "Дайте правку відповіддю на анонс, щоб задача «Тексти» дописала дослідження.", reply_to=mid)
                 return
             if idea and idea.get("thread", {}).get("status") in ("ready", "revise"):
                 idea["thread"]["status"] = "approved"
@@ -1323,13 +1532,41 @@ class Bot:
             self.close_buttons(mid, "✅ Тред готовий")
             body = self.thread_text(idea) if idea else None
             if body and idea.get("thread", {}).get("status") == "approved":
-                self.send_preview(idea, body, self.state.get("last_topic", ""))
+                if self.category(idea) == "B":
+                    self.after_base_approved(idea)
+                else:
+                    self.send_preview(idea, body, self.state.get("last_topic", ""))
+        elif action == "baseurl":
+            idea = self.ideas.get(parts[1])
+            if idea and self.category(idea) == "B":
+                self.ask_base_url(idea)
+        elif action == "revask":  # ✏️ Анонс / ✏️ Дослідження: далі автор описує правку текстом
+            idea = self.ideas.get(parts[1])
+            if idea and self.category(idea) == "B" and parts[2] in BASE_TARGETS:
+                self.state["awaiting"] = {"kind": "revise", "idea": idea["id"], "target": parts[2], "at": now()}
+                self.send(f"✏️ {BASE_TARGETS[parts[2]].capitalize()} «{idea['title']}»: опишіть наступним повідомленням "
+                          "(або відповіддю на це), що змінити. Задача «Тексти» змінить лише "
+                          f"{'анонс' if parts[2] == 'announce' else 'дослідження'} і лише потрібне місце.",
+                          None, {"kind": "revise", "idea": idea["id"], "target": parts[2]})
+        elif action == "revto":  # вибір, до чого належить уже написана правка
+            pending = self.state.get("pending_revisions", {}).pop(parts[1], None)
+            idea = self.ideas.get((pending or {}).get("idea"))
+            if not idea or parts[2] not in BASE_TARGETS:
+                self.close_buttons(mid, "Правка вже неактуальна")
+                return
+            self.close_buttons(mid, f"✏️ {BASE_TARGETS[parts[2]].capitalize()}")
+            self.request_revision(idea, pending["text"], parts[2], pending.get("reply_to"))
+        elif action == "basedoc":
+            idea = self.ideas.get(parts[1])
+            if idea and self.category(idea) == "B":
+                self.send_research(idea, f"💎 «{idea['title']}» — повне дослідження для Монобази "
+                                         f"(доступ: рівень «{BASE_TIER}»).")
         elif action == "pub":
             idea = self.ideas.get(parts[1])
             body = self.thread_text(idea) if idea else None
             if body is None or idea.get("thread", {}).get("status") not in ("approved", "queued", "scheduled"):
                 return
-            if unverified(body):
+            if unverified(self.all_text(idea)):
                 idea["thread"]["status"] = "ready"
                 self.send(f"⚠️ «{idea['title']}»: у треді є [ПЕРЕВІРИТИ], не публікую. {UNVERIFIED_HINT}")
                 return
@@ -1341,6 +1578,9 @@ class Bot:
                 return
             previous = self.state["approved_threads"].get(idea["id"], {})
             if previous.get("posted") or previous.get("posted_ids") or previous.get("test_id"):
+                return
+            if self.base_waiting(idea):  # анонс Монобази без посилання не планується
+                self.ask_base_url(idea)
                 return
             keep_time = previous.get("publish_at") if previous.get("publish_at") not in (None, "pending") else None
             # У чергу йде саме той текст, який користувач щойно бачив.
@@ -1409,7 +1649,7 @@ class Bot:
             idea["thread"]["status"] = "scheduled"
             history(idea, f"thread scheduled: {item['publish_at']}")
             if parts[2] == "now":
-                self.mark_publishing(item, mid, "⏳ Публікується в тестовий канал…" if self.category(idea) == "T" else label)
+                self.mark_publishing(item, mid, "⏳ Публікується в тестовий канал…" if self.category(idea) in TG_CATS else label)
             else:
                 self.close_buttons(mid, label)
             if parts[2] != "now":
@@ -1486,11 +1726,11 @@ class Bot:
             idea = self.ideas.get(parts[1])
             body = self.thread_text(idea) if idea else None
             if body and idea.get("thread", {}).get("status") in ("ready", "revise"):
-                self.state["sent"][f"thread:{idea['id']}:{sha(body)}"] = self.send_thread(idea, body)
+                self.state["sent"][f"thread:{idea['id']}:{self.review_digest(idea, body)}"] = self.send_thread(idea, body)
         elif action == "showall":
             for idea in self.awaiting_review():
                 body = self.thread_text(idea)
-                self.state["sent"][f"thread:{idea['id']}:{sha(body)}"] = self.send_thread(idea, body)
+                self.state["sent"][f"thread:{idea['id']}:{self.review_digest(idea, body)}"] = self.send_thread(idea, body)
         elif action == "own":
             self.close_buttons(mid, f"✅ {stream_label(parts[2])}")
             self.create_own_idea(parts[1], parts[2])
@@ -1557,6 +1797,10 @@ class Bot:
 
         reply_id = (msg.get("reply_to_message") or {}).get("message_id")
         record = self.state["messages"].get(str(reply_id)) if reply_id else None
+        target = self.base_url_target(text, record)
+        if target:
+            self.state.pop("awaiting", None)
+            return self.set_base_url(target, text, msg["message_id"])
         if text and record and record.get("kind") in ("thread", "preview"):
             edits = parse_edits(text, (msg.get("quote") or {}).get("text", ""))
             idea = self.ideas.get(record.get("idea"))
@@ -1567,9 +1811,18 @@ class Bot:
             if idea:
                 self.request_photos(idea, keywords=text[:200])
             return
+        if text and record and record.get("kind") == "revise":  # відповідь на запит правки чи на файл дослідження
+            idea = self.ideas.get(record.get("idea"))
+            if idea:
+                self.state.pop("awaiting", None)
+                return self.request_revision(idea, text, record.get("target"), msg["message_id"])
+            return
+        if text and record and record.get("kind") in ("thread", "preview") and \
+                self.category(self.ideas.get(record.get("idea"))) == "B":
+            return self.ask_revision_target(self.ideas[record["idea"]], text, msg["message_id"])
         if text and record and record.get("kind") == "preview":
             idea = self.ideas.get(record["idea"])
-            if idea and self.category(idea) in ("T", "P", "M"):
+            if idea and self.category(idea) in ("T", "B", "P", "M"):
                 self.send("✏️ Тут працюють лише точкові правки: виділіть фрагмент → «Відповісти» → заміна, "
                           "або рядок «старе → нове».", reply_to=msg["message_id"])
             elif idea:
@@ -1584,6 +1837,8 @@ class Bot:
                 return self.request_photos(idea, keywords=text[:200])
             if awaiting.get("kind") == "tag" and idea:
                 return self.apply_topic(idea, text)
+            if awaiting.get("kind") == "revise" and idea:
+                return self.request_revision(idea, text, awaiting.get("target"), msg["message_id"])
         if text and not reply_id:
             return self.propose_topic(text)
         if not text or not record or record.get("kind") != "thread":
@@ -1596,6 +1851,70 @@ class Bot:
             self.send_now().add(idea["id"])
             self.fire.setdefault("texts", set()).add(idea["id"])
             self.send("✏️ Правки прийнято, нова версія прийде сюди.", reply_to=msg["message_id"])
+
+    def base_revise_row(self, idea: dict) -> list:
+        """Кнопки правки своїми словами для Монобази: що саме міняти."""
+        if self.category(idea) != "B":
+            return []
+        return [("✏️ Анонс", f"revask:{idea['id']}:announce"), ("✏️ Дослідження", f"revask:{idea['id']}:research")]
+
+    def ask_revision_target(self, idea: dict, text: str, reply_to: int) -> None:
+        """Правка своїми словами без вказаної мети: питаємо кнопками, анонс це чи дослідження."""
+        pid = sha(text + now())[:8]
+        pending = self.state.setdefault("pending_revisions", {})
+        pending[pid] = {"idea": idea["id"], "text": text, "at": now(), "reply_to": reply_to}
+        for key in sorted(pending, key=lambda k: pending[k]["at"])[:-20]:  # не тримати старі
+            pending.pop(key, None)
+        self.send("✏️ Що змінюємо за цією правкою?",
+                  kb([("📰 Анонс", f"revto:{pid}:announce"), ("📄 Дослідження", f"revto:{pid}:research")],
+                     [("Обидва", f"revto:{pid}:both"), ("❌ Скасувати", "cancel")]),
+                  {"kind": "revto", "idea": idea["id"]}, reply_to=reply_to)
+
+    def request_revision(self, idea: dict, text: str, target: str | None, reply_to: int | None = None) -> None:
+        """Правка своїми словами → задача «Тексти» переписує лише вказане (анонс, дослідження чи обидва)."""
+        status = idea.get("thread", {}).get("status")
+        item = self.state["approved_threads"].get(idea["id"], {})
+        if status == "scheduled" or item.get("test_id") or item.get("posted"):
+            self.send("🕒 Анонс уже в розкладі чи опублікований. Щоб правити, спершу зніміть його з розкладу "
+                      "(↩️ у картці теми).", reply_to=reply_to)
+            return
+        if status not in ("ready", "revise", "approved", "queued"):
+            self.send("✍️ Зараз цей текст пишеться або вже недоступний для правок — спробуйте, щойно він прийде.",
+                      reply_to=reply_to)
+            return
+        target = target if target in BASE_TARGETS else "both"
+        idea.setdefault("revisions", []).append({"kind": "thread", "target": target, "text": text, "at": now()})
+        idea["thread"]["status"] = "revise"
+        idea["thread"].pop("approved_sha", None)
+        self.state["approved_threads"].pop(idea["id"], None)  # погоджене без часу — погоджувати знову
+        history(idea, f"thread revision requested ({target})")
+        self.send_now().add(idea["id"])
+        self.fire.setdefault("texts", set()).add(idea["id"])
+        self.send(f"✏️ Правку прийнято ({BASE_TARGETS[target]}). Нова версія прийде сюди — її треба буде погодити ще раз.",
+                  reply_to=reply_to)
+
+    def base_url_target(self, text: str, record: dict | None) -> dict | None:
+        """Ідея Монобази, для якої це повідомлення — посилання на допис, або None.
+        Відповідь на запит посилання — завжди (навіть невдале посилання: бот попросить ще раз);
+        повідомлення з одним лише посиланням — для ідеї з відповіді, з очікування або єдиної, що чекає."""
+        if not text:
+            return None
+        if record and record.get("kind") == "base_url":
+            idea = self.ideas.get(record.get("idea"))
+            return idea if self.category(idea) == "B" else None
+        if not BASE_URL_RE.fullmatch(text):
+            return None
+        if record and record.get("idea"):
+            idea = self.ideas.get(record["idea"])
+            return idea if self.category(idea) == "B" else None
+        awaiting = self.state.get("awaiting") or {}
+        if awaiting.get("kind") == "base_url" and \
+                datetime.now(timezone.utc) - parse_time(awaiting["at"]) < timedelta(hours=24):
+            idea = self.ideas.get(awaiting.get("idea"))
+            if self.category(idea) == "B":
+                return idea
+        waiting = [i for i in self.ideas.values() if not i.get("test") and self.base_waiting(i)]
+        return waiting[0] if len(waiting) == 1 and base_url_ok(text) else None
 
     def edit_thread(self, idea: dict, edits: list[tuple[str, str]], reply_to: int) -> None:
         """Точкова правка тексту без переписування: замінює лише вказані фрагменти у файлі."""
@@ -1610,6 +1929,14 @@ class Bot:
         path = ROOT / idea["thread"]["file"]
         body = path.read_text(encoding="utf-8")
         new_body, problems = apply_edits(body, edits)
+        if problems and self.category(idea) == "B" and self.research_text(idea) is not None:
+            # Монобаза: фрагмента немає в анонсі — шукаємо в повному дослідженні.
+            thread = idea["thread"]
+            rpath = ROOT / (thread.get("research_file") or str(Path(thread["file"]).parent / "research.md"))
+            rbody = rpath.read_text(encoding="utf-8")
+            rnew, rproblems = apply_edits(rbody, edits)
+            if not rproblems:
+                path, body, new_body, problems = rpath, rbody, rnew, []
         if problems:
             self.send("✂️ Нічого не змінив: " + "; ".join(problems) + ".\n\nВиділіть фрагмент у тексті й натисніть "
                       "«Відповісти» (цитата), або напишіть «старе → нове».", reply_to=reply_to)
@@ -1643,7 +1970,7 @@ class Bot:
             body = self.thread_text(idea)
             if body is None:
                 continue
-            digest = sha(body)
+            digest = self.review_digest(idea, body)
             key = f"thread:{idea['id']}:{digest}"
             if key in self.state["sent"]:
                 continue
@@ -1663,6 +1990,23 @@ class Bot:
                    [("🗑 Скасувати тему", f"drop:{idea['id']}")]),
                 {"kind": "thread", "idea": idea["id"], "sha": sha(body)}, final=False)
         size = f" Розмір допису: {len(tg_post_text(body))} з {TG_POST_LIMIT} символів." if self.category(idea) == "T" else ""
+        digest = sha(body)
+        if self.category(idea) == "B":
+            research = self.research_text(idea)
+            size = (f" Розмір анонсу: {len(tg_post_text(body))} символів (бажано до {BASE_ANNOUNCE_SOFT}). "
+                    + (f"Дослідження — файлом вище, {len(research)} символів." if research is not None
+                       else "⚠️ Файлу дослідження (research.md) немає.")
+                    + "\n✏️ Правки своїми словами: кнопка «✏️ Анонс» чи «✏️ Дослідження» → опишіть, що змінити. "
+                      "Або просто відповідь на файл дослідження (правка дослідження) чи на анонс (бот спитає, що міняти). "
+                      "Точкові «старе → нове» теж працюють: фрагмент, якого немає в анонсі, бот шукає в дослідженні.")
+            if research is not None:
+                result, _ = tg_document(f"{idea['id']}-research.md", research.encode("utf-8"),
+                                        f"💎 «{idea['title']}» — повне дослідження для Монобази (на погодження разом з "
+                                        "анонсом нижче). Відповідь на цей файл своїми словами — правка дослідження.")
+                if result:
+                    self.state["messages"][str(result["message_id"])] = {"kind": "revise", "idea": idea["id"],
+                                                                         "target": "research"}
+            digest = self.review_digest(idea, body)
         return self.send_text_parts(
             idea, body,
             f"{stream_label(idea.get('stream'))} · тред — «{idea['title']}»\n\n"
@@ -1670,8 +2014,9 @@ class Bot:
             + edit_hint("побажання своїми словами (напр. «скороти вступ») — текст доопрацюють, "
                         "змінивши лише потрібне місце."),
             kb([("✅ Готово", f"done:{idea['id']}"), ("🔀 Змінити формат", f"fmt:{idea['id']}")],
+               self.base_revise_row(idea),
                [("🗑 Скасувати тему", f"drop:{idea['id']}")]),
-            {"kind": "thread", "idea": idea["id"], "sha": sha(body)})
+            {"kind": "thread", "idea": idea["id"], "sha": digest})
 
     def publish_tg(self, idea_id: str, item: dict) -> None:
         """Telegram-допис: спершу тестовий канал, потім той самий текст в основний у випадковий час
@@ -1681,7 +2026,21 @@ class Bot:
             item["failed"] = "у тексті є [ПЕРЕВІРИТИ]"
             self.send(f"⚠️ Не публікую «{idea['title']}»: у тексті є [ПЕРЕВІРИТИ].")
             return
-        text = tg_post_text(item["text"])
+        text = self.announce_text(idea, item["text"])
+        if self.category(idea) == "B" and (not idea.get("base_url") or BASE_PLACEHOLDER in text):
+            # Без посилання анонс не виходить; чекаємо, поки автор його надішле (не помилка).
+            key = f"basewait:{idea_id}:{item.get('publish_at')}"
+            if key not in self.state["sent"]:
+                self.state["sent"][key] = 1
+                self.send(f"⏸ Анонс «{idea['title']}» не опубліковано: "
+                          + ("немає посилання на допис у Монобазі." if not idea.get("base_url")
+                             else f"у тексті лишився {BASE_PLACEHOLDER}.")
+                          + " Надішліть посилання — анонс вийде в наступний вільний слот.",
+                          kb([("🔗 Надіслати посилання", f"baseurl:{idea_id}")]), {"kind": "base_url", "idea": idea_id})
+            item["publish_at"] = "pending"
+            if idea_id in self.ideas:
+                self.ideas[idea_id]["thread"]["status"] = "queued"
+            return
         if not text or len(text) > TG_POST_LIMIT:
             item["failed"] = f"допис довший за {TG_POST_LIMIT} символів ({len(text)})" if text else "порожній допис"
             self.send(f"⚠️ Не публікую «{idea['title']}»: {item['failed']}.")
@@ -1744,7 +2103,7 @@ class Bot:
             at = item.get("main_at") if item.get("test_id") else item.get("publish_at")
             if at == "pending" or (at and parse_time(at) > current):
                 continue
-            if self.category(self.ideas.get(idea_id)) == "T":
+            if self.category(self.ideas.get(idea_id)) in TG_CATS:
                 self.publish_tg(idea_id, item)
                 return
             if not (THREADS_TOKEN and THREADS_USER_ID):
@@ -1917,7 +2276,7 @@ class Bot:
             day_cats = [c for moment, c in self.bot_publications() if moment.astimezone(KYIV).date() == slot.date()]
             serious = "" if "S" in day_cats else " Серйозного треду на сьогодні теж немає."
             if self.grouped(lambda i: i.get("thread", {}).get("status") == "approved"
-                            and i.get("stream") not in ("tg", "meme")):
+                            and i.get("stream") not in ("tg", "meme", "base")):
                 self.send(f"⏰ {slot:%H:%M} — рекомендований час публікації, але нічого не заплановано.{serious}",
                           kb([("📣 Обрати тред", "go:publish")]), {"kind": "nav"})
             else:
@@ -1930,8 +2289,9 @@ class Bot:
                     or key in reminded or slot.date() in tg_taken:
                 continue
             reminded.append(key)
-            ready = self.grouped(lambda i: i.get("stream") == "tg" and i.get("thread", {}).get("status") == "approved")
-            self.send(f"⏰ {slot:%H:%M} — час Telegram-допису, але нічого не заплановано"
+            ready = self.grouped(lambda i: i.get("stream") in ("tg", "base") and not self.base_waiting(i)
+                                 and i.get("thread", {}).get("status") == "approved")
+            self.send(f"⏰ {slot:%H:%M} — час Telegram-допису чи анонсу Монобази, але нічого не заплановано"
                       + ("." if ready else ", і готових дописів немає."),
                       kb([("📣 Обрати допис", "go:publish")] if ready else [("✍️ Написати допис", "go:texts")]),
                       {"kind": "nav"})
@@ -2177,7 +2537,7 @@ class Bot:
             stage = self.dash_stage(idea) if not idea.get("test") else None
             if not stage:
                 continue
-            channel = "tg" if self.category(idea) == "T" else "threads"
+            channel = "tg" if self.category(idea) in TG_CATS else "threads"
             counts[(stage, channel)] += 1
             posted_at = self.state["approved_threads"].get(idea["id"], {}).get("posted_at")
             if stage == "posted" and posted_at and parse_time(posted_at) >= week_ago:
@@ -2190,7 +2550,7 @@ class Bot:
             text = f"<b>{value}</b>" if key in attention else str(value)
             return f'<td align="center">{text}</td>'
 
-        rows = ['<tr><th align="left">Етап</th><th align="center">🧵 Threads</th><th align="center">📰 TG</th></tr>']
+        rows = ['<tr><th align="left">Етап</th><th align="center">🧵 Threads</th><th align="center">📰 TG · 💎</th></tr>']
         for key, title in stages:
             rows.append(f'<tr><td align="left">{title}</td>{cell(key, "threads")}{cell(key, "tg")}</tr>')
         rows.append('<tr><td align="left">📤 Опубліковано: 7 днів / усього</td>'
@@ -2223,10 +2583,10 @@ class Bot:
                 moment, mark = parse_time(at), "🧪" if item.get("test_id") else "🕒"
             local = moment.astimezone(KYIV)
             entry = f"{mark} {local:%H:%M} {icons.get(idea.get('stream'), '•')} {esc(short(idea['title'], 40))}"
-            days.setdefault(local.date(), {"threads": [], "tg": []})["tg" if cat == "T" else "threads"].append((local, entry))
+            days.setdefault(local.date(), {"threads": [], "tg": []})["tg" if cat in TG_CATS else "threads"].append((local, entry))
         threads_slots = {s.date() for s in self.recommended_slots(days=DASH_DAYS)}
         tg_slots = {s.date() for s in self.tg_slots(days=DASH_DAYS)}
-        rows = ['<tr><th align="left">День</th><th align="left">🧵 Threads</th><th align="left">📰 TG</th></tr>']
+        rows = ['<tr><th align="left">День</th><th align="left">🧵 Threads</th><th align="left">📰 TG · 💎</th></tr>']
         empty_days = 0
         for offset in range(DASH_DAYS):
             day = (current + timedelta(days=offset)).date()
@@ -2258,6 +2618,9 @@ class Bot:
             notes.append(f"Порожніх днів: {empty_days}, а готових тредів без часу: {ready} — можна запланувати.")
         elif empty_days:
             notes.append(f"Порожніх днів: {empty_days}, готових тредів немає — варто написати нові.")
+        waiting = [i for i in self.ideas.values() if not i.get("test") and self.base_waiting(i)]
+        if waiting:
+            notes.append(f"🔗 Анонсів Монобази без посилання на допис: <b>{len(waiting)}</b> — без нього не плануються.")
         parts += [f"<p>{n}</p>" for n in notes]
         return parts
 
