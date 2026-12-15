@@ -13594,8 +13594,9 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "ready",
-        "file": "data/texts/2026-10-24-12/thread.md"
+        "status": "approved",
+        "file": "data/texts/2026-10-24-12/thread.md",
+        "approved_sha": "30fcb0bd347030ba"
       },
       "script": {
         "status": "none",
@@ -13622,8 +13623,20 @@
         {
           "at": "2026-12-04T13:12:21+00:00",
           "event": "thread ready"
+        },
+        {
+          "at": "2026-12-15T07:50:28+00:00",
+          "event": "thread text approved in telegram"
+        },
+        {
+          "at": "2026-12-15T07:50:59+00:00",
+          "event": "photo search requested in telegram"
         }
-      ]
+      ],
+      "photo_request": true,
+      "photo_error": "",
+      "photo_keywords": "",
+      "photo_requested_at": "2026-12-15T07:50:59+00:00"
     },
     {
       "id": "2026-10-24-13",
