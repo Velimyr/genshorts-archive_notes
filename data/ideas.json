@@ -15466,9 +15466,10 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "scheduled",
+        "status": "posted",
         "file": "data/texts/2026-11-10-01/thread.md",
-        "approved_sha": "9b801b57bbe48ccc"
+        "approved_sha": "9b801b57bbe48ccc",
+        "permalink": "https://www.threads.com/@velimyr/post/DhAL-otlkvI"
       },
       "script": {
         "status": "none",
@@ -15511,6 +15512,10 @@
         {
           "at": "2026-12-05T20:19:44+00:00",
           "event": "rescheduled: Threads weekly on Wednesday: 2026-12-16T10:31:00+02:00"
+        },
+        {
+          "at": "2026-12-16T08:37:58+00:00",
+          "event": "thread posted to Threads (9 posts)"
         }
       ]
     },
