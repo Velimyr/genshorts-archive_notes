@@ -6872,7 +6872,7 @@
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-19T07:00:26+00:00"
+        "at": "2026-12-19T10:00:39+00:00"
       },
       "h24": {
         "views": 251,
@@ -6913,7 +6913,7 @@
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-19T07:00:26+00:00"
+        "at": "2026-12-19T10:00:39+00:00"
       },
       "h24": {
         "views": 73,
@@ -6940,7 +6940,7 @@
       "origin": "manual",
       "has_photo": true,
       "latest": {
-        "at": "2026-12-19T07:00:26+00:00"
+        "at": "2026-12-19T10:00:39+00:00"
       },
       "h24": {},
       "h72": {}
@@ -6953,7 +6953,7 @@
       "origin": "manual",
       "has_photo": true,
       "latest": {
-        "at": "2026-12-19T07:00:26+00:00"
+        "at": "2026-12-19T10:00:38+00:00"
       },
       "h24": {},
       "h72": {}
@@ -6972,16 +6972,24 @@
       "has_photo": false,
       "scheduled": true,
       "latest": {
-        "views": 106,
+        "views": 109,
         "likes": 0,
         "replies": 8,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-19T07:00:25+00:00"
+        "at": "2026-12-19T10:00:38+00:00"
       },
       "h24": {
         "views": 83,
+        "likes": 0,
+        "replies": 8,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "h72": {
+        "views": 109,
         "likes": 0,
         "replies": 8,
         "reposts": 0,
@@ -6997,15 +7005,15 @@
       "origin": "manual",
       "has_photo": false,
       "latest": {
-        "views": 50,
+        "views": 55,
         "likes": 0,
         "replies": 0,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-19T07:00:25+00:00"
+        "at": "2026-12-19T10:00:38+00:00"
       }
     }
   },
-  "updated_at": "2026-12-19T07:00:26+00:00"
+  "updated_at": "2026-12-19T10:00:39+00:00"
 }
