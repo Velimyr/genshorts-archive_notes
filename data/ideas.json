@@ -18913,12 +18913,17 @@
         {
           "at": "2026-12-16T05:08:37+00:00",
           "event": "thread auto-scheduled: 2026-12-22T16:00:00+02:00"
+        },
+        {
+          "at": "2026-12-21T10:45:06+00:00",
+          "event": "monobase url set in telegram: https://monobase.com.ua/p/2026122125hZQWkLT1Sgqe"
         }
       ],
       "photo_error": "",
       "photo_request": false,
       "photo_keywords": "",
-      "photo_requested_at": "2026-12-15T21:44:45+00:00"
+      "photo_requested_at": "2026-12-15T21:44:45+00:00",
+      "base_url": "https://monobase.com.ua/p/2026122125hZQWkLT1Sgqe"
     },
     {
       "id": "2026-12-15-02",
