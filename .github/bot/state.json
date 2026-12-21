@@ -8189,6 +8189,9 @@
       "kind": "revise",
       "idea": "2026-12-15-01",
       "target": "research"
+    },
+    "2719": {
+      "kind": "menu"
     }
   },
   "approved_threads": {
@@ -10164,7 +10167,7 @@
   },
   "asked": {
     "ideas": "2026-12-21",
-    "texts": "2026-12-20",
+    "texts": "2026-12-21",
     "publish": "2026-09-29"
   },
   "menu_version": 4,
@@ -10684,7 +10687,7 @@
     928738113,
     928738114
   ],
-  "analytics_at": "2026-12-21T07:00:27+00:00",
+  "analytics_at": "2026-12-21T10:00:36+00:00",
   "reminded_slots": [
     "2026-10-01T13:00:00+03:00",
     "2026-10-02T11:00:00+03:00",
@@ -11185,11 +11188,11 @@
   "report_week": "2026-44",
   "dashboard": {
     "mid": 2708,
-    "sha": "d636629af882f817",
-    "at": "2026-12-21T07:00:29+00:00"
+    "sha": "5ef4a0a92851f820",
+    "at": "2026-12-21T10:00:39+00:00"
   },
   "token_reminded": "2026-47",
-  "auto_write_slot": "2026-12-21T09",
+  "auto_write_slot": "2026-12-21T12",
   "send_now": [],
   "pending_revisions": {},
   "base_research_sent": {
