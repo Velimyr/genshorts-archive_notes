@@ -18917,6 +18917,10 @@
         {
           "at": "2026-12-21T10:45:06+00:00",
           "event": "monobase url set in telegram: https://monobase.com.ua/p/2026122125hZQWkLT1Sgqe"
+        },
+        {
+          "at": "2026-12-22T14:00:51+00:00",
+          "event": "telegram post published to test channel, main at 2026-12-22T17:27:00+02:00"
         }
       ],
       "photo_error": "",
