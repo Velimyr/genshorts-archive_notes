@@ -18834,10 +18834,11 @@
       ],
       "status": "approved",
       "thread": {
-        "status": "scheduled",
+        "status": "posted",
         "file": "data/texts/2026-12-15-01/thread.md",
         "research_file": "data/texts/2026-12-15-01/research.md",
-        "approved_sha": "ca30608932c6bb15"
+        "approved_sha": "ca30608932c6bb15",
+        "permalink": "https://t.me/archivist_notes/635"
       },
       "script": {
         "status": "none",
@@ -18921,6 +18922,10 @@
         {
           "at": "2026-12-22T14:00:51+00:00",
           "event": "telegram post published to test channel, main at 2026-12-22T17:27:00+02:00"
+        },
+        {
+          "at": "2026-12-22T15:30:29+00:00",
+          "event": "telegram post published to main channel"
         }
       ],
       "photo_error": "",
