@@ -19422,6 +19422,348 @@
           "event": "idea approved in telegram"
         }
       ]
+    },
+    {
+      "id": "2026-12-23-01",
+      "proposed_at": "2026-12-23",
+      "stream": "tg",
+      "rubric": "document",
+      "title": "Генеральне слідство про маєтності 1729–1731: «перепис власників» Лівобережжя",
+      "summary": "10 полків Гетьманщини, книги 1729–1730: опитування старожилів про заснування сіл, попередніх і нинішніх власників, кількість дворів, копії універсалів і грамот; маєтності поділено на 6 категорій. Оригінали вивезено до росії, але мікрокопії є в ЦДІАК (КМФ-7, оп. 2, спр. 1–41). Допис покаже, як читати такі книги й що з них дістати для роду.",
+      "why_now": "",
+      "sources": [
+        "https://uk.wikipedia.org/wiki/Генеральне_слідство_про_маєтності",
+        "https://uk.wikipedia.org/wiki/Данило_Апостол"
+      ],
+      "images": [],
+      "status": "proposed",
+      "thread": {
+        "status": "none",
+        "file": null
+      },
+      "script": {
+        "status": "none",
+        "file": null
+      },
+      "video": {
+        "status": "none",
+        "telegram_message_id": null
+      },
+      "revisions": [],
+      "history": [
+        {
+          "at": "2026-12-23T07:26:04+00:00",
+          "event": "proposed by ideas routine"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-02",
+      "proposed_at": "2026-12-23",
+      "stream": "tg",
+      "rubric": "military",
+      "title": "Реєстр 1649 року: хто міг бути вписаний у 40 тисяч козаків",
+      "summary": "Зборівський договір 18 серпня 1649 р. встановив реєстр у 40 тисяч, а сам реєстр Війська Запорозького записано 16 жовтня 1649 р.; не вписані повернулися до панів, багато хто втік на Слобожанщину. Від 300 козаків 1572 р. до 6 тис. 1625 р., 8 тис. 1630 р. і 40 тис. 1649 р. — як працював реєстр і чому «виписні козаки» зникали зі списків.",
+      "why_now": "",
+      "sources": [
+        "https://uk.wikipedia.org/wiki/Зборівський_мирний_договір",
+        "https://www.encyclopediaofukraine.com/pages%5CZ%5CB%5CZborivTreatyof.htm",
+        "https://uk.wikipedia.org/wiki/Реєстрове_козацтво",
+        "https://en.wikipedia.org/wiki/The_Ukrainian_Registered_Cossacks"
+      ],
+      "images": [],
+      "status": "proposed",
+      "thread": {
+        "status": "none",
+        "file": null
+      },
+      "script": {
+        "status": "none",
+        "file": null
+      },
+      "video": {
+        "status": "none",
+        "telegram_message_id": null
+      },
+      "revisions": [],
+      "history": [
+        {
+          "at": "2026-12-23T07:26:04+00:00",
+          "event": "proposed by ideas routine"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-03",
+      "proposed_at": "2026-12-23",
+      "stream": "tg",
+      "rubric": "names",
+      "title": "Від Коваля до Коваленка: як прізвище стало спадковим",
+      "summary": "Спадкові прізвища з'являються в документах XIV–XVI ст. (спершу в заможних), до XVII ст. їх мало майже кожен, остаточно стабілізуються в XIX ст.; -енко вперше фіксують у латинських і польських документах першої половини XV ст. Розбір типів (професія, місце, прізвисько, запозичення) і чому прізвище саме по собі не доводить походження.",
+      "why_now": "",
+      "sources": [
+        "https://uk.wikipedia.org/wiki/Українські_прізвища",
+        "https://uk.wikipedia.org/wiki/Прізвище"
+      ],
+      "images": [],
+      "status": "proposed",
+      "thread": {
+        "status": "none",
+        "file": null
+      },
+      "script": {
+        "status": "none",
+        "file": null
+      },
+      "video": {
+        "status": "none",
+        "telegram_message_id": null
+      },
+      "revisions": [],
+      "history": [
+        {
+          "at": "2026-12-23T07:26:04+00:00",
+          "event": "proposed by ideas routine"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-04",
+      "proposed_at": "2026-12-23",
+      "stream": "tg",
+      "rubric": "occupations",
+      "title": "Опішня: село, де 1882 року було 1218 гончарських дворів",
+      "summary": "Перепис 1882 р. зафіксував у Опішні 1218 дворів, що займалися гончарством; наприкінці XIX — на початку XX ст. працювало близько тисячі гончарів. Як шукати предка-гончаря в документах Полтавщини: сотенний центр 1649 р., пожежа 1709 р., музей-заповідник гончарства з 1986 р.",
+      "why_now": "",
+      "sources": [
+        "https://uk.wikipedia.org/wiki/Опішня",
+        "https://en.wikipedia.org/wiki/Opishnia"
+      ],
+      "images": [],
+      "status": "proposed",
+      "thread": {
+        "status": "none",
+        "file": null
+      },
+      "script": {
+        "status": "none",
+        "file": null
+      },
+      "video": {
+        "status": "none",
+        "telegram_message_id": null
+      },
+      "revisions": [],
+      "history": [
+        {
+          "at": "2026-12-23T07:26:04+00:00",
+          "event": "proposed by ideas routine"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-05",
+      "proposed_at": "2026-12-23",
+      "stream": "tg",
+      "rubric": "literacy",
+      "title": "Острозька Біблія 1581 року: книга, що показує рівень письменності еліти",
+      "summary": "Перша повна друкована церковнослов'янська Біблія: друк 1580–1581 рр., Іван Федоров, фундатор Костянтин-Василь Острозький, наклад оцінюють у 1500–2000 примірників, відомо понад 350 (за англомовною статтею — близько 300). Що це каже про освіту й книжкову культуру предків.",
+      "why_now": "",
+      "sources": [
+        "https://uk.wikipedia.org/wiki/Острозька_Біблія",
+        "https://en.wikipedia.org/wiki/Ostrog_Bible"
+      ],
+      "images": [],
+      "status": "proposed",
+      "thread": {
+        "status": "none",
+        "file": null
+      },
+      "script": {
+        "status": "none",
+        "file": null
+      },
+      "video": {
+        "status": "none",
+        "telegram_message_id": null
+      },
+      "revisions": [],
+      "history": [
+        {
+          "at": "2026-12-23T07:26:04+00:00",
+          "event": "proposed by ideas routine"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-06",
+      "proposed_at": "2026-12-23",
+      "stream": "tg",
+      "rubric": "women",
+      "title": "Софія Окуневська: перша жінка-лікарка Австро-Угорщини, що народилася в священичій родині",
+      "summary": "Народилася 12 травня 1865 р. (Довжанка біля Тернополя за одними джерелами, Сторожинець за ЕУ), навчалася в Цюриху, практикувала у Львові з 1897 р., співзасновниця Лікарської комісії, похована на Личаківському цвинтарі. Допис покаже, як джерела розходяться в датах (диплом 1894 чи 1896, смерть 24 чи 25 лютого 1926) і як звіряти такі розбіжності.",
+      "why_now": "",
+      "sources": [
+        "https://zaxid.net/sofiya_okunevska_tsikavi_fakti_biografiyi_pro_pershu_zhinku_likarku_avstro_ugorshhini_n1609979",
+        "https://www.encyclopediaofukraine.com/pages%5CO%5CK%5COkunevska6MoraczewskaSofiia.htm",
+        "https://en.wikipedia.org/wiki/Sofia_Okunevska"
+      ],
+      "images": [],
+      "status": "proposed",
+      "thread": {
+        "status": "none",
+        "file": null
+      },
+      "script": {
+        "status": "none",
+        "file": null
+      },
+      "video": {
+        "status": "none",
+        "telegram_message_id": null
+      },
+      "revisions": [],
+      "history": [
+        {
+          "at": "2026-12-23T07:26:04+00:00",
+          "event": "proposed by ideas routine"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-07",
+      "proposed_at": "2026-12-23",
+      "stream": "tg",
+      "rubric": "memory",
+      "title": "Національна книга пам'яті Голодомору: 882 510 імен у регіональних томах",
+      "summary": "2008 р., УІНП: загальнонаціональний том і регіональні томи, понад 880 тис. імен і близько 13 тис. населених пунктів. Як користуватися іменним і територіальним покажчиками, що робити, якщо предка в книзі немає, і чому цифри в книзі — не повні втрати (демографи оцінюють 3,9–4,5 млн).",
+      "why_now": "",
+      "sources": [
+        "https://uk.wikipedia.org/wiki/Національна_книга_пам'яті_жертв_Голодомору_1932—1933_років_в_Україні",
+        "https://uk.wikipedia.org/wiki/Голодомор_в_Україні_(1932—1933)"
+      ],
+      "images": [],
+      "status": "proposed",
+      "thread": {
+        "status": "none",
+        "file": null
+      },
+      "script": {
+        "status": "none",
+        "file": null
+      },
+      "video": {
+        "status": "none",
+        "telegram_message_id": null
+      },
+      "revisions": [],
+      "history": [
+        {
+          "at": "2026-12-23T07:26:04+00:00",
+          "event": "proposed by ideas routine"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-08",
+      "proposed_at": "2026-12-23",
+      "stream": "tg",
+      "rubric": "law",
+      "title": "Війт, райці й лава: хто що вирішував у місті з магдебурзьким правом",
+      "summary": "Війт очолював суд, бурмістр — раду райців, лава — суд лавників, які не дозволяли війту вирішувати одноосібно; з XVII ст. усе разом — магістрат. Права скасовано 1786 р. в Галичині та 1831–1834 рр. у містах під окупаційною адміністрацією; як ці посади й міські книги допомагають шукати міщанську родину.",
+      "why_now": "",
+      "sources": [
+        "https://uk.wikipedia.org/wiki/Магдебурзьке_право"
+      ],
+      "images": [],
+      "status": "proposed",
+      "thread": {
+        "status": "none",
+        "file": null
+      },
+      "script": {
+        "status": "none",
+        "file": null
+      },
+      "video": {
+        "status": "none",
+        "telegram_message_id": null
+      },
+      "revisions": [],
+      "history": [
+        {
+          "at": "2026-12-23T07:26:04+00:00",
+          "event": "proposed by ideas routine"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-09",
+      "proposed_at": "2026-12-23",
+      "stream": "tg",
+      "rubric": "trade",
+      "title": "Контрактові ярмарки: де предки укладали угоди про землю, позики й віно",
+      "summary": "Контракти з кінця XV ст.: оптова торгівля, продаж маєтків, позики, застави, шлюбні майнові угоди; більші угоди реєстрували в судах. Львівський діяв XVII–XIX ст., Дубенський з 1774 р., Київський — з 1797 р.; в УСРР існували до 1927 р. Для порівняння — Сорочинський ярмарок (відновлений 1966 р., національний статус 1999 р.).",
+      "why_now": "",
+      "sources": [
+        "https://uk.wikipedia.org/wiki/Контрактовий_ярмарок",
+        "https://uk.wikipedia.org/wiki/Сорочинський_ярмарок"
+      ],
+      "images": [],
+      "status": "proposed",
+      "thread": {
+        "status": "none",
+        "file": null
+      },
+      "script": {
+        "status": "none",
+        "file": null
+      },
+      "video": {
+        "status": "none",
+        "telegram_message_id": null
+      },
+      "revisions": [],
+      "history": [
+        {
+          "at": "2026-12-23T07:26:04+00:00",
+          "event": "proposed by ideas routine"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-23-10",
+      "proposed_at": "2026-12-23",
+      "stream": "tg",
+      "rubric": "toponyms",
+      "title": "Село на -івку чи -ичі: що назва каже про засновника й де його шукати",
+      "summary": "Ойконім — назва населеного пункту; частина назв походить від особових імен засновників чи власників. Як за назвою села відшукати його давню форму в документах і чому сучасна назва може вводити в оману; практична схема пошуку в довідниках і Інвентаріумі.",
+      "why_now": "",
+      "sources": [
+        "https://uk.wikipedia.org/wiki/Ойконім",
+        "https://uk.wikipedia.org/wiki/Українські_прізвища"
+      ],
+      "images": [],
+      "status": "proposed",
+      "thread": {
+        "status": "none",
+        "file": null
+      },
+      "script": {
+        "status": "none",
+        "file": null
+      },
+      "video": {
+        "status": "none",
+        "telegram_message_id": null
+      },
+      "revisions": [],
+      "history": [
+        {
+          "at": "2026-12-23T07:26:04+00:00",
+          "event": "proposed by ideas routine"
+        }
+      ]
     }
   ]
 }
