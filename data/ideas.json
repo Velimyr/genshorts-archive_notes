@@ -19436,7 +19436,7 @@
         "https://uk.wikipedia.org/wiki/Данило_Апостол"
       ],
       "images": [],
-      "status": "proposed",
+      "status": "approved",
       "thread": {
         "status": "none",
         "file": null
@@ -19454,6 +19454,10 @@
         {
           "at": "2026-12-23T07:26:04+00:00",
           "event": "proposed by ideas routine"
+        },
+        {
+          "at": "2026-12-23T08:01:38+00:00",
+          "event": "idea approved in telegram"
         }
       ]
     },
@@ -19472,7 +19476,7 @@
         "https://en.wikipedia.org/wiki/The_Ukrainian_Registered_Cossacks"
       ],
       "images": [],
-      "status": "proposed",
+      "status": "approved",
       "thread": {
         "status": "none",
         "file": null
@@ -19490,6 +19494,10 @@
         {
           "at": "2026-12-23T07:26:04+00:00",
           "event": "proposed by ideas routine"
+        },
+        {
+          "at": "2026-12-23T08:01:39+00:00",
+          "event": "idea approved in telegram"
         }
       ]
     },
@@ -19506,7 +19514,7 @@
         "https://uk.wikipedia.org/wiki/Прізвище"
       ],
       "images": [],
-      "status": "proposed",
+      "status": "rejected",
       "thread": {
         "status": "none",
         "file": null
@@ -19524,6 +19532,10 @@
         {
           "at": "2026-12-23T07:26:04+00:00",
           "event": "proposed by ideas routine"
+        },
+        {
+          "at": "2026-12-23T08:01:40+00:00",
+          "event": "idea rejected in telegram"
         }
       ]
     },
@@ -19540,7 +19552,7 @@
         "https://en.wikipedia.org/wiki/Opishnia"
       ],
       "images": [],
-      "status": "proposed",
+      "status": "rejected",
       "thread": {
         "status": "none",
         "file": null
@@ -19558,6 +19570,10 @@
         {
           "at": "2026-12-23T07:26:04+00:00",
           "event": "proposed by ideas routine"
+        },
+        {
+          "at": "2026-12-23T08:01:41+00:00",
+          "event": "idea rejected in telegram"
         }
       ]
     },
@@ -19574,7 +19590,7 @@
         "https://en.wikipedia.org/wiki/Ostrog_Bible"
       ],
       "images": [],
-      "status": "proposed",
+      "status": "rejected",
       "thread": {
         "status": "none",
         "file": null
@@ -19592,6 +19608,10 @@
         {
           "at": "2026-12-23T07:26:04+00:00",
           "event": "proposed by ideas routine"
+        },
+        {
+          "at": "2026-12-23T08:01:42+00:00",
+          "event": "idea rejected in telegram"
         }
       ]
     },
@@ -19609,7 +19629,7 @@
         "https://en.wikipedia.org/wiki/Sofia_Okunevska"
       ],
       "images": [],
-      "status": "proposed",
+      "status": "rejected",
       "thread": {
         "status": "none",
         "file": null
@@ -19627,6 +19647,10 @@
         {
           "at": "2026-12-23T07:26:04+00:00",
           "event": "proposed by ideas routine"
+        },
+        {
+          "at": "2026-12-23T08:02:09+00:00",
+          "event": "idea rejected in telegram"
         }
       ]
     },
@@ -19643,7 +19667,7 @@
         "https://uk.wikipedia.org/wiki/Голодомор_в_Україні_(1932—1933)"
       ],
       "images": [],
-      "status": "proposed",
+      "status": "approved",
       "thread": {
         "status": "none",
         "file": null
@@ -19661,6 +19685,10 @@
         {
           "at": "2026-12-23T07:26:04+00:00",
           "event": "proposed by ideas routine"
+        },
+        {
+          "at": "2026-12-23T08:02:10+00:00",
+          "event": "idea approved in telegram"
         }
       ]
     },
@@ -19676,7 +19704,7 @@
         "https://uk.wikipedia.org/wiki/Магдебурзьке_право"
       ],
       "images": [],
-      "status": "proposed",
+      "status": "rejected",
       "thread": {
         "status": "none",
         "file": null
@@ -19694,6 +19722,10 @@
         {
           "at": "2026-12-23T07:26:04+00:00",
           "event": "proposed by ideas routine"
+        },
+        {
+          "at": "2026-12-23T08:02:12+00:00",
+          "event": "idea rejected in telegram"
         }
       ]
     },
@@ -19710,7 +19742,7 @@
         "https://uk.wikipedia.org/wiki/Сорочинський_ярмарок"
       ],
       "images": [],
-      "status": "proposed",
+      "status": "approved",
       "thread": {
         "status": "none",
         "file": null
@@ -19728,6 +19760,10 @@
         {
           "at": "2026-12-23T07:26:04+00:00",
           "event": "proposed by ideas routine"
+        },
+        {
+          "at": "2026-12-23T08:02:13+00:00",
+          "event": "idea approved in telegram"
         }
       ]
     },
@@ -19744,7 +19780,7 @@
         "https://uk.wikipedia.org/wiki/Українські_прізвища"
       ],
       "images": [],
-      "status": "proposed",
+      "status": "rejected",
       "thread": {
         "status": "none",
         "file": null
@@ -19762,6 +19798,10 @@
         {
           "at": "2026-12-23T07:26:04+00:00",
           "event": "proposed by ideas routine"
+        },
+        {
+          "at": "2026-12-23T08:02:39+00:00",
+          "event": "idea rejected in telegram"
         }
       ]
     }
