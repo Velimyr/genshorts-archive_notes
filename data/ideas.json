@@ -19451,13 +19451,14 @@
       "why_now": "",
       "sources": [
         "https://uk.wikipedia.org/wiki/Генеральне_слідство_про_маєтності",
-        "https://uk.wikipedia.org/wiki/Данило_Апостол"
+        "https://uk.wikipedia.org/wiki/Данило_Апостол",
+        "https://www.encyclopediaofukraine.com/pages%5CA%5CP%5CApostolDanylo.htm"
       ],
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "requested",
-        "file": null
+        "status": "ready",
+        "file": "data/texts/2026-12-23-01/thread.md"
       },
       "script": {
         "status": "none",
@@ -19480,8 +19481,13 @@
         {
           "at": "2026-12-23T13:05:29+00:00",
           "event": "thread requested automatically"
+        },
+        {
+          "at": "2026-12-23T13:25:00+00:00",
+          "event": "thread ready"
         }
-      ]
+      ],
+      "photo_error": "Пошук фото не вдався: Wikimedia Commons відповідає «too many requests» на всі запити, Openverse — 429 (ліміт запитів)."
     },
     {
       "id": "2026-12-23-02",
