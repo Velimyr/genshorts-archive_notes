@@ -15042,8 +15042,9 @@
       ],
       "status": "approved",
       "thread": {
-        "status": "ready",
-        "file": "data/texts/2026-11-04-02/thread.md"
+        "status": "scheduled",
+        "file": "data/texts/2026-11-04-02/thread.md",
+        "approved_sha": "6852ec36ae900a93"
       },
       "script": {
         "status": "none",
@@ -15070,6 +15071,18 @@
         {
           "at": "2026-12-04T19:10:49+00:00",
           "event": "thread ready"
+        },
+        {
+          "at": "2026-12-23T10:02:31+00:00",
+          "event": "thread text approved in telegram"
+        },
+        {
+          "at": "2026-12-23T10:03:02+00:00",
+          "event": "thread approved for Threads, awaiting time"
+        },
+        {
+          "at": "2026-12-23T10:03:02+00:00",
+          "event": "thread auto-scheduled: 2026-12-29T16:00:00+02:00"
         }
       ]
     },
