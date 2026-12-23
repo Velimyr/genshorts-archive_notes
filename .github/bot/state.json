@@ -8313,6 +8313,9 @@
     },
     "2754": {
       "kind": "when"
+    },
+    "2755": {
+      "kind": "nav"
     }
   },
   "approved_threads": {
@@ -10207,8 +10210,15 @@
       "topic": "",
       "image": null,
       "approved_at": "2026-12-04T10:29:20+00:00",
-      "posted": false,
-      "publish_at": "2026-12-23T12:16:00+02:00"
+      "posted": true,
+      "publish_at": "2026-12-23T12:16:00+02:00",
+      "posted_ids": [
+        "18113469596110236",
+        "17892900000487116",
+        "17920818834503287"
+      ],
+      "posted_at": "2026-12-23T10:21:20+00:00",
+      "permalink": "https://www.threads.com/@velimyr/post/DhSZkIDltUx"
     },
     "2026-12-04-a01": {
       "sha": "e96a003cf94b5cb4",
@@ -11331,8 +11341,8 @@
   "report_week": "2026-44",
   "dashboard": {
     "mid": 2708,
-    "sha": "693bdb0d2470b7da",
-    "at": "2026-12-23T10:03:03+00:00"
+    "sha": "da81fddcd1e879c9",
+    "at": "2026-12-23T10:21:21+00:00"
   },
   "token_reminded": "2026-47",
   "auto_write_slot": "2026-12-23T12",
