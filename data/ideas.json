@@ -19456,7 +19456,7 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "none",
+        "status": "requested",
         "file": null
       },
       "script": {
@@ -19476,6 +19476,10 @@
         {
           "at": "2026-12-23T08:01:38+00:00",
           "event": "idea approved in telegram"
+        },
+        {
+          "at": "2026-12-23T13:05:29+00:00",
+          "event": "thread requested automatically"
         }
       ]
     },
