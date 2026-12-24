@@ -10843,7 +10843,7 @@
     928738132,
     928738133
   ],
-  "analytics_at": "2026-12-24T16:05:41+00:00",
+  "analytics_at": "2026-12-24T19:05:25+00:00",
   "reminded_slots": [
     "2026-10-01T13:00:00+03:00",
     "2026-10-02T11:00:00+03:00",
@@ -11347,11 +11347,11 @@
   "report_week": "2026-44",
   "dashboard": {
     "mid": 2708,
-    "sha": "95d33fbfff4821f1",
-    "at": "2026-12-24T16:05:43+00:00"
+    "sha": "eca56e1f4a91d368",
+    "at": "2026-12-24T19:05:27+00:00"
   },
   "token_reminded": "2026-47",
-  "auto_write_slot": "2026-12-24T18",
+  "auto_write_slot": "2026-12-24T21",
   "send_now": [],
   "pending_revisions": {},
   "base_research_sent": {
