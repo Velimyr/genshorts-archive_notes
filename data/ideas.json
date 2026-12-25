@@ -17148,6 +17148,10 @@
         {
           "at": "2026-12-05T20:19:44+00:00",
           "event": "rescheduled: Threads weekly on Wednesday: 2026-12-30T09:49:00+02:00"
+        },
+        {
+          "at": "2026-12-25T10:34:24+00:00",
+          "event": "rescheduled to every-other-day plan: 2026-12-27T10:16:00+02:00"
         }
       ],
       "images_excluded": [],
@@ -18638,6 +18642,10 @@
         {
           "at": "2026-12-05T20:19:44+00:00",
           "event": "rescheduled: Threads weekly on Wednesday: 2027-01-06T10:53:00+02:00"
+        },
+        {
+          "at": "2026-12-25T10:34:24+00:00",
+          "event": "rescheduled to every-other-day plan: 2026-12-29T13:21:00+02:00"
         }
       ],
       "photo_request": false,
