@@ -39,7 +39,7 @@ import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
-from datetime import datetime, timedelta, timezone
+from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -114,8 +114,11 @@ AUTO_WRITE_BATCH = 5  # скільки текстів замовляти за р
 AUTO_WRITE_BACKLOG = 25  # не більше стількох текстів одночасно пишеться чи чекає вичитки
 SLOT_GAP = timedelta(hours=4)  # мінімальний проміжок між публікаціями бота
 DAILY_LIMIT = 1  # тредів бота на день
-THREADS_WEEKDAYS = (2,)  # дні публікацій у Threads (0 — пн): автор — раз на тиждень, у середу
-ALTERNATION_HORIZON = timedelta(days=3)  # скільки шукати слот із чергуванням, перш ніж поступитися
+# Дні публікацій у Threads: через день — кожен THREADS_EVERY_DAYS-й день, рахуючи від THREADS_ANCHOR.
+THREADS_EVERY_DAYS = 2
+THREADS_ANCHOR = date(2026, 12, 25)
+SCHEDULE_VERSION = 2  # зміна правил розкладу Threads: заплановане переставляється один раз (migrate_schedule)
+ALTERNATION_HORIZON = timedelta(days=6)  # скільки шукати слот із чергуванням, перш ніж поступитися
 REMIND_BEFORE = timedelta(hours=1)  # нагадування, якщо на рекомендований час нічого не заплановано
 WEEKDAYS = ["Пн", "Вт", "Ср", "Чт", "Пт", "Сб", "Нд"]
 METRICS = "views,likes,replies,reposts,quotes,shares"
@@ -154,6 +157,11 @@ BASE_TARGETS = {"announce": "анонс", "research": "дослідження", 
 BASE_ANNOUNCE_SOFT = 2500  # бажана межа анонсу; абсолютна — TG_POST_LIMIT
 BASE_REMIND_HOURS = (10, 15)  # у день анонсу без посилання — нагадати опублікувати допис у Монобазі (за Києвом)
 BASE_URL_RE = re.compile(r"https?://\S+", re.IGNORECASE)
+
+
+def threads_day(day: date) -> bool:
+    """Чи день публікацій у Threads: через день, рахуючи від THREADS_ANCHOR."""
+    return (day.toordinal() - THREADS_ANCHOR.toordinal()) % THREADS_EVERY_DAYS == 0
 
 
 def now() -> str:
@@ -1320,7 +1328,7 @@ class Bot:
             result, prev = [], None
             for offset in range(-1, days + 1):
                 day = (start + timedelta(days=offset)).date()
-                if day.weekday() not in THREADS_WEEKDAYS:  # публікуємо лише в дні THREADS_WEEKDAYS
+                if not threads_day(day):  # публікуємо через день (THREADS_EVERY_DAYS)
                     continue
                 chosen = actual.get(day) or self.day_slot(day, prev, window, recs.get("min_shift_minutes", 45))
                 if offset >= 0 and chosen > start + timedelta(minutes=15):
@@ -1408,6 +1416,33 @@ class Bot:
                 moved.append((idea_id, slot))
         return moved
 
+    def migrate_schedule(self) -> None:
+        """Один раз після зміни правил розкладу Threads: заплановані й ще не розпочаті треди
+        переставляються по черзі (у тому ж порядку) на найближчі вільні слоти за новими правилами."""
+        if self.state.get("schedule_version") == SCHEDULE_VERSION:
+            return
+        self.state["schedule_version"] = SCHEDULE_VERSION
+        current = datetime.now(KYIV) + timedelta(minutes=15)
+        future = sorted((m, i) for m, i, item in self.scheduled()
+                        if m > current and not item.get("posted_ids") and not item.get("test_id")
+                        and self.category(self.ideas.get(i)) not in TG_CATS + ("M",))
+        if not future:
+            return
+        for _, idea_id in future:
+            self.state["approved_threads"][idea_id]["publish_at"] = "pending"
+        lines = []
+        for old, idea_id in future:
+            idea, item = self.ideas.get(idea_id), self.state["approved_threads"][idea_id]
+            slots = self.free_slots(1, idea)
+            item["publish_at"] = (slots[0] if slots else old).isoformat()
+            if idea:
+                history(idea, f"rescheduled to every-other-day plan: {item['publish_at']}")
+            lines.append(f"• {fmt_slot(old)} → {fmt_slot(parse_time(item['publish_at']))} — "
+                         f"{(idea or {}).get('title', idea_id)}")
+        self.send("🗓 Розклад Threads змінено: тепер публікація через день (Telegram і Монобаза — без змін).\n"
+                  "Заплановані треди переставлено на найближчі вільні дні:\n" + "\n".join(lines)
+                  + "\n\nЗмінити час — у 📋 Черга.")
+
     def free_slots(self, count: int = 3, idea: dict | None = None) -> list[datetime]:
         """Рекомендовані слоти за правилами: ліміт на день, проміжок, чергування категорій.
         Чергування поступається лише тоді, коли в найближчі дні підходящого слоту немає."""
@@ -1450,7 +1485,7 @@ class Bot:
         rows = [[(f"🕒 {fmt_slot(s)}", f"when:{idea['id']}:{int(s.timestamp())}")] for s in self.free_slots(3, idea)]
         rows += [[("⚡ Опублікувати зараз", f"when:{idea['id']}:now")], [("↩️ Не публікувати", f"unq:{idea['id']}")]]
         rule = ("Telegram-канал — щовівторка о 16:00 (тестовий), один допис чи анонс Монобази на вівторок"
-                if self.category(idea) in TG_CATS else "Threads — одна публікація на тиждень, у середу")
+                if self.category(idea) in TG_CATS else "Threads — одна публікація через день")
         self.send(f"🕒 Коли публікуємо «{idea['title']}»?\nЗапропоновано найближчі рекомендовані години за правилами розкладу "
                   f"({rule}).",
                   kb(*rows), {"kind": "when"})
@@ -2960,6 +2995,7 @@ class Bot:
         self.handle(updates)
 
         self.ensure_menu()
+        self.migrate_schedule()
         self.publish_queued()
         self.collect_analytics()
         self.send_new_ideas()
