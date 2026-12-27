@@ -18094,8 +18094,8 @@
       },
       "status": "approved",
       "thread": {
-        "status": "requested",
-        "file": null
+        "status": "ready",
+        "file": "data/texts/2026-11-18-18/thread.md"
       },
       "script": {
         "status": "none",
@@ -18118,6 +18118,10 @@
         {
           "at": "2026-12-27T19:05:27+00:00",
           "event": "thread requested automatically"
+        },
+        {
+          "at": "2026-12-27T19:11:43+00:00",
+          "event": "thread ready"
         }
       ]
     },
@@ -19577,8 +19581,8 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "requested",
-        "file": null
+        "status": "ready",
+        "file": "data/texts/2026-12-23-02/thread.md"
       },
       "script": {
         "status": "none",
@@ -19601,8 +19605,13 @@
         {
           "at": "2026-12-27T19:05:27+00:00",
           "event": "thread requested automatically"
+        },
+        {
+          "at": "2026-12-27T19:11:43+00:00",
+          "event": "thread ready"
         }
-      ]
+      ],
+      "photo_error": "Фото не підібрано: Wikimedia Commons відповідає «too many requests» (429) після 3 спроб з паузою 60 с, Openverse обмежив запити (throttled)."
     },
     {
       "id": "2026-12-23-03",
