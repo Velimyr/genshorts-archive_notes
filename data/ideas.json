@@ -9248,8 +9248,9 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "ready",
-        "file": "data/texts/2026-10-16-16/thread.md"
+        "status": "scheduled",
+        "file": "data/texts/2026-10-16-16/thread.md",
+        "approved_sha": "08fcba7bb0918fbf"
       },
       "script": {
         "status": "none",
@@ -9280,6 +9281,18 @@
         {
           "at": "2026-12-05T07:58:16+00:00",
           "event": "provocation rewritten by author request (smooth rhythm, no diagnosis)"
+        },
+        {
+          "at": "2026-12-27T18:47:28+00:00",
+          "event": "thread text approved in telegram"
+        },
+        {
+          "at": "2026-12-27T18:47:59+00:00",
+          "event": "thread approved for Threads, awaiting time"
+        },
+        {
+          "at": "2026-12-27T18:47:59+00:00",
+          "event": "thread auto-scheduled: 2027-01-02T12:25:00+02:00"
         }
       ]
     },
