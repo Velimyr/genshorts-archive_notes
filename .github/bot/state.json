@@ -8371,6 +8371,9 @@
     },
     "2778": {
       "kind": "ask"
+    },
+    "2779": {
+      "kind": "nav"
     }
   },
   "approved_threads": {
@@ -10301,8 +10304,17 @@
         "credit": "ЦДІАК України / Wikimedia Commons, Public domain"
       },
       "approved_at": "2026-12-05T07:16:49+00:00",
-      "posted": false,
-      "publish_at": "2026-12-27T10:16:00+02:00"
+      "posted": true,
+      "publish_at": "2026-12-27T10:16:00+02:00",
+      "posted_ids": [
+        "18174790429477121",
+        "17899050933434510",
+        "18436801138146431",
+        "18125355236061222",
+        "17960922858299195"
+      ],
+      "posted_at": "2026-12-27T08:21:51+00:00",
+      "permalink": "https://www.threads.com/@velimyr/post/DhcfBBpkfa0"
     },
     "2026-11-25-08": {
       "sha": "4866723c85c25669",
@@ -11413,8 +11425,8 @@
   "report_week": "2026-44",
   "dashboard": {
     "mid": 2775,
-    "sha": "0b975ba6553f469a",
-    "at": "2026-12-27T07:00:30+00:00"
+    "sha": "3b5929d477db1e5b",
+    "at": "2026-12-27T08:21:52+00:00"
   },
   "token_reminded": "2026-47",
   "auto_write_slot": "2026-12-27T09",
