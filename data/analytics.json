@@ -7076,13 +7076,13 @@
       "has_photo": false,
       "scheduled": true,
       "latest": {
-        "views": 5782,
+        "views": 5784,
         "likes": 2,
         "replies": 40,
         "reposts": 0,
         "quotes": 1,
         "shares": 0,
-        "at": "2026-12-27T13:05:43+00:00"
+        "at": "2026-12-27T16:05:30+00:00"
       },
       "h24": {
         "views": 5623,
@@ -7115,7 +7115,7 @@
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-27T13:05:43+00:00"
+        "at": "2026-12-27T16:05:30+00:00"
       },
       "h24": {
         "views": 73,
@@ -7142,18 +7142,26 @@
       "origin": "manual",
       "has_photo": false,
       "latest": {
-        "views": 134,
+        "views": 135,
         "likes": 0,
         "replies": 6,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-27T13:05:42+00:00"
+        "at": "2026-12-27T16:05:29+00:00"
       },
       "h24": {
         "views": 100,
         "likes": 0,
         "replies": 5,
+        "reposts": 0,
+        "quotes": 0,
+        "shares": 0
+      },
+      "h72": {
+        "views": 135,
+        "likes": 0,
+        "replies": 6,
         "reposts": 0,
         "quotes": 0,
         "shares": 0
@@ -7167,13 +7175,13 @@
       "origin": "manual",
       "has_photo": false,
       "latest": {
-        "views": 1488,
+        "views": 1496,
         "likes": 1,
         "replies": 20,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-27T13:05:42+00:00"
+        "at": "2026-12-27T16:05:29+00:00"
       },
       "h24": {
         "views": 1400,
@@ -7198,13 +7206,13 @@
       "has_photo": true,
       "scheduled": true,
       "latest": {
-        "views": 745,
+        "views": 747,
         "likes": 2,
         "replies": 18,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-27T13:05:42+00:00"
+        "at": "2026-12-27T16:05:29+00:00"
       },
       "h24": {
         "views": 684,
@@ -7223,13 +7231,13 @@
       "origin": "manual",
       "has_photo": false,
       "latest": {
-        "views": 1017,
-        "likes": 3,
+        "views": 1166,
+        "likes": 4,
         "replies": 8,
         "reposts": 0,
         "quotes": 0,
-        "shares": 2,
-        "at": "2026-12-27T13:05:42+00:00"
+        "shares": 3,
+        "at": "2026-12-27T16:05:28+00:00"
       }
     },
     "18174790429477121": {
@@ -7246,15 +7254,15 @@
       "has_photo": true,
       "scheduled": true,
       "latest": {
-        "views": 140,
-        "likes": 0,
-        "replies": 6,
+        "views": 186,
+        "likes": 1,
+        "replies": 7,
         "reposts": 0,
         "quotes": 0,
         "shares": 0,
-        "at": "2026-12-27T13:05:42+00:00"
+        "at": "2026-12-27T16:05:28+00:00"
       }
     }
   },
-  "updated_at": "2026-12-27T13:05:43+00:00"
+  "updated_at": "2026-12-27T16:05:30+00:00"
 }
