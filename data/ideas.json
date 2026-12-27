@@ -16389,10 +16389,14 @@
         {
           "at": "2026-12-27T18:22:05+00:00",
           "event": "photo search requested in telegram"
+        },
+        {
+          "at": "2026-12-27T18:29:59+00:00",
+          "event": "photo search failed"
         }
       ],
-      "photo_request": true,
-      "photo_error": "",
+      "photo_request": false,
+      "photo_error": "Пошук фото технічно не вдався: Wikimedia Commons і Openverse відповідають «too many requests» (429) на всі запити навіть після повторів із паузами 60–180 с; Openverse обмежив доступ на кілька годин. Спробуйте пізніше (через 6+ годин).",
       "photo_keywords": "",
       "photo_requested_at": "2026-12-27T18:22:05+00:00"
     },
