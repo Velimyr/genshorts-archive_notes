@@ -2987,6 +2987,8 @@ class Bot:
 
     def run(self) -> int:
         updates = self.collect_updates()
+        if updates:
+            self.last_click = time.time()  # натискання, з якого почався запуск, теж рахується (LINGER_IDLE)
         if QUEUE_URL and QUEUE_SECRET:
             try:  # одразу: натискання під час основної роботи підхопить цей же запуск
                 self.announce_live()
