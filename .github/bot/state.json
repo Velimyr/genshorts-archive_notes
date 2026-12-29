@@ -8491,6 +8491,9 @@
     },
     "2825": {
       "kind": "menu"
+    },
+    "2826": {
+      "kind": "nav"
     }
   },
   "approved_threads": {
@@ -10442,8 +10445,22 @@
         "credit": "John Woodruff (Library and Archives Canada) / Wikimedia Commons, CC BY 2.0"
       },
       "approved_at": "2026-12-05T07:47:30+00:00",
-      "posted": false,
-      "publish_at": "2026-12-29T13:21:00+02:00"
+      "posted": true,
+      "publish_at": "2026-12-29T13:21:00+02:00",
+      "posted_ids": [
+        "18132893164908062",
+        "17985936141132473",
+        "18120815198036196",
+        "18355642963248324",
+        "18028032134942785",
+        "18201467878395496",
+        "18117263390261584",
+        "18004702739823188",
+        "18432308935156054",
+        "18147617611620109"
+      ],
+      "posted_at": "2026-12-29T11:28:10+00:00",
+      "permalink": "https://www.threads.com/@velimyr/post/Dhh9xXAm9pm"
     },
     "2026-10-24-12": {
       "sha": "30fcb0bd347030ba",
@@ -11561,8 +11578,8 @@
   "report_week": "2026-44",
   "dashboard": {
     "mid": 2822,
-    "sha": "4eb9920f09d0db8e",
-    "at": "2026-12-29T10:00:29+00:00"
+    "sha": "059e021d8a1b7eae",
+    "at": "2026-12-29T11:28:11+00:00"
   },
   "token_reminded": "2026-47",
   "auto_write_slot": "2026-12-29T12",

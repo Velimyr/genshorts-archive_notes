@@ -18645,9 +18645,10 @@
       ],
       "status": "approved",
       "thread": {
-        "status": "scheduled",
+        "status": "posted",
         "file": "data/texts/2026-11-25-08/thread.md",
-        "approved_sha": "4866723c85c25669"
+        "approved_sha": "4866723c85c25669",
+        "permalink": "https://www.threads.com/@velimyr/post/Dhh9xXAm9pm"
       },
       "script": {
         "status": "none",
@@ -18714,6 +18715,10 @@
         {
           "at": "2026-12-25T10:34:24+00:00",
           "event": "rescheduled to every-other-day plan: 2026-12-29T13:21:00+02:00"
+        },
+        {
+          "at": "2026-12-29T11:28:10+00:00",
+          "event": "thread posted to Threads (10 posts)"
         }
       ],
       "photo_request": false,
