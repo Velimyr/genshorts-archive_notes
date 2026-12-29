@@ -10515,13 +10515,18 @@
       "topic": "",
       "image": null,
       "approved_at": "2026-12-23T10:03:02+00:00",
-      "posted": false,
+      "posted": true,
       "publish_at": "2026-12-29T16:00:00+02:00",
       "attempts": 0,
       "test_id": "340",
       "test_permalink": "https://t.me/testvelimyr/340",
       "test_posted_at": "2026-12-29T14:00:29+00:00",
-      "main_at": "2026-12-29T18:16:00+02:00"
+      "main_at": "2026-12-29T18:16:00+02:00",
+      "posted_at": "2026-12-29T16:20:24+00:00",
+      "permalink": "https://t.me/archivist_notes/640",
+      "posted_ids": [
+        "640"
+      ]
     },
     "2026-11-18-07": {
       "sha": "0d3a10ad36338bdd",
@@ -11586,8 +11591,8 @@
   "report_week": "2026-44",
   "dashboard": {
     "mid": 2828,
-    "sha": "d9c1a6e838d3416e",
-    "at": "2026-12-29T16:05:31+00:00"
+    "sha": "80c2de208ebf9dcd",
+    "at": "2026-12-29T16:20:25+00:00"
   },
   "token_reminded": "2026-47",
   "auto_write_slot": "2026-12-29T18",
