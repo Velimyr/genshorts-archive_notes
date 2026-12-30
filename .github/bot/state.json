@@ -8500,6 +8500,9 @@
     },
     "2832": {
       "kind": "ask"
+    },
+    "2833": {
+      "kind": "menu"
     }
   },
   "approved_threads": {
@@ -10569,7 +10572,7 @@
   },
   "asked": {
     "ideas": "2026-12-30",
-    "texts": "2026-12-29",
+    "texts": "2026-12-30",
     "publish": "2026-09-29"
   },
   "menu_version": 4,
@@ -11089,7 +11092,7 @@
     928738168,
     928738169
   ],
-  "analytics_at": "2026-12-30T07:00:27+00:00",
+  "analytics_at": "2026-12-30T10:00:27+00:00",
   "reminded_slots": [
     "2026-10-01T13:00:00+03:00",
     "2026-10-02T11:00:00+03:00",
@@ -11594,11 +11597,11 @@
   "report_week": "2026-44",
   "dashboard": {
     "mid": 2828,
-    "sha": "a5e7f26cc81d9ef5",
-    "at": "2026-12-30T07:00:29+00:00"
+    "sha": "02e8288b4e71094a",
+    "at": "2026-12-30T10:00:31+00:00"
   },
   "token_reminded": "2026-47",
-  "auto_write_slot": "2026-12-30T09",
+  "auto_write_slot": "2026-12-30T12",
   "send_now": [],
   "pending_revisions": {},
   "base_research_sent": {
