@@ -5484,7 +5484,7 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "approved",
+        "status": "scheduled",
         "file": "data/texts/2026-10-08-04/thread.md",
         "approved_sha": "35f11d40798336ea"
       },
@@ -5529,6 +5529,18 @@
         {
           "at": "2026-12-31T11:31:29+00:00",
           "event": "photo search requested in telegram: Службовець 19 ст"
+        },
+        {
+          "at": "2026-12-31T11:33:30+00:00",
+          "event": "thread approved for Threads, awaiting time"
+        },
+        {
+          "at": "2026-12-31T11:33:30+00:00",
+          "event": "thread auto-scheduled: 2027-01-04T11:33:00+02:00"
+        },
+        {
+          "at": "2026-12-31T11:33:33+00:00",
+          "event": "thread approved for Threads, awaiting time"
         }
       ],
       "images_excluded": [],
@@ -18526,8 +18538,9 @@
       ],
       "status": "approved",
       "thread": {
-        "status": "ready",
-        "file": "data/texts/2026-11-25-05/thread.md"
+        "status": "scheduled",
+        "file": "data/texts/2026-11-25-05/thread.md",
+        "approved_sha": "0c682dda57e34f54"
       },
       "script": {
         "status": "none",
@@ -18554,6 +18567,18 @@
         {
           "at": "2026-12-04T19:10:49+00:00",
           "event": "thread ready"
+        },
+        {
+          "at": "2026-12-31T11:40:24+00:00",
+          "event": "thread text approved in telegram"
+        },
+        {
+          "at": "2026-12-31T11:41:15+00:00",
+          "event": "thread approved for Threads, awaiting time"
+        },
+        {
+          "at": "2026-12-31T11:41:16+00:00",
+          "event": "thread auto-scheduled: 2027-01-06T09:24:00+02:00"
         }
       ]
     },
