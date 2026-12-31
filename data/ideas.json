@@ -19136,7 +19136,7 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "none",
+        "status": "requested",
         "file": null
       },
       "script": {
@@ -19156,6 +19156,10 @@
         {
           "at": "2026-12-15T20:46:24+00:00",
           "event": "idea approved in telegram"
+        },
+        {
+          "at": "2026-12-31T13:05:46+00:00",
+          "event": "thread requested automatically"
         }
       ]
     },
@@ -19191,7 +19195,7 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "none",
+        "status": "requested",
         "file": null
       },
       "script": {
@@ -19211,6 +19215,10 @@
         {
           "at": "2026-12-15T20:46:28+00:00",
           "event": "idea approved in telegram"
+        },
+        {
+          "at": "2026-12-31T13:05:46+00:00",
+          "event": "thread requested automatically"
         }
       ]
     },
@@ -19856,7 +19864,7 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "none",
+        "status": "requested",
         "file": null
       },
       "script": {
@@ -19876,6 +19884,10 @@
         {
           "at": "2026-12-23T08:02:10+00:00",
           "event": "idea approved in telegram"
+        },
+        {
+          "at": "2026-12-31T13:05:46+00:00",
+          "event": "thread requested automatically"
         }
       ]
     },
