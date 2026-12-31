@@ -5541,11 +5541,15 @@
         {
           "at": "2026-12-31T11:33:33+00:00",
           "event": "thread approved for Threads, awaiting time"
+        },
+        {
+          "at": "2026-12-31T11:43:02+00:00",
+          "event": "photo search failed: API rate limits"
         }
       ],
       "images_excluded": [],
-      "photo_request": true,
-      "photo_error": "",
+      "photo_request": false,
+      "photo_error": "Пошук фото технічно не вдався: Wikimedia Commons весь час відповідає «too many requests» (HTTP 429, повтори з паузою 60 с не допомогли), Openverse заблокував запити на кілька годин. Спробуйте запит ще раз пізніше.",
       "photo_keywords": "Службовець 19 ст",
       "photo_requested_at": "2026-12-31T11:31:29+00:00"
     },
