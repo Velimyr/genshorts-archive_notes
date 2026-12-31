@@ -5484,8 +5484,9 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "ready",
-        "file": "data/texts/2026-10-08-04/thread.md"
+        "status": "approved",
+        "file": "data/texts/2026-10-08-04/thread.md",
+        "approved_sha": "35f11d40798336ea"
       },
       "script": {
         "status": "none",
@@ -5520,8 +5521,21 @@
         {
           "at": "2026-11-10T08:08:04+00:00",
           "event": "thread rewritten by author request (red lines: russia)"
+        },
+        {
+          "at": "2026-12-31T11:29:44+00:00",
+          "event": "thread text approved in telegram"
+        },
+        {
+          "at": "2026-12-31T11:31:29+00:00",
+          "event": "photo search requested in telegram: Службовець 19 ст"
         }
-      ]
+      ],
+      "images_excluded": [],
+      "photo_request": true,
+      "photo_error": "",
+      "photo_keywords": "Службовець 19 ст",
+      "photo_requested_at": "2026-12-31T11:31:29+00:00"
     },
     {
       "id": "2026-10-08-05",
