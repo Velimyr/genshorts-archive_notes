@@ -19136,8 +19136,9 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "requested",
-        "file": null
+        "status": "ready",
+        "file": "data/texts/2026-12-15-02/thread.md",
+        "research_file": "data/texts/2026-12-15-02/research.md"
       },
       "script": {
         "status": "none",
@@ -19160,8 +19161,13 @@
         {
           "at": "2026-12-31T13:05:46+00:00",
           "event": "thread requested automatically"
+        },
+        {
+          "at": "2026-12-31T13:44:27+00:00",
+          "event": "thread ready"
         }
-      ]
+      ],
+      "photo_error": "Пошук фото технічно не вдався: Wikimedia Commons (API і upload.wikimedia.org) понад 30 хв відповідали 429 «too many requests», Openverse — «throttled»; посилання на фото перевірити неможливо. Запросіть пошук фото повторно."
     },
     {
       "id": "2026-12-15-03",
@@ -19195,8 +19201,9 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "requested",
-        "file": null
+        "status": "ready",
+        "file": "data/texts/2026-12-15-03/thread.md",
+        "research_file": "data/texts/2026-12-15-03/research.md"
       },
       "script": {
         "status": "none",
@@ -19219,8 +19226,13 @@
         {
           "at": "2026-12-31T13:05:46+00:00",
           "event": "thread requested automatically"
+        },
+        {
+          "at": "2026-12-31T13:44:27+00:00",
+          "event": "thread ready"
         }
-      ]
+      ],
+      "photo_error": "Пошук фото технічно не вдався: Wikimedia Commons (API і upload.wikimedia.org) понад 30 хв відповідали 429 «too many requests», Openverse — «throttled»; посилання на фото перевірити неможливо. Запросіть пошук фото повторно."
     },
     {
       "id": "2026-12-15-04",
@@ -19864,8 +19876,8 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "requested",
-        "file": null
+        "status": "ready",
+        "file": "data/texts/2026-12-23-07/thread.md"
       },
       "script": {
         "status": "none",
@@ -19888,8 +19900,13 @@
         {
           "at": "2026-12-31T13:05:46+00:00",
           "event": "thread requested automatically"
+        },
+        {
+          "at": "2026-12-31T13:44:27+00:00",
+          "event": "thread ready"
         }
-      ]
+      ],
+      "photo_error": "Пошук фото технічно не вдався: Wikimedia Commons (API і upload.wikimedia.org) понад 30 хв відповідали 429 «too many requests», Openverse — «throttled»; посилання на фото перевірити неможливо. Запросіть пошук фото повторно."
     },
     {
       "id": "2026-12-23-08",
