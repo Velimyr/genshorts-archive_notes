@@ -338,7 +338,7 @@ Telegram. Сценарії відео зараз не пишемо.
 - Змінюй лише поля `thread`, `images`, `photo_request`, `photo_keywords`, `photo_error` і `history`
   оброблених ідей (а для тем автора ще `sources`) у `data/ideas.json` і файли в `data/texts/`
   (`thread.md`, а для `base` ще `research.md`). Поле `base_url` (посилання на Монобазу) ставить
-  лише бот — не чіпай його. Нічого не змінюй у `.github/` та інших файлах `data/`.
+  лише бот — не чіпай його. Нічого не змінюй у `.github/` (крім `queries.json`, див. вище) та інших файлах `data/`.
 - Нікуди нічого не надсилай і не публікуй — лише commit і push.
 
 ## Підсумок
