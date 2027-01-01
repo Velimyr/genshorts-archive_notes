@@ -19593,9 +19593,10 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "ready",
+        "status": "approved",
         "file": "data/texts/2026-12-15-10/thread.md",
-        "research_file": "data/texts/2026-12-15-10/research.md"
+        "research_file": "data/texts/2026-12-15-10/research.md",
+        "approved_sha": "78d3317122005b58"
       },
       "script": {
         "status": "none",
@@ -19622,9 +19623,20 @@
         {
           "at": "2027-01-01T08:13:05+00:00",
           "event": "thread ready"
+        },
+        {
+          "at": "2027-01-01T08:47:38+00:00",
+          "event": "thread text approved in telegram"
+        },
+        {
+          "at": "2027-01-01T08:47:43+00:00",
+          "event": "photo search requested in telegram"
         }
       ],
-      "photo_error": "Пошук фото не вдався: Wikimedia Commons понад 30 хв відповідав «too many requests» (HTTP 429), Openverse обмежив запити (HTTP 429) приблизно на добу."
+      "photo_error": "",
+      "photo_request": true,
+      "photo_keywords": "",
+      "photo_requested_at": "2027-01-01T08:47:43+00:00"
     },
     {
       "id": "2026-12-23-01",
