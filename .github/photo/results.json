@@ -1,0 +1,1254 @@
+{
+ "request": "2026-10-08-04 test",
+ "commons_ok": 8,
+ "commons_failed": 0,
+ "results": [
+  {
+   "q": "urzędnik 19th century portrait Galicia",
+   "type": "bitmap",
+   "commons": [],
+   "openverse": [],
+   "errors": []
+  },
+  {
+   "q": "civil servant 19th century Ukraine",
+   "type": "bitmap",
+   "commons": [],
+   "openverse": [],
+   "errors": []
+  },
+  {
+   "q": "Kyiv governorate official photograph",
+   "type": "bitmap",
+   "commons": [
+    {
+     "source": "Wikimedia Commons",
+     "title": "Vasilkov COA (Kiev Governorate) (1852).png",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Vasilkov_COA_%28Kiev_Governorate%29_%281852%29.png",
+     "page": "https://commons.wikimedia.org/wiki/File:Vasilkov_COA_(Kiev_Governorate)_(1852).png",
+     "width": 145,
+     "height": 220,
+     "mime": "image/png",
+     "license": "Public domain",
+     "author": "Unknown author Unknown author",
+     "date": "Unknown date",
+     "description": "Coat of arms of Vasylkiv , Ukraine .",
+     "categories": [
+      "Coats of arms of cities in Kyiv Oblast",
+      "Coats of arms of cities of Kiev Governorate",
+      "Vasylkiv"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Vasnetsov samolet.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Vasnetsov_samolet.jpg/1280px-Vasnetsov_samolet.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Vasnetsov_samolet.jpg",
+     "width": 2362,
+     "height": 1300,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Viktor Vasnetsov",
+     "date": "1880 date QS:P571,+1880-00-00T00:00:00Z/9",
+     "description": "The Flying Carpet , a depiction of the hero of Russian folklore, Ivan Tsarevich",
+     "categories": [
+      "1880 paintings from Russia",
+      "Feryaz",
+      "Flying carpet (Vasnetsov)",
+      "Men with birds in art",
+      "People with owls in art",
+      "Tsarevitch Ivan, the Fire Bird and the Gray Wolf"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Герб Киева 1782 (Винклер) crop.png",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/%D0%93%D0%B5%D1%80%D0%B1_%D0%9A%D0%B8%D0%B5%D0%B2%D0%B0_1782_%28%D0%92%D0%B8%D0%BD%D0%BA%D0%BB%D0%B5%D1%80%29_crop.png",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B5%D1%80%D0%B1_%D0%9A%D0%B8%D0%B5%D0%B2%D0%B0_1782_(%D0%92%D0%B8%D0%BD%D0%BA%D0%BB%D0%B5%D1%80)_crop.png",
+     "width": 302,
+     "height": 385,
+     "mime": "image/png",
+     "license": "Public domain",
+     "author": "П.П. фон Винклер",
+     "date": "1899",
+     "description": "Герб Киева 1782 года с описанием из гербовника Винклера",
+     "categories": [
+      "Coats of arms of Kyiv",
+      "Coats of arms of cities in Kiev Governorate",
+      "Gerbovnik Vinklera - City CoAs"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Saint Michael of Chernigov by Vasnetsov.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Saint_Michael_of_Chernigov_by_Vasnetsov.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Saint_Michael_of_Chernigov_by_Vasnetsov.jpg",
+     "width": 665,
+     "height": 800,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Viktor Vasnetsov",
+     "date": "1885–1896",
+     "description": "Saint Michael of Chernigov by Vasnetsov in St. Volodymyr's Cathedral in Kyiv.",
+     "categories": [
+      "Mikhail of Chernigov in frescos",
+      "Paintings by Viktor Vasnetsov in St Volodymyr's Cathedral, Kyiv"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Карта народонаселения Киевской губернии по исповеданиям (1864).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BE%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D0%9A%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BF%D0%BE_%D0%B8%D1%81%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F%D0%BC_%281864%29.jpg/1280px-%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BE%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D0%9A%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BF%D0%BE_%D0%B8%D1%81%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F%D0%BC_%281864%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BE%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D0%9A%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BF%D0%BE_%D0%B8%D1%81%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F%D0%BC_(1864).jpg",
+     "width": 14733,
+     "height": 19572,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Aleksandr Fyodorovich Rittikh",
+     "date": "1864",
+     "description": "Map of population of the Kyiv Governorate of confessions, 1864.",
+     "categories": [
+      "Atlas of population of the West Russian region of confessions (1864)",
+      "Old maps of Kiev Governorate"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Богослужіння біля пам'ятника Котляревському 1913.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/%D0%91%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D1%96%D0%BD%D0%BD%D1%8F_%D0%B1%D1%96%D0%BB%D1%8F_%D0%BF%D0%B0%D0%BC%27%D1%8F%D1%82%D0%BD%D0%B8%D0%BA%D0%B0_%D0%9A%D0%BE%D1%82%D0%BB%D1%8F%D1%80%D0%B5%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D0%BC%D1%83_1913.jpg/1280px-%D0%91%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D1%96%D0%BD%D0%BD%D1%8F_%D0%B1%D1%96%D0%BB%D1%8F_%D0%BF%D0%B0%D0%BC%27%D1%8F%D1%82%D0%BD%D0%B8%D0%BA%D0%B0_%D0%9A%D0%BE%D1%82%D0%BB%D1%8F%D1%80%D0%B5%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D0%BC%D1%83_1913.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D1%96%D0%BD%D0%BD%D1%8F_%D0%B1%D1%96%D0%BB%D1%8F_%D0%BF%D0%B0%D0%BC%27%D1%8F%D1%82%D0%BD%D0%B8%D0%BA%D0%B0_%D0%9A%D0%BE%D1%82%D0%BB%D1%8F%D1%80%D0%B5%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D0%BC%D1%83_1913.jpg",
+     "width": 2820,
+     "height": 1920,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Unknown author Unknown author",
+     "date": "1913-11-10",
+     "description": "Урочиста панахида під пам'ятником Іванові Котляревському у Полтаві у день 75 роковин з дня смерті письменника",
+     "categories": [
+      "1913 in Poltava Governorate",
+      "Bust of Ivan Kotlyarevsky in Poltava",
+      "Historical images of Poltava"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Minskie-gubernskie-vedomosti--1884-21-10.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Minskie-gubernskie-vedomosti--1884-21-10.jpg/1280px-Minskie-gubernskie-vedomosti--1884-21-10.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Minskie-gubernskie-vedomosti--1884-21-10.jpg",
+     "width": 5049,
+     "height": 3489,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Minsk provincial printing office; notices issued by the named public authorities and advertisers. Digital reproduction:…",
+     "date": "21 July 1884 (Julian calendar); 2 August 1884 (Gregorian ca…",
+     "description": "«Minskie gubernskie vedomosti» (Minsk Provincial Gazette), no. 29. Russian-language newspaper from the Minsk provincial printing office, Minsk, Russian Empire. Printed on paper; catalogue dimensions 44 × 56 cm. Museum copy КП304, in the Printed Publications collection of the Money Museum of the Nat…",
+     "categories": [
+      "1884 advertisements",
+      "Grodno Governorate",
+      "Minskie gubernskie vedomosti, 1884",
+      "Museum of National Bank of the Republic of Belarus: Minskie gubernskie vedomosti"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Nikolay Ge 048.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Nikolay_Ge_048.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Nikolay_Ge_048.jpg",
+     "width": 383,
+     "height": 500,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Nikolai Ge",
+     "date": "19 th century date QS:P,+1850-00-00T00:00:00Z/7",
+     "description": "Голова Христа (эскиз к картине \"Распятие\"): Киевский музей Русского искусства",
+     "categories": [
+      "Crucifixus (Nikolay Ge, 1894)",
+      "Paintings in the Kyiv National Art Gallery"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Михаил Спиридонович Эрасси. Вид в окрестностях Выборга (1850).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB_%D0%A1%D0%BF%D0%B8%D1%80%D0%B8%D0%B4%D0%BE%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%AD%D1%80%D0%B0%D1%81%D1%81%D0%B8._%D0%92%D0%B8%D0%B4_%D0%B2_%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D1%8F%D1%85_%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D0%B3%D0%B0_%281850%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB_%D0%A1%D0%BF%D0%B8%D1%80%D0%B8%D0%B4%D0%BE%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%AD%D1%80%D0%B0%D1%81%D1%81%D0%B8._%D0%92%D0%B8%D0%B4_%D0%B2_%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D1%8F%D1%85_%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D0%B3%D0%B0_(1850).jpg",
+     "width": 1197,
+     "height": 848,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Mikhail Spiridonovich Erassi",
+     "date": "1850 date QS:P571,+1850-00-00T00:00:00Z/9",
+     "description": "",
+     "categories": [
+      "Horse transport in Vyborg",
+      "Mikhail Spiridonovich Erassi",
+      "Paintings of Vyborg",
+      "Vyborg in the 1850s",
+      "Wyborg Governorate"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Vasnetsov Russian Bishops.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Vasnetsov_Russian_Bishops.jpg/1280px-Vasnetsov_Russian_Bishops.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Vasnetsov_Russian_Bishops.jpg",
+     "width": 2130,
+     "height": 2660,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "",
+     "date": "",
+     "description": "",
+     "categories": [
+      "1896 paintings in Russia",
+      "Bishops in art",
+      "Paintings by Viktor Vasnetsov in St Volodymyr's Cathedral, Kyiv"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Konrad Krzyżanowski - View of Berestechko - MP 17 - National Museum in Warsaw.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Konrad_Krzy%C5%BCanowski_-_View_of_Berestechko_-_MP_17_-_National_Museum_in_Warsaw.jpg/1280px-Konrad_Krzy%C5%BCanowski_-_View_of_Berestechko_-_MP_17_-_National_Museum_in_Warsaw.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Konrad_Krzy%C5%BCanowski_-_View_of_Berestechko_-_MP_17_-_National_Museum_in_Warsaw.jpg",
+     "width": 2500,
+     "height": 1743,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Konrad Krzyżanowski",
+     "date": "1914",
+     "description": "",
+     "categories": [
+      "1914 in Volyn Governorate",
+      "1914 paintings in Poland",
+      "Cityscape paintings in the National Museum in Warsaw",
+      "Historical images of Berestechko",
+      "Paintings by Konrad Krzyżanowski",
+      "Paintings by Konrad Krzyżanowski in the National Museum in Warsaw",
+      "Paintings of cities of Ukraine"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Painter Alipius.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Painter_Alipius.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Painter_Alipius.jpg",
+     "width": 583,
+     "height": 1000,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Viktor Vasnetsov",
+     "date": "between 1885 and 1893 date QS:P571,+1850-00-00T00:00:00Z/7,…",
+     "description": "Saint Alipiy the Iconographer",
+     "categories": [
+      "1893 paintings from Russia",
+      "Alipy of the Caves",
+      "Drawings by Viktor Vasnetsov in the Tretyakov gallery (religious)",
+      "Icon painters in art",
+      "Works by Viktor Vasnetsov in St Volodymyr's Cathedral, Kyiv (sketches)"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Шишкин И. И. (1880) Ручей в лесу (На косогоре) 02.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/%D0%A8%D0%B8%D1%88%D0%BA%D0%B8%D0%BD_%D0%98._%D0%98._%281880%29_%D0%A0%D1%83%D1%87%D0%B5%D0%B9_%D0%B2_%D0%BB%D0%B5%D1%81%D1%83_%28%D0%9D%D0%B0_%D0%BA%D0%BE%D1%81%D0%BE%D0%B3%D0%BE%D1%80%D0%B5%29_02.jpg/1280px-%D0%A8%D0%B8%D1%88%D0%BA%D0%B8%D0%BD_%D0%98._%D0%98._%281880%29_%D0%A0%D1%83%D1%87%D0%B5%D0%B9_%D0%B2_%D0%BB%D0%B5%D1%81%D1%83_%28%D0%9D%D0%B0_%D0%BA%D0%BE%D1%81%D0%BE%D0%B3%D0%BE%D1%80%D0%B5%29_02.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B8%D1%88%D0%BA%D0%B8%D0%BD_%D0%98._%D0%98._(1880)_%D0%A0%D1%83%D1%87%D0%B5%D0%B9_%D0%B2_%D0%BB%D0%B5%D1%81%D1%83_(%D0%9D%D0%B0_%D0%BA%D0%BE%D1%81%D0%BE%D0%B3%D0%BE%D1%80%D0%B5)_02.jpg",
+     "width": 2048,
+     "height": 3097,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Ivan Shishkin",
+     "date": "1880",
+     "description": "Шишкин И. И. (1880) Ручей в лесу (На косогоре)",
+     "categories": [
+      "1880 paintings from Russia",
+      "1880s paintings by Ivan Shishkin",
+      "Paintings by Ivan Shishkin in the Kyiv National Art Gallery",
+      "Paintings of forests by Ivan Shishkin"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Konrad Krzyżanowski - Music room interior in Peremyl - MP 42 MNW - National Museum in Warsaw.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Konrad_Krzy%C5%BCanowski_-_Music_room_interior_in_Peremyl_-_MP_42_MNW_-_National_Museum_in_Warsaw.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Konrad_Krzy%C5%BCanowski_-_Music_room_interior_in_Peremyl_-_MP_42_MNW_-_National_Museum_in_Warsaw.jpg",
+     "width": 762,
+     "height": 800,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Konrad Krzyżanowski",
+     "date": "1914",
+     "description": "",
+     "categories": [
+      "1914 in Volyn Governorate",
+      "1914 paintings from Poland",
+      "1914 paintings in Poland",
+      "1914 paintings of people",
+      "Paintings by Konrad Krzyżanowski",
+      "Paintings by Konrad Krzyżanowski in the National Museum in Warsaw",
+      "Paintings of people sitting indoors",
+      "Peremyl"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Нестор-летописец.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/%D0%9D%D0%B5%D1%81%D1%82%D0%BE%D1%80-%D0%BB%D0%B5%D1%82%D0%BE%D0%BF%D0%B8%D1%81%D0%B5%D1%86.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B5%D1%81%D1%82%D0%BE%D1%80-%D0%BB%D0%B5%D1%82%D0%BE%D0%BF%D0%B8%D1%81%D0%B5%D1%86.jpg",
+     "width": 330,
+     "height": 599,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Viktor Vasnetsov",
+     "date": "1919 date QS:P571,+1919-00-00T00:00:00Z/9",
+     "description": "Нестор-летописец",
+     "categories": [
+      "1919 paintings from Ukraine",
+      "Nestor the Chronicler in art",
+      "Works by Viktor Vasnetsov in St Volodymyr's Cathedral, Kyiv (sketches)"
+     ]
+    }
+   ],
+   "openverse": [],
+   "errors": []
+  },
+  {
+   "q": "Київська губернія чиновник",
+   "type": "bitmap",
+   "commons": [],
+   "openverse": [],
+   "errors": []
+  },
+  {
+   "q": "Volyn Governorate map",
+   "type": "bitmap",
+   "commons": [
+    {
+     "source": "Wikimedia Commons",
+     "title": "Volyn Governorate (1913).png",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Volyn_Governorate_%281913%29.png/1280px-Volyn_Governorate_%281913%29.png",
+     "page": "https://commons.wikimedia.org/wiki/File:Volyn_Governorate_(1913).png",
+     "width": 5564,
+     "height": 4549,
+     "mime": "image/png",
+     "license": "Public domain",
+     "author": "Рябченко А.Е. Руднев Д.М.",
+     "date": "1913-06-15",
+     "description": "Карта Волынской губернии, 1913 год",
+     "categories": [
+      "Atlas of the Russian Empire (1913)",
+      "Maps of Volyn Governorate"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Map of Volyn Governorate, 1835.gif",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Map_of_Volyn_Governorate%2C_1835.gif/1280px-Map_of_Volyn_Governorate%2C_1835.gif",
+     "page": "https://commons.wikimedia.org/wiki/File:Map_of_Volyn_Governorate,_1835.gif",
+     "width": 1827,
+     "height": 1426,
+     "mime": "image/gif",
+     "license": "Public domain",
+     "author": "Военнотипографическое депо",
+     "date": "1835",
+     "description": "Карта Волынской губернии, 1835",
+     "categories": [
+      "Atlas of the Russian Empire (1835)",
+      "Maps of Volyn Governorate"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Atlas of Russian Empire (1800). Volyn governorate.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Atlas_of_Russian_Empire_%281800%29._Volyn_governorate.jpg/1280px-Atlas_of_Russian_Empire_%281800%29._Volyn_governorate.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Atlas_of_Russian_Empire_(1800)._Volyn_governorate.jpg",
+     "width": 8858,
+     "height": 7168,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Александр Михайлович Вильбрехт",
+     "date": "1800",
+     "description": "Российский атлас \"Из сорока трех карт состоящий и на сорок одну губернию империю разделяющий\" (1800). Лист 18. Волынская губерния",
+     "categories": [
+      "Atlas of the Russian Empire (1800)",
+      "Maps of Volyn Governorate"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Czechs Volyn government 1897.PNG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/Czechs_Volyn_government_1897.PNG",
+     "page": "https://commons.wikimedia.org/wiki/File:Czechs_Volyn_government_1897.PNG",
+     "width": 412,
+     "height": 310,
+     "mime": "image/png",
+     "license": "CC BY-SA 3.0",
+     "author": "Tovel",
+     "date": "2013-10-15 15:58:51",
+     "description": "Частка чеськомовного населення у повітах Волинської губернії за даними перепису 1897 р.",
+     "categories": [
+      "Maps of Volyn Governorate"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Grodenskaia, Volinskaia and obl. Belostokskaia Governorate map (1808).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Grodenskaia%2C_Volinskaia_and_obl._Belostokskaia_Governorate_map_%281808%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Grodenskaia,_Volinskaia_and_obl._Belostokskaia_Governorate_map_(1808).jpg",
+     "width": 1146,
+     "height": 912,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Unknown author Unknown author",
+     "date": "1808",
+     "description": "Grodenskaia, Volinskaia Governorate and obl. Belostokskaia",
+     "categories": [
+      "1808 maps of Russia",
+      "Maps of Białystok Oblast (1807-1842)",
+      "Maps of Grodno Governorate",
+      "Maps of Volyn Governorate"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Russians Volyn government 1897.PNG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Russians_Volyn_government_1897.PNG",
+     "page": "https://commons.wikimedia.org/wiki/File:Russians_Volyn_government_1897.PNG",
+     "width": 413,
+     "height": 310,
+     "mime": "image/png",
+     "license": "CC BY-SA 3.0",
+     "author": "Tovel",
+     "date": "2013-10-15 15:59:04",
+     "description": "Частка російськомовного населення у повітах Волинської губернії за даними перепису 1897 р.",
+     "categories": [
+      "Maps of Volyn Governorate"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Poles Volyn government 1897.PNG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Poles_Volyn_government_1897.PNG",
+     "page": "https://commons.wikimedia.org/wiki/File:Poles_Volyn_government_1897.PNG",
+     "width": 414,
+     "height": 310,
+     "mime": "image/png",
+     "license": "CC BY-SA 3.0",
+     "author": "Tovel",
+     "date": "2013-10-15 15:59:00",
+     "description": "Частка польськомовного населення у повітах Волинської губернії за даними перепису 1897 р.",
+     "categories": [
+      "Maps of Volyn Governorate"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Jews Volyn government 1897.PNG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Jews_Volyn_government_1897.PNG",
+     "page": "https://commons.wikimedia.org/wiki/File:Jews_Volyn_government_1897.PNG",
+     "width": 413,
+     "height": 308,
+     "mime": "image/png",
+     "license": "CC BY-SA 3.0",
+     "author": "Tovel",
+     "date": "2013-10-15 15:58:56",
+     "description": "Частка єврейськомовного населення у повітах Волинської губернії за даними перепису 1897 р.",
+     "categories": [
+      "Maps of Volyn Governorate"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "1897 Gov Volyn ethno.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/1897_Gov_Volyn_ethno.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:1897_Gov_Volyn_ethno.jpg",
+     "width": 971,
+     "height": 592,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 3.0",
+     "author": "Роман Днепр",
+     "date": "05.11.2009",
+     "description": "The population of Volyn province according to Census 1897",
+     "categories": [
+      "Maps of Volyn Governorate",
+      "Maps of ethnic groups in Ukraine",
+      "Maps of the Russian Empire Census"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Germans Volyn government 1897.PNG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Germans_Volyn_government_1897.PNG",
+     "page": "https://commons.wikimedia.org/wiki/File:Germans_Volyn_government_1897.PNG",
+     "width": 413,
+     "height": 310,
+     "mime": "image/png",
+     "license": "CC BY-SA 3.0",
+     "author": "Tovel",
+     "date": "2013-10-15 15:58:53",
+     "description": "Частка німецькомовного населення у повітах Волинської губернії за даними перепису 1897 р.",
+     "categories": [
+      "Maps of Volyn Governorate",
+      "Volhynia Germans"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Ukrainians Volyn government 1897.PNG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Ukrainians_Volyn_government_1897.PNG",
+     "page": "https://commons.wikimedia.org/wiki/File:Ukrainians_Volyn_government_1897.PNG",
+     "width": 413,
+     "height": 309,
+     "mime": "image/png",
+     "license": "CC BY-SA 3.0",
+     "author": "Tovel",
+     "date": "2013-10-15 15:58:45",
+     "description": "Частка україномовного населення у повітах Волинської губернії за даними перепису 1897 р.",
+     "categories": [
+      "Language-neutral linguistic maps of the Ukrainian language",
+      "Linguistic maps of the Ukrainian language in the Russian Empire",
+      "Maps of Volyn Governorate",
+      "Maps of the Russian Empire Census"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Volyn - ethnographical region in Ukraine.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Volyn_-_ethnographical_region_in_Ukraine.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Volyn_-_ethnographical_region_in_Ukraine.jpg",
+     "width": 1099,
+     "height": 686,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 4.0",
+     "author": "Oksana Kosmina",
+     "date": "2014-10-14",
+     "description": "Volyn - ethnographical region in Ukraine",
+     "categories": [
+      "Ethnographical regional maps of Ukraine",
+      "Volyn Governorate"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Volhynian governorate 1820.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Volhynian_governorate_1820.jpg/1280px-Volhynian_governorate_1820.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Volhynian_governorate_1820.jpg",
+     "width": 4698,
+     "height": 4706,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Пядышев Василий Петрович",
+     "date": "1820",
+     "description": "Volhynian governorate",
+     "categories": [
+      "1820 maps of Russia",
+      "Geographical Atlas of the Russian Empire, the Kingdom of Poland, and the Grand Duchy of Finland (1820–1827)",
+      "Maps of Volyn Governorate"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "LiteracyVolynGovernorate1897.PNG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/LiteracyVolynGovernorate1897.PNG",
+     "page": "https://commons.wikimedia.org/wiki/File:LiteracyVolynGovernorate1897.PNG",
+     "width": 408,
+     "height": 305,
+     "mime": "image/png",
+     "license": "CC BY-SA 3.0",
+     "author": "Tovel",
+     "date": "2013-10-05 19:26:29",
+     "description": "Literacy rate in counties of Volhynia Governorate, 1897 census",
+     "categories": [
+      "Education in Volyn Oblast",
+      "Maps of Volyn Governorate",
+      "Maps of the Russian Empire Census"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Map of Volhynian Namestnichestvo 1796 (small atlas).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Map_of_Volhynian_Namestnichestvo_1796_%28small_atlas%29.jpg/1280px-Map_of_Volhynian_Namestnichestvo_1796_%28small_atlas%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Map_of_Volhynian_Namestnichestvo_1796_(small_atlas).jpg",
+     "width": 2882,
+     "height": 2421,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "publisher:Sytin's print shop",
+     "date": "1796",
+     "description": "Small atlas of the Russian Empire (1796). Map of Volhynian Namestnichestvo (map 45).",
+     "categories": [
+      "Maps of Volhynia",
+      "Maps of Volyn Governorate",
+      "Small Atlas of the Russian Empire (1796)"
+     ]
+    }
+   ],
+   "openverse": [],
+   "errors": []
+  },
+  {
+   "q": "Памятная книжка губернии",
+   "type": "office",
+   "commons": [
+    {
+     "source": "Wikimedia Commons",
+     "title": "Памятная книжка Астраханской губернии на 1908 год.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1908_%D0%B3%D0%BE%D0%B4.pdf/page1-500px-%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1908_%D0%B3%D0%BE%D0%B4.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1908_%D0%B3%D0%BE%D0%B4.pdf",
+     "width": 922,
+     "height": 1420,
+     "mime": "application/pdf",
+     "license": "Public domain",
+     "author": "various",
+     "date": "before 1917 date QS:P,+1917-00-00T00:00:00Z/7,P1326,+1917-0…",
+     "description": "Памятная книжка Астраханской губернии на 1908 год.pdf",
+     "categories": [
+      "1907 books from Russia",
+      "1908 in Astrakhan Governorate",
+      "Pamyatnaya knizhka Astrakhanskoy gubernii"
+     ],
+     "pages": 378
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Памятная книжка Астраханской губернии на 1907 год.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1907_%D0%B3%D0%BE%D0%B4.pdf/page1-960px-%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1907_%D0%B3%D0%BE%D0%B4.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1907_%D0%B3%D0%BE%D0%B4.pdf",
+     "width": 997,
+     "height": 1487,
+     "mime": "application/pdf",
+     "license": "Public domain",
+     "author": "various",
+     "date": "before 1917 date QS:P,+1917-00-00T00:00:00Z/7,P1326,+1917-0…",
+     "description": "Памятная книжка Астраханской губернии на 1907 год.pdf",
+     "categories": [
+      "1906 books from Russia",
+      "1907 in Astrakhan Governorate",
+      "Pamyatnaya knizhka Astrakhanskoy gubernii"
+     ],
+     "pages": 390
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Памятная книжка Астраханской губернии на 1906 год.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1906_%D0%B3%D0%BE%D0%B4.pdf/page1-500px-%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1906_%D0%B3%D0%BE%D0%B4.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1906_%D0%B3%D0%BE%D0%B4.pdf",
+     "width": 958,
+     "height": 1472,
+     "mime": "application/pdf",
+     "license": "Public domain",
+     "author": "various",
+     "date": "before 1917 date QS:P,+1917-00-00T00:00:00Z/7,P1326,+1917-0…",
+     "description": "Памятная книжка Астраханской губернии на 1906 год.pdf",
+     "categories": [
+      "1905 books from Russia",
+      "1906 in Astrakhan Governorate",
+      "Pamyatnaya knizhka Astrakhanskoy gubernii"
+     ],
+     "pages": 444
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Адрес-календарь и памятная книжка Пермской губернии на 1905 г.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1905_%D0%B3.pdf/page1-1280px-%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1905_%D0%B3.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1905_%D0%B3.pdf",
+     "width": 1733,
+     "height": 2689,
+     "mime": "application/pdf",
+     "license": "Public domain",
+     "author": "various",
+     "date": "",
+     "description": "",
+     "categories": [
+      "1905 books from Russia",
+      "PDF files in Russian without index page in Russian Wikisource",
+      "Pamyatnaya knizhka Permskoy gubernii",
+      "Published in Perm"
+     ],
+     "pages": 380
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Памятная книжка Астраханской губернии на 1905 год.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1905_%D0%B3%D0%BE%D0%B4.pdf/page1-500px-%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1905_%D0%B3%D0%BE%D0%B4.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1905_%D0%B3%D0%BE%D0%B4.pdf",
+     "width": 879,
+     "height": 1308,
+     "mime": "application/pdf",
+     "license": "Public domain",
+     "author": "various",
+     "date": "before 1917 date QS:P,+1917-00-00T00:00:00Z/7,P1326,+1917-0…",
+     "description": "Вся Астрахань и весь Астраханский край. Памятная книжка Астраханской губернии на 1905 год",
+     "categories": [
+      "1904 books from Russia",
+      "1905 in Astrakhan Governorate",
+      "Pamyatnaya knizhka Astrakhanskoy gubernii"
+     ],
+     "pages": 613
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Адрес-календарь и памятная книжка Пермской губернии на 1903 г.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1903_%D0%B3.pdf/page1-1280px-%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1903_%D0%B3.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1903_%D0%B3.pdf",
+     "width": 1697,
+     "height": 2812,
+     "mime": "application/pdf",
+     "license": "Public domain",
+     "author": "various",
+     "date": "",
+     "description": "",
+     "categories": [
+      "1903 books from Russia",
+      "PDF files in Russian without index page in Russian Wikisource",
+      "Pamyatnaya knizhka Permskoy gubernii",
+      "Published in Perm"
+     ],
+     "pages": 515
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Адрес-календарь и памятная книжка Пермской губернии на 1904 г.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1904_%D0%B3.pdf/page1-1280px-%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1904_%D0%B3.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1904_%D0%B3.pdf",
+     "width": 1779,
+     "height": 2793,
+     "mime": "application/pdf",
+     "license": "Public domain",
+     "author": "various",
+     "date": "",
+     "description": "",
+     "categories": [
+      "1904 books from Russia",
+      "PDF files in Russian without index page in Russian Wikisource",
+      "Pamyatnaya knizhka Permskoy gubernii",
+      "Published in Perm",
+      "Russian typography"
+     ],
+     "pages": 499
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Адрес-календарь и памятная книжка Пермской губернии на 1896 год.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1896_%D0%B3%D0%BE%D0%B4.pdf/page1-500px-%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1896_%D0%B3%D0%BE%D0%B4.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1896_%D0%B3%D0%BE%D0%B4.pdf",
+     "width": 943,
+     "height": 1504,
+     "mime": "application/pdf",
+     "license": "Public domain",
+     "author": "various",
+     "date": "",
+     "description": "Адрес-календарь и памятная книжка Пермской губернии на 1896 год (високосный) / составил секретарь Пермского статистического комитета Р. Рума ; издание Пермского губернского статистического комитета. — Пермь : Типо-литография Губернского Правления, 1895 (обл. 1896). — [854] с., разд. паг. : [1] л. г…",
+     "categories": [
+      "1895 books from Russia",
+      "Pamyatnaya knizhka Permskoy gubernii"
+     ],
+     "pages": 781
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Адрес-календарь и памятная книжка Пермской губернии на 1900 г.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1900_%D0%B3.pdf/page1-1280px-%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1900_%D0%B3.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1900_%D0%B3.pdf",
+     "width": 1785,
+     "height": 2750,
+     "mime": "application/pdf",
+     "license": "Public domain",
+     "author": "various",
+     "date": "",
+     "description": "",
+     "categories": [
+      "1900 books from Russia",
+      "PDF files in Russian without index page in Russian Wikisource",
+      "Pamyatnaya knizhka Permskoy gubernii",
+      "Published in Perm"
+     ],
+     "pages": 383
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Адрес-календарь и памятная книжка Пермской губернии на 1898 г.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1898_%D0%B3.pdf/page1-960px-%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1898_%D0%B3.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1898_%D0%B3.pdf",
+     "width": 964,
+     "height": 1447,
+     "mime": "application/pdf",
+     "license": "Public domain",
+     "author": "various",
+     "date": "",
+     "description": "",
+     "categories": [
+      "1898 books from Russia",
+      "PDF files in Russian without index page in Russian Wikisource",
+      "Pamyatnaya knizhka Permskoy gubernii",
+      "Published in Perm"
+     ],
+     "pages": 602
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Адрес-календарь и памятная книжка Пермской губернии на 1896 г.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1896_%D0%B3.pdf/page1-500px-%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1896_%D0%B3.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1896_%D0%B3.pdf",
+     "width": 908,
+     "height": 1391,
+     "mime": "application/pdf",
+     "license": "Public domain",
+     "author": "various",
+     "date": "",
+     "description": "",
+     "categories": [
+      "1895 books from Russia",
+      "PDF files in Russian without index page in Russian Wikisource",
+      "Pamyatnaya knizhka Permskoy gubernii",
+      "Published in Perm"
+     ],
+     "pages": 778
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Адрес-календарь и памятная книжка Пермской губернии на 1895 год.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1895_%D0%B3%D0%BE%D0%B4.pdf/page1-500px-%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1895_%D0%B3%D0%BE%D0%B4.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1895_%D0%B3%D0%BE%D0%B4.pdf",
+     "width": 943,
+     "height": 1504,
+     "mime": "application/pdf",
+     "license": "Public domain",
+     "author": "various",
+     "date": "",
+     "description": "Адрес-календарь и памятная книжка Пермской губернии на 1895 год / издание Пермского губернского статистического комитета ; под редакциею секретаря к[омите]та Р. Попова. — Пермь : Типо-литография Губернского Правления, 1895. — [477] с., разд. паг. : [7] л. рекл. объявл.",
+     "categories": [
+      "1895 books from Russia",
+      "Pamyatnaya knizhka Permskoy gubernii"
+     ],
+     "pages": 478
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Адрес-календарь и памятная книжка Пермской губернии на 1894 г.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1894_%D0%B3.pdf/page1-1280px-%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1894_%D0%B3.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1894_%D0%B3.pdf",
+     "width": 1825,
+     "height": 2764,
+     "mime": "application/pdf",
+     "license": "Public domain",
+     "author": "various",
+     "date": "",
+     "description": "",
+     "categories": [
+      "1893 books from Russia",
+      "PDF files in Russian without index page in Russian Wikisource",
+      "Pamyatnaya knizhka Permskoy gubernii",
+      "Published in Perm"
+     ],
+     "pages": 381
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Памятная книжка Могилёвской губернии 1910 года.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D1%91%D0%B2%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_1910_%D0%B3%D0%BE%D0%B4%D0%B0.pdf/page1-500px-%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D1%91%D0%B2%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_1910_%D0%B3%D0%BE%D0%B4%D0%B0.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D1%91%D0%B2%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_1910_%D0%B3%D0%BE%D0%B4%D0%B0.pdf",
+     "width": 700,
+     "height": 1077,
+     "mime": "application/pdf",
+     "license": "Public domain",
+     "author": "невядомы",
+     "date": "1910",
+     "description": "Памятная кніжка Магілёўскай губерні 1910 года",
+     "categories": [
+      "Pamyatnaya knizhka of Mahilioŭ Governorate"
+     ],
+     "pages": 722
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Памятная книжка Таврической губернии 1889.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%A2%D0%B0%D0%B2%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_1889.pdf/page1-960px-%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%A2%D0%B0%D0%B2%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_1889.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%A2%D0%B0%D0%B2%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_1889.pdf",
+     "width": 1275,
+     "height": 1650,
+     "mime": "application/pdf",
+     "license": "Public domain",
+     "author": "дореволюционное издание",
+     "date": "1889",
+     "description": "Памятная книжка Таврической губернии 1889.pdf",
+     "categories": [
+      "1889 books from Russia",
+      "PDF files in Russian without index page in Russian Wikisource",
+      "Pamyatnaya knizhka Tavricheskoy gubernii"
+     ],
+     "pages": 659
+    }
+   ],
+   "openverse": [],
+   "errors": []
+  },
+  {
+   "q": "ЦДІАК формулярний список",
+   "type": "office",
+   "commons": [
+    {
+     "source": "Wikimedia Commons",
+     "title": "ЦДІАК 1378-1-191. 1831. Формулярний список козаків, прийнятих до 3-го Малоросійського козачого полку.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/%D0%A6%D0%94%D0%86%D0%90%D0%9A_1378-1-191._1831._%D0%A4%D0%BE%D1%80%D0%BC%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D0%B8%D0%B9_%D1%81%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BA%D0%BE%D0%B7%D0%B0%D0%BA%D1%96%D0%B2%2C_%D0%BF%D1%80%D0%B8%D0%B9%D0%BD%D1%8F%D1%82%D0%B8%D1%85_%D0%B4%D0%BE_3-%D0%B3%D0%BE_%D0%9C%D0%B0%D0%BB%D0%BE%D1%80%D0%BE%D1%81%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BA%D0%BE%D0%B7%D0%B0%D1%87%D0%BE%D0%B3%D0%BE_%D0%BF%D0%BE%D0%BB%D0%BA%D1%83.pdf/page1-1280px-thumbnail.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%94%D0%86%D0%90%D0%9A_1378-1-191._1831._%D0%A4%D0%BE%D1%80%D0%BC%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D0%B8%D0%B9_%D1%81%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BA%D0%BE%D0%B7%D0%B0%D0%BA%D1%96%D0%B2,_%D0%BF%D1%80%D0%B8%D0%B9%D0%BD%D1%8F%D1%82%D0%B8%D1%85_%D0%B4%D0%BE_3-%D0%B3%D0%BE_%D0%9C%D0%B0%D0%BB%D0%BE%D1%80%D0%BE%D1%81%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BA%D0%BE%D0%B7%D0%B0%D1%87%D0%BE%D0%B3%D0%BE_%D0%BF%D0%BE%D0%BB%D0%BA%D1%83.pdf",
+     "width": 4908,
+     "height": 7739,
+     "mime": "application/pdf",
+     "license": "Public domain",
+     "author": "Губернські і повітові комітети Полтавської і Чернігівської губерній для формування малоросійських козачих полків легкої…",
+     "date": "1831",
+     "description": "ЦДІАК 1378-1-191. 1831. Формулярний список козаків, прийнятих до 3-го Малоросійського козачого полку",
+     "categories": [
+      "Documents of the Russian Empire",
+      "Funds of Central State Historical Archives of Ukraine in Kyiv - Fund 1378"
+     ],
+     "pages": 22
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "ЦДІАК фонд 1219 опис 4.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D1%84%D0%BE%D0%BD%D0%B4_1219_%D0%BE%D0%BF%D0%B8%D1%81_4.pdf/page1-960px-%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D1%84%D0%BE%D0%BD%D0%B4_1219_%D0%BE%D0%BF%D0%B8%D1%81_4.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D1%84%D0%BE%D0%BD%D0%B4_1219_%D0%BE%D0%BF%D0%B8%D1%81_4.pdf",
+     "width": 1239,
+     "height": 1752,
+     "mime": "application/pdf",
+     "license": "Public domain",
+     "author": "ЦДІАК України",
+     "date": "1840-1980",
+     "description": "ЦДІАК фонд 1219 опис 4",
+     "categories": [
+      "Documents of the Russian Empire",
+      "Funds of Central State Historical Archives of Ukraine in Kyiv - Fund 1219"
+     ],
+     "pages": 368
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "ЦДІАК фонд 127 опис 1010.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D1%84%D0%BE%D0%BD%D0%B4_127_%D0%BE%D0%BF%D0%B8%D1%81_1010.pdf/page1-960px-%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D1%84%D0%BE%D0%BD%D0%B4_127_%D0%BE%D0%BF%D0%B8%D1%81_1010.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D1%84%D0%BE%D0%BD%D0%B4_127_%D0%BE%D0%BF%D0%B8%D1%81_1010.pdf",
+     "width": 1239,
+     "height": 1752,
+     "mime": "application/pdf",
+     "license": "Public domain",
+     "author": "ЦДІАК України",
+     "date": "1747, 1811–1919",
+     "description": "ЦДІАК фонд 127 опис 1010",
+     "categories": [
+      "Documents of the Russian Empire",
+      "Funds of Central State Historical Archives of Ukraine in Kyiv - Fund 127"
+     ],
+     "pages": 22
+    }
+   ],
+   "openverse": [],
+   "errors": []
+  },
+  {
+   "q": "Zhytomyr 19th century",
+   "type": "bitmap",
+   "commons": [
+    {
+     "source": "Wikimedia Commons",
+     "title": "Ukrainian embroidered womens shirt from Zhytomyr region.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Ukrainian_embroidered_womens_shirt_from_Zhytomyr_region.jpg/1280px-Ukrainian_embroidered_womens_shirt_from_Zhytomyr_region.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ukrainian_embroidered_womens_shirt_from_Zhytomyr_region.jpg",
+     "width": 1366,
+     "height": 1821,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 3.0",
+     "author": "Навка",
+     "date": "2012-08-24",
+     "description": "Жіноча сорочка з с. Суємці Баранівського району Житомирської області, поч. ХХ ст. Колекція Музею Івана Гончара, Київ (КН-19111). Сфотографовано на виставці \"Українська вишиванка: традиції, стиль, свобода!\"",
+     "categories": [
+      "Embroidery of Volhynia",
+      "Late 19th - early 20th century embroidery of Ukraine",
+      "Sorochka (Ukraine)",
+      "Ukrainian traditional textiles (strij) - Ivan Honchar Museum",
+      "Whitework embroidery"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Планы городов из Полного собрания законов Российской империи 066.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/%D0%9F%D0%BB%D0%B0%D0%BD%D1%8B_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%BE%D0%B2_%D0%B8%D0%B7_%D0%9F%D0%BE%D0%BB%D0%BD%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%BE%D0%B2_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%B8%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D0%B8_066.jpg/1280px-%D0%9F%D0%BB%D0%B0%D0%BD%D1%8B_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%BE%D0%B2_%D0%B8%D0%B7_%D0%9F%D0%BE%D0%BB%D0%BD%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%BE%D0%B2_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%B8%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D0%B8_066.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB%D0%B0%D0%BD%D1%8B_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%BE%D0%B2_%D0%B8%D0%B7_%D0%9F%D0%BE%D0%BB%D0%BD%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%BE%D0%B2_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%B8%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D0%B8_066.jpg",
+     "width": 3159,
+     "height": 2555,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Собственная Его Императорского Величества Канцелярия",
+     "date": "1839",
+     "description": "Полное Собрание Законов Российской Империи. Собрание первое. Книга чертежей и рисунков. (Планы городов).; 1839, Санктпетербургъ, Въ Типографіи II Отделенія Собственной Е. И. В. Канцеляріи.",
+     "categories": [
+      "City maps of Volyn Governorate from the complete collection of laws of the Russian Empire",
+      "History of Zhytomyr"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "ДА Житомирської області--01 Ф - фонди дорадянського періоду--0001--0075--010001-75-00083--F 1-75-0083 page0085 1.jpeg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/%D0%94%D0%90_%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%96--01_%D0%A4_-_%D1%84%D0%BE%D0%BD%D0%B4%D0%B8_%D0%B4%D0%BE%D1%80%D0%B0%D0%B4%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BF%D0%B5%D1%80%D1%96%D0%BE%D0%B4%D1%83--0001--0075--010001-75-00083--F_1-75-0083_page0085_1.jpeg/1280px-thumbnail.jpeg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%90_%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%96--01_%D0%A4_-_%D1%84%D0%BE%D0%BD%D0%B4%D0%B8_%D0%B4%D0%BE%D1%80%D0%B0%D0%B4%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BF%D0%B5%D1%80%D1%96%D0%BE%D0%B4%D1%83--0001--0075--010001-75-00083--F_1-75-0083_page0085_1.jpeg",
+     "width": 3271,
+     "height": 2621,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "",
+     "date": "None",
+     "description": "None",
+     "categories": [
+      "19th-century manuscripts",
+      "Documents of Volyn Governorate - Funds of State Archive of Zhytomyr Oblast",
+      "Russian-language manuscripts",
+      "Ukraine in the 19th century",
+      "ДА Житомирської області--01 Ф - фонди дорадянського періоду--0001--0075--010001-75-00083--F 1-75-0083"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "\"The messenger of love\" by Leonard Straszyński.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%22The_messenger_of_love%22_by_Leonard_Straszy%C5%84ski.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%22The_messenger_of_love%22_by_Leonard_Straszy%C5%84ski.jpg",
+     "width": 621,
+     "height": 800,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Leonard Straszynski",
+     "date": "After 1867",
+     "description": "",
+     "categories": [
+      "1851-1900 paintings",
+      "19th-century oil paintings of standing women at full length",
+      "19th-century paintings of women with dogs",
+      "19th-century paintings of women with doves",
+      "19th-century paintings of women with yellow dresses",
+      "Carrier pigeons in art",
+      "Dogs in art of Poland",
+      "Leonard Straszyński",
+      "Love letters in art"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Maria Klass-Kazanowska - Autoportret.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Maria_Klass-Kazanowska_-_Autoportret.jpg/1280px-Maria_Klass-Kazanowska_-_Autoportret.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Maria_Klass-Kazanowska_-_Autoportret.jpg",
+     "width": 1690,
+     "height": 2220,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Maria Klass-Kazanowska",
+     "date": "before 1898 date QS:P571,+1898-00-00T00:00:00Z/7,P1326,+189…",
+     "description": "",
+     "categories": [
+      "19th-century portrait drawings of women at bust length",
+      "19th-century self-portraits of women",
+      "Maria Klass-Kazanowska",
+      "Self-portrait drawings of women"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Житомирський. Діана..JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80%D1%81%D1%8C%D0%BA%D0%B8%D0%B9._%D0%94%D1%96%D0%B0%D0%BD%D0%B0..JPG/1280px-%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80%D1%81%D1%8C%D0%BA%D0%B8%D0%B9._%D0%94%D1%96%D0%B0%D0%BD%D0%B0..JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80%D1%81%D1%8C%D0%BA%D0%B8%D0%B9._%D0%94%D1%96%D0%B0%D0%BD%D0%B0..JPG",
+     "width": 2304,
+     "height": 3072,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 3.0",
+     "author": "Sergiy Remez",
+     "date": "2012-08-31 15:46:00",
+     "description": "Житомирський парк. Пам'ятник Діані",
+     "categories": [
+      "19th-century statues in Ukraine",
+      "Replicas of Diana of Versailles",
+      "Statues in Zhytomyr"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "1866 Volyn geological map.PNG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/1866_Volyn_geological_map.PNG/1280px-1866_Volyn_geological_map.PNG",
+     "page": "https://commons.wikimedia.org/wiki/File:1866_Volyn_geological_map.PNG",
+     "width": 1375,
+     "height": 802,
+     "mime": "image/png",
+     "license": "Public domain",
+     "author": "Gotfryd Ossowski",
+     "date": "1866",
+     "description": "Geological map of the Volynsk province of 1866",
+     "categories": [
+      "1860s maps of Ukraine",
+      "19th-century geological maps of Europe",
+      "Geological maps of Ukraine",
+      "Maps of Volhynia",
+      "Russian-language maps"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Є. Вжещь. Лісова річка. Кін. XX — поч. XX ст.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/%D0%84._%D0%92%D0%B6%D0%B5%D1%89%D1%8C._%D0%9B%D1%96%D1%81%D0%BE%D0%B2%D0%B0_%D1%80%D1%96%D1%87%D0%BA%D0%B0._%D0%9A%D1%96%D0%BD._XX_%E2%80%94_%D0%BF%D0%BE%D1%87._XX_%D1%81%D1%82.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%84._%D0%92%D0%B6%D0%B5%D1%89%D1%8C._%D0%9B%D1%96%D1%81%D0%BE%D0%B2%D0%B0_%D1%80%D1%96%D1%87%D0%BA%D0%B0._%D0%9A%D1%96%D0%BD._XX_%E2%80%94_%D0%BF%D0%BE%D1%87._XX_%D1%81%D1%82.jpg",
+     "width": 1000,
+     "height": 638,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Eugeniusz Wrzeszcz",
+     "date": "Кін. XX — поч. XX ст",
+     "description": "",
+     "categories": [
+      "19th-century paintings",
+      "20th-century paintings",
+      "Eugeniusz Wrzeszcz",
+      "Rivers in art",
+      "Woodlands in art"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "1895. Артур Юз (cropped).jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/1895._%D0%90%D1%80%D1%82%D1%83%D1%80_%D0%AE%D0%B7_%28cropped%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:1895._%D0%90%D1%80%D1%82%D1%83%D1%80_%D0%AE%D0%B7_(cropped).jpg",
+     "width": 1078,
+     "height": 1283,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Alfred Fedecki",
+     "date": "1895",
+     "description": "Arthur Hughes gan Alfred Fedecki; tua 1895",
+     "categories": [
+      "1895 in Kharkiv",
+      "Alfred Fedecki",
+      "John Hughes's family"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "1895. Артур Юз.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/1895._%D0%90%D1%80%D1%82%D1%83%D1%80_%D0%AE%D0%B7.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:1895._%D0%90%D1%80%D1%82%D1%83%D1%80_%D0%AE%D0%B7.jpg",
+     "width": 1239,
+     "height": 1873,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Alfred Fedecki",
+     "date": "1895",
+     "description": "Arthur Hughes gan Alfred Fedecki; tua 1895",
+     "categories": [
+      "1895 in Kharkiv",
+      "Alfred Fedecki",
+      "John Hughes's family"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Wrzeszcz Two women in a wood.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Wrzeszcz_Two_women_in_a_wood.jpg/1280px-Wrzeszcz_Two_women_in_a_wood.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Wrzeszcz_Two_women_in_a_wood.jpg",
+     "width": 4931,
+     "height": 3214,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Eugeniusz Wrzeszcz",
+     "date": "1886 date QS:P571,+1886-00-00T00:00:00Z/9",
+     "description": "",
+     "categories": [
+      "1886 oil on canvas paintings in Poland",
+      "19th-century Polish paintings in the National Museum in Warsaw",
+      "19th-century paintings of birches",
+      "Eugeniusz Wrzeszcz",
+      "High-resolution images of paintings from the National Museum in Warsaw",
+      "Realist paintings in the National Museum in Warsaw"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Leonard Straszyński, Alexey Tarasovich Markov, 1855, State Literature Museum ГЛМ КП 3466 106; from goskatalog.ru.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Leonard_Straszy%C5%84ski%2C_Alexey_Tarasovich_Markov%2C_1855%2C_State_Literature_Museum_%D0%93%D0%9B%D0%9C_%D0%9A%D0%9F_3466_106%3B_from_goskatalog.ru.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Leonard_Straszy%C5%84ski,_Alexey_Tarasovich_Markov,_1855,_State_Literature_Museum_%D0%93%D0%9B%D0%9C_%D0%9A%D0%9F_3466_106;_from_goskatalog.ru.jpg",
+     "width": 800,
+     "height": 600,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Leonard Straszynski",
+     "date": "1855 (in Julian calendar )",
+     "description": "Рисунок смонтирован на 86 лист. Мужчина средних лет, по грудь, корпус - 3/4 вправо, голова - 1/2 вправо. В сюртуке, рубашке, черном галстуке, завязанном бантом. Фон у плеч и головы. Внизу справа подпись (частично срезано): Л. Страшин / 1855. Вверху надпись П.И. Челищева: Профессоръ Марковъ.",
+     "categories": [
+      "1850s portraits of Russia (male)",
+      "1855 portrait drawings of men",
+      "19th-century pencil drawings",
+      "19th-century portrait drawings in Russia",
+      "Alexey Markov",
+      "Leonard Straszyński",
+      "Portraits in the State Literature Museum",
+      "Portraits of painters from Russia"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Leonard Straszyński - Portret młodej rzymianki 1864.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Leonard_Straszy%C5%84ski_-_Portret_m%C5%82odej_rzymianki_1864.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Leonard_Straszy%C5%84ski_-_Portret_m%C5%82odej_rzymianki_1864.jpg",
+     "width": 936,
+     "height": 1174,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Leonard Straszynski",
+     "date": "1864 date QS:P571,+1864-00-00T00:00:00Z/9",
+     "description": "",
+     "categories": [
+      "1860s portrait paintings from Poland (female)",
+      "1864 paintings from Poland",
+      "1864 portrait paintings of women",
+      "19th-century oil paintings of women at bust length",
+      "19th-century oil portraits of women in ciociaro costume at bust length",
+      "Ciociaro costume in 1864",
+      "Ciociaro costume in art during the 1860s",
+      "Leonard Straszyński",
+      "Romantic paintings of Italian women",
+      "Women of Rome in art"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Maria Klass-Kazanowska - Portret kobiety.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Maria_Klass-Kazanowska_-_Portret_kobiety.jpg/1280px-Maria_Klass-Kazanowska_-_Portret_kobiety.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Maria_Klass-Kazanowska_-_Portret_kobiety.jpg",
+     "width": 2478,
+     "height": 3000,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Maria Klass-Kazanowska",
+     "date": "before 1898 date QS:P571,+1898-00-00T00:00:00Z/7,P1326,+189…",
+     "description": "",
+     "categories": [
+      "19th-century oil paintings of women at bust length",
+      "Female human backs in painting",
+      "Maria Klass-Kazanowska"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Maria Klass-Kazanowska - Studies of pigs - MP 865 MNW - National Museum in Warsaw.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Maria_Klass-Kazanowska_-_Studies_of_pigs_-_MP_865_MNW_-_National_Museum_in_Warsaw.jpg/1280px-Maria_Klass-Kazanowska_-_Studies_of_pigs_-_MP_865_MNW_-_National_Museum_in_Warsaw.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Maria_Klass-Kazanowska_-_Studies_of_pigs_-_MP_865_MNW_-_National_Museum_in_Warsaw.jpg",
+     "width": 1413,
+     "height": 2500,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Maria Klass-Kazanowska",
+     "date": "",
+     "description": "",
+     "categories": [
+      "19th-century paintings of pigs",
+      "Maria Klass-Kazanowska",
+      "Paintings in the National Museum in Warsaw"
+     ]
+    }
+   ],
+   "openverse": [],
+   "errors": []
+  }
+ ]
+}
