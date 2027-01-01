@@ -4294,16 +4294,31 @@
       ],
       "images": [
         {
-          "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/%D0%9F%D0%B5%D1%80%D0%B5%D0%BF%D0%B8%D1%81_1897_%D0%BF%D0%BE%D1%96%D0%BC%D0%B5%D0%BD%D0%BD%D0%B8%D0%B9_%D0%BB%D0%B8%D1%81%D1%82.jpg",
-          "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B5%D1%80%D0%B5%D0%BF%D0%B8%D1%81_1897_%D0%BF%D0%BE%D1%96%D0%BC%D0%B5%D0%BD%D0%BD%D0%B8%D0%B9_%D0%BB%D0%B8%D1%81%D1%82.jpg",
-          "credit": "невідомий автор / Wikimedia Commons, Public domain",
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/%D0%94%D0%90%D0%96%D0%9E_178-03-0028._1850_%D1%80%D1%96%D0%BA._%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%BD%D0%B0_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0_%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BA%D0%BE%D1%81%D1%82%D0%B5%D0%BB%D1%83.pdf/page3-1280px-%D0%94%D0%90%D0%96%D0%9E_178-03-0028._1850_%D1%80%D1%96%D0%BA._%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%BD%D0%B0_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0_%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BA%D0%BE%D1%81%D1%82%D0%B5%D0%BB%D1%83.pdf.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%90%D0%96%D0%9E_178-03-0028._1850_%D1%80%D1%96%D0%BA._%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%BD%D0%B0_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0_%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BA%D0%BE%D1%81%D1%82%D0%B5%D0%BB%D1%83.pdf",
+          "about": "Сторінка метричної книги Житомирського костелу за 1850 рік (ДАЖО 178-3-28) — саме в таких книгах записували й вік померлих.",
+          "credit": "Державний архів Житомирської області / Wikimedia Commons, CC BY-SA 4.0",
+          "license": "CC BY-SA 4.0"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Hutsul_woman_%28Ukrainian_highlander%29.jpg/1280px-Hutsul_woman_%28Ukrainian_highlander%29.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Hutsul_woman_(Ukrainian_highlander).jpg",
+          "about": "Літня гуцулка в намітці, фото Миколи Сеньковського 1920-х років: та сама «прабабця», чий вік рідні називали на око.",
+          "credit": "Микола Сеньковський / Wikimedia Commons, Public domain",
+          "license": "Public domain"
+        },
+        {
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Veremiyivka%2C_central_Ukraine%2C_19th_cen..jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Veremiyivka,_central_Ukraine,_19th_cen..jpg",
+          "about": "Хата під стріхою в селі Вереміївка на Черкащині, фото кінця XIX століття: світ, де роки рахували від хрещення лише в метриці.",
+          "credit": "невідомий фотограф / Wikimedia Commons, Public domain",
           "license": "Public domain"
         }
       ],
       "status": "approved",
       "thread": {
-        "status": "requested",
-        "file": null
+        "status": "ready",
+        "file": "data/texts/2026-10-03-07/thread.md"
       },
       "script": {
         "status": "none",
@@ -4334,6 +4349,10 @@
         {
           "at": "2027-01-01T13:05:27+00:00",
           "event": "thread requested automatically"
+        },
+        {
+          "at": "2027-01-01T13:40:00+00:00",
+          "event": "thread ready"
         }
       ]
     },
