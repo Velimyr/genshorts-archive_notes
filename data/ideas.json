@@ -19647,10 +19647,14 @@
         {
           "at": "2027-01-01T09:35:33+00:00",
           "event": "photo search requested in telegram"
+        },
+        {
+          "at": "2027-01-01T09:45:00+00:00",
+          "event": "photo search failed: photo-search workflow unavailable (.github changes not allowed)"
         }
       ],
-      "photo_error": "",
-      "photo_request": true,
+      "photo_error": "Пошук не виконано: workflow photo-search потребує зміни .github/photo/queries.json, а задача забороняє змінювати .github/; прямі запити до API Wikimedia/Openverse з хмари блокуються (429).",
+      "photo_request": false,
       "photo_keywords": "",
       "photo_requested_at": "2027-01-01T09:35:33+00:00"
     },
