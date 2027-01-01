@@ -28,6 +28,7 @@
 """
 
 import hashlib
+import http.client
 import json
 import os
 import random
@@ -85,11 +86,14 @@ ANALYTICS_EVERY = timedelta(hours=3)  # як часто оновлювати с�
 JOB_STARTED_AT = float(os.environ.get("JOB_STARTED_AT") or time.time())
 LINGER_MARGIN = 20  # секунд лишаємо на збереження стану й запуск задач після скрипта
 LINGER_POLL = 1.5  # як часто перевіряти чергу натискань, секунд
-LINGER_IDLE = 180  # скільки чекати після останнього натискання, секунд
+LINGER_WAIT = 15  # воркер версії 3: стільки секунд тримає запит відкритим, поки немає натискань
+LINGER_IDLE = 300  # скільки чекати після останнього натискання, секунд
 LINGER_QUIET = 30  # запуск без натискань (публікація, нагадування) чекає недовго
-LINGER_MAX = 480  # найдовше чекання від старту job (timeout-minutes: 20 — із запасом на публікацію)
+LINGER_MAX = 900  # найдовше чекання від старту job (timeout-minutes: 25 — із запасом на публікацію)
 LINGER_CHECK = 20  # як часто перевіряти новий коміт у main і час публікацій під час чекання
-LINGER_REANNOUNCE = 120  # ключ live у воркері живе 300 с — оновлюємо раніше
+LINGER_REANNOUNCE = 120  # ключ live у старому воркері (KV) живе 300 с — оновлюємо раніше
+TG_KEEPALIVE = 20  # секунд: довше не тримаємо незайняте з'єднання з Telegram
+IDEAS_PAGE = 10  # скільки карток нерозглянутих ідей показувати за раз
 MENU_VERSION = 4
 MENU_BUTTONS = {"💡 Ідеї": "/ideas", "✍️ Тексти": "/texts", "📣 Публікація": "/publish", "📋 Черга": "/queue",
                 "📰 TG-черга": "/tgqueue", "📤 Опубліковані": "/published", "📊 Дашборд": "/dashboard"}
@@ -187,50 +191,67 @@ def sha(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()[:16]
 
 
+_tg_connection = None  # постійне з'єднання з Telegram: без нового TLS на кожне повідомлення
+_tg_used_at = 0.0
+
+
+def tg_request(method: str, params: dict) -> dict:
+    """Один запит до Bot API; обрив з'єднання — OSError. Ліміт (429) — чекає, скільки просить Telegram."""
+    global _tg_connection, _tg_used_at
+    body = json.dumps(params).encode("utf-8")
+    for attempt in range(4):
+        if _tg_connection is not None and time.time() - _tg_used_at > TG_KEEPALIVE:
+            _tg_connection.close()  # сервер міг уже закрити — не ризикуємо повторною відправкою
+            _tg_connection = None
+        if _tg_connection is None:
+            _tg_connection = http.client.HTTPSConnection("api.telegram.org", timeout=30)
+        try:
+            _tg_connection.request("POST", f"/bot{TOKEN}/{method}", body, {"Content-Type": "application/json"})
+            response = _tg_connection.getresponse()
+            status, raw = response.status, response.read()
+        except (http.client.HTTPException, OSError) as exc:
+            _tg_connection.close()
+            _tg_connection = None
+            raise OSError(f"{type(exc).__name__}: {exc}") from None
+        _tg_used_at = time.time()
+        try:
+            answer = json.loads(raw)
+        except ValueError:
+            answer = {"ok": False, "description": f"HTTP {status}"}
+        if status != 429 or attempt == 3:
+            return answer
+        wait = min((answer.get("parameters") or {}).get("retry_after", 3), 60)
+        print(f"[tg] {method}: ліміт Telegram, чекаю {wait} с")
+        time.sleep(wait + 0.5)
+
+
 def tg(method: str, **params):
-    request = urllib.request.Request(
-        f"https://api.telegram.org/bot{TOKEN}/{method}",
-        data=json.dumps(params).encode("utf-8"),
-        headers={"Content-Type": "application/json"},
-    )
-    try:
-        for attempt in range(3):  # обрив з'єднання (не відповідь Telegram) — повторити
-            try:
-                with urllib.request.urlopen(request, timeout=30) as response:
-                    return json.load(response).get("result")
-            except urllib.error.HTTPError:
+    for attempt in range(3):  # обрив з'єднання (не відповідь Telegram) — повторити
+        try:
+            answer = tg_request(method, params)
+            break
+        except OSError as exc:
+            if attempt == 2:
                 raise
-            except (urllib.error.URLError, OSError) as exc:
-                if attempt == 2:
-                    raise
-                print(f"[tg] {method}: {exc} — повторюю")
-                time.sleep(3 * (attempt + 1))
-    except urllib.error.HTTPError as exc:
-        description = json.load(exc).get("description", "")
-        # Старі callback-запити Telegram відхиляє — це не помилка пайплайна.
-        if method in ("answerCallbackQuery", "editMessageReplyMarkup", "sendPhoto", "setMyCommands"):
-            print(f"[tg] {method}: {description}")
-            return None
-        raise SystemExit(f"[tg] {method} failed: {description}")
+            print(f"[tg] {method}: {exc} — повторюю")
+            time.sleep(3 * (attempt + 1))
+    if answer.get("ok"):
+        return answer.get("result")
+    description = answer.get("description", "")
+    # Старі callback-запити Telegram відхиляє — це не помилка пайплайна.
+    if method in ("answerCallbackQuery", "editMessageReplyMarkup", "sendPhoto", "setMyCommands"):
+        print(f"[tg] {method}: {description}")
+        return None
+    raise SystemExit(f"[tg] {method} failed: {description}")
 
 
 def tg_try(method: str, **params):
     """Як tg(), але не зупиняє диспетчер: (результат, None) або (None, опис помилки)."""
-    request = urllib.request.Request(
-        f"https://api.telegram.org/bot{TOKEN}/{method}",
-        data=json.dumps(params).encode("utf-8"),
-        headers={"Content-Type": "application/json"},
-    )
     try:
-        with urllib.request.urlopen(request, timeout=30) as response:
-            return json.load(response).get("result"), None
-    except urllib.error.HTTPError as exc:
-        try:
-            return None, json.load(exc).get("description", f"HTTP {exc.code}")
-        except ValueError:
-            return None, f"HTTP {exc.code}"
-    except (urllib.error.URLError, OSError) as exc:
+        answer = tg_request(method, params)
+    except OSError as exc:
         return None, str(exc)
+    return (answer.get("result"), None) if answer.get("ok") else (None, answer.get("description") or "помилка Telegram")
 
 
 def esc(text) -> str:
@@ -595,7 +616,8 @@ class Bot:
         self.announced = 0  # до якого моменту диспетчер пообіцяв воркеру опитувати чергу (/live)
         self.announced_at = 0.0  # коли востаннє оновлював /live
         self.last_click = 0.0  # коли востаннє обробив натискання (для чекання після нього)
-        self.cheap_poll = False  # воркер версії 2: опитування без list у KV
+        self.queue_version = 0  # версія воркера: 2 — дешеве опитування, 3 — довге (Durable Object)
+        self.queue_seq = 0  # воркер версії 3: номер останнього отриманого натискання
 
     # ------------------------------------------------------------ відправка
 
@@ -777,8 +799,8 @@ class Bot:
                        and (stream is None or (i.get("stream") or "") == stream)),
                       key=lambda i: (i.get("proposed_at", ""), i["id"]))
 
-    def show_proposed(self, stream: str | None = None) -> None:
-        """Без потоку — зведення за потоками; з потоком — список тем із кнопками перегляду."""
+    def show_proposed(self, stream: str | None = None, after: str | None = None) -> None:
+        """Без потоку — зведення за потоками; з потоком — картки ✅/❌ пачкою (після ідеї after)."""
         if stream is None:
             groups = self.grouped(lambda i: i.get("status") == "proposed")
             if not groups:
@@ -793,13 +815,21 @@ class Bot:
         if not ideas:
             self.send(f"💡 У потоці «{stream_label(stream)}» нерозглянутих ідей немає.")
             return
-        lines = [f"💡 Нерозглянуті · {stream_label(stream)}: {len(ideas)}\nНатисніть номер — покажу ідею з кнопками ✅/❌."]
-        buttons = []
-        for n, idea in enumerate(ideas, 1):
-            lines.append(f"{n}. {idea['title']} · {idea.get('proposed_at', '')}")
-            buttons.append((str(n), f"propshow:{idea['id']}"))
-        rows = chunks(buttons, 5) + [[(f"❌ Відхилити всі {len(ideas)}", f"proprej:{stream}")]]
-        self.send("\n".join(lines), kb(*rows), {"kind": "menu"})
+        key = lambda i: (i.get("proposed_at", ""), i["id"])
+        last = self.ideas.get(after or "")
+        rest = [i for i in ideas if key(i) > key(last)] if last else ideas
+        if not rest:  # догортали до кінця, але пропущені ще лишилися — спочатку
+            rest = ideas
+        page = rest[:IDEAS_PAGE]
+        for idea in page:
+            self.send_idea(idea)
+        left = len(rest) - len(page)
+        rows = []
+        if left:
+            rows.append([(f"➡️ Ще {min(left, IDEAS_PAGE)}", f"prop:{stream}:{page[-1]['id']}")])
+        rows.append([(f"❌ Відхилити всі {len(ideas)}", f"proprej:{stream}")])
+        self.send(f"💡 {stream_label(stream)}: показано {len(page)}, нерозглянутих у потоці — {len(ideas)}."
+                  + (f" Далі ще {left}." if left else " Це всі."), kb(*rows), {"kind": "menu"})
 
     def idea_card(self, idea: dict) -> str:
         sources = "\n".join(f"• {s}" for s in idea.get("sources", [])[:4])
@@ -1498,7 +1528,8 @@ class Bot:
         if message.get("chat", {}).get("id") != CHAT_ID or cq.get("from", {}).get("id") != CHAT_ID:
             return
         data = cq.get("data", "")
-        tg("answerCallbackQuery", callback_query_id=cq["id"])
+        if self.queue_version < 3:  # новіший воркер відповідає сам, одразу після натискання
+            tg("answerCallbackQuery", callback_query_id=cq["id"])
         record = self.state["messages"].get(str(mid))
         if data == "noop" or record is None:
             return
@@ -1509,8 +1540,10 @@ class Bot:
             self.close_buttons(mid, "💡 Нерозглянуті ідеї")
             self.show_proposed()
         elif action == "prop":
-            self.show_proposed(parts[1])
-        elif action == "propshow":
+            if len(parts) > 2:  # «Ще 10»: кнопка спрацьовує один раз
+                self.close_buttons(mid, "⬇️ Далі")
+            self.show_proposed(parts[1], parts[2] if len(parts) > 2 else None)
+        elif action == "propshow":  # кнопки з номерами у старих повідомленнях
             idea = self.ideas.get(parts[1])
             if idea and idea.get("status") == "proposed":
                 self.send_idea(idea)
@@ -2891,7 +2924,7 @@ class Bot:
             update = json.loads(EVENT_UPDATE)
             found[update["update_id"]] = update
         # Черга підхоплює й оновлення, чиї запуски GitHub скасував через паралельність.
-        for update in queue_call("GET", "/pending"):
+        for update in self.fetch_queue():
             found[update["update_id"]] = update
         done = set(self.state.setdefault("processed", []))
         self.acked.update(found)
@@ -2906,13 +2939,21 @@ class Bot:
             elif "message" in update:
                 self.on_message(update["message"])
 
-    def take_pending(self) -> int:
+    def fetch_queue(self, wait: int = 0) -> list[dict]:
+        """Нові натискання з черги; воркер версії 3 чекає їх до wait секунд і відповідає одразу."""
+        newest = max(self.state.get("processed") or [0]) if self.queue_version else 0
+        updates, headers = queue_call("GET", f"/pending?after={newest}&seq={self.queue_seq}&wait={wait}",
+                                      with_headers=True)
+        self.queue_version = int(headers.get("X-Queue-Version") or 1)
+        self.queue_seq = int(headers.get("X-Queue-Seq") or 0)
+        return updates
+
+    def take_pending(self, wait: int = 0) -> int:
         """Забирає з черги воркера ще не оброблені натискання й одразу на них відповідає."""
         done = set(self.state.get("processed", []))
-        pending, headers = queue_call("GET", f"/pending?after={max(done or {0})}", with_headers=True)
-        self.cheap_poll = headers.get("X-Queue-Version") == "2"
+        pending = self.fetch_queue(wait)
         fresh = sorted((u for u in pending if u["update_id"] not in done), key=lambda u: u["update_id"])
-        self.acked.update(u["update_id"] for u in fresh)
+        self.acked.update(u["update_id"] for u in pending)
         if fresh:
             self.last_click = time.time()
             self.handle(fresh)
@@ -2922,9 +2963,9 @@ class Bot:
         return len(fresh)
 
     def linger_until(self) -> float:
-        """До якого моменту чекати натискань: з воркером версії 2 — LINGER_IDLE після останнього
+        """До якого моменту чекати натискань: з воркером версії 2+ — LINGER_IDLE після останнього
         натискання (LINGER_QUIET, якщо їх не було), не довше LINGER_MAX; інакше — до кінця хвилини."""
-        if self.cheap_poll:
+        if self.queue_version >= 2:
             last = self.last_click or JOB_STARTED_AT
             idle = LINGER_IDLE if self.last_click else LINGER_QUIET
             return min(last + idle, JOB_STARTED_AT + LINGER_MAX)
@@ -2960,8 +3001,8 @@ class Bot:
         checked = time.time()
         try:
             handled += self.take_pending()  # спершу — що прийшло, поки йшла основна робота
-            while not self.fire and self.announce_live():
-                handled += self.take_pending()
+            while not self.fire and (stop := self.announce_live()):
+                handled += self.take_pending(max(0, min(LINGER_WAIT, int(stop - time.time()) - 1)))
                 if time.time() - checked >= LINGER_CHECK:
                     checked = time.time()
                     current = main_head()
@@ -2971,7 +3012,7 @@ class Bot:
                     self.publish_queued()
                     self.base_reminders()
                     self.slot_reminders()
-                if not self.fire:
+                if not self.fire and self.queue_version < 3:
                     time.sleep(LINGER_POLL)
         except (urllib.error.URLError, OSError, ValueError) as exc:
             print(f"[linger] {exc}")
@@ -3000,6 +3041,11 @@ class Bot:
         self.migrate_schedule()
         self.publish_queued()
         self.collect_analytics()
+        if self.announced and not self.fire:
+            try:  # збір статистики довгий — не змушуємо натискання чекати решти роботи
+                self.take_pending()
+            except (urllib.error.URLError, OSError, ValueError) as exc:
+                print(f"[queue] {exc}")
         self.send_new_ideas()
         self.send_ready_threads()
         self.send_photo_results()
