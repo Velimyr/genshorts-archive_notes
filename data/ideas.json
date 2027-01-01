@@ -13552,8 +13552,9 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "ready",
-        "file": "data/texts/2026-10-24-10/thread.md"
+        "status": "approved",
+        "file": "data/texts/2026-10-24-10/thread.md",
+        "approved_sha": "9c58652320e6220d"
       },
       "script": {
         "status": "none",
@@ -13584,6 +13585,10 @@
         {
           "at": "2026-12-05T07:58:16+00:00",
           "event": "provocation rewritten by author request (smooth rhythm, no diagnosis)"
+        },
+        {
+          "at": "2027-01-01T10:17:07+00:00",
+          "event": "thread text approved in telegram"
         }
       ]
     },
