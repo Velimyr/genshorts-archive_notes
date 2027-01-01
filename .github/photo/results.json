@@ -1,309 +1,63 @@
 {
- "request": "2026-10-08-04 test",
- "commons_ok": 8,
+ "request": "test 2",
+ "commons_ok": 6,
  "commons_failed": 0,
  "results": [
   {
-   "q": "urzędnik 19th century portrait Galicia",
-   "type": "bitmap",
-   "commons": [],
-   "openverse": [],
-   "errors": []
-  },
-  {
-   "q": "civil servant 19th century Ukraine",
-   "type": "bitmap",
-   "commons": [],
-   "openverse": [],
-   "errors": []
-  },
-  {
-   "q": "Kyiv governorate official photograph",
+   "q": "urzędnik portret",
    "type": "bitmap",
    "commons": [
     {
      "source": "Wikimedia Commons",
-     "title": "Vasilkov COA (Kiev Governorate) (1852).png",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/b/be/Vasilkov_COA_%28Kiev_Governorate%29_%281852%29.png",
-     "page": "https://commons.wikimedia.org/wiki/File:Vasilkov_COA_(Kiev_Governorate)_(1852).png",
-     "width": 145,
-     "height": 220,
-     "mime": "image/png",
-     "license": "Public domain",
-     "author": "Unknown author Unknown author",
-     "date": "Unknown date",
-     "description": "Coat of arms of Vasylkiv , Ukraine .",
-     "categories": [
-      "Coats of arms of cities in Kyiv Oblast",
-      "Coats of arms of cities of Kiev Governorate",
-      "Vasylkiv"
-     ]
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "Vasnetsov samolet.jpg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Vasnetsov_samolet.jpg/1280px-Vasnetsov_samolet.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Vasnetsov_samolet.jpg",
-     "width": 2362,
-     "height": 1300,
+     "title": "Narcyz Witczak-Witaczyński - Urzędnik Starostwa Tadeusz Dobrzycki, starosta Garwolina Janusz Kozłowski i porucznik Ratyński (107-484-1).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Narcyz_Witczak-Witaczy%C5%84ski_-_Urz%C4%99dnik_Starostwa_Tadeusz_Dobrzycki%2C_starosta_Garwolina_Janusz_Koz%C5%82owski_i_porucznik_Raty%C5%84ski_%28107-484-1%29.jpg/1280px-Narcyz_Witczak-Witaczy%C5%84ski_-_Urz%C4%99dnik_Starostwa_Tadeusz_Dobrzycki%2C_starosta_Garwolina_Janusz_Koz%C5%82owski_i_porucznik_Raty%C5%84ski_%28107-484-1%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Narcyz_Witczak-Witaczy%C5%84ski_-_Urz%C4%99dnik_Starostwa_Tadeusz_Dobrzycki,_starosta_Garwolina_Janusz_Koz%C5%82owski_i_porucznik_Raty%C5%84ski_(107-484-1).jpg",
+     "width": 2534,
+     "height": 3520,
      "mime": "image/jpeg",
      "license": "Public domain",
-     "author": "Viktor Vasnetsov",
-     "date": "1880 date QS:P571,+1880-00-00T00:00:00Z/9",
-     "description": "The Flying Carpet , a depiction of the hero of Russian folklore, Ivan Tsarevich",
+     "author": "Narcyz Witczak-Witaczyński",
+     "date": "15 November 1932 date QS:P571,+1932-11-15T00:00:00Z/11",
+     "description": "Portret zbiorowy.",
      "categories": [
-      "1880 paintings from Russia",
-      "Feryaz",
-      "Flying carpet (Vasnetsov)",
-      "Men with birds in art",
-      "People with owls in art",
-      "Tsarevitch Ivan, the Fire Bird and the Gray Wolf"
+      "1932 in Garwolin",
+      "Black and white photographs of groups",
+      "History of Garwolin",
+      "People of Poland in the 1930s",
+      "People of the Second Polish Republic",
+      "Photographs by Narcyz Witczak-Witaczyński"
      ]
     },
     {
      "source": "Wikimedia Commons",
-     "title": "Герб Киева 1782 (Винклер) crop.png",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/4/47/%D0%93%D0%B5%D1%80%D0%B1_%D0%9A%D0%B8%D0%B5%D0%B2%D0%B0_1782_%28%D0%92%D0%B8%D0%BD%D0%BA%D0%BB%D0%B5%D1%80%29_crop.png",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%93%D0%B5%D1%80%D0%B1_%D0%9A%D0%B8%D0%B5%D0%B2%D0%B0_1782_(%D0%92%D0%B8%D0%BD%D0%BA%D0%BB%D0%B5%D1%80)_crop.png",
-     "width": 302,
-     "height": 385,
-     "mime": "image/png",
-     "license": "Public domain",
-     "author": "П.П. фон Винклер",
-     "date": "1899",
-     "description": "Герб Киева 1782 года с описанием из гербовника Винклера",
-     "categories": [
-      "Coats of arms of Kyiv",
-      "Coats of arms of cities in Kiev Governorate",
-      "Gerbovnik Vinklera - City CoAs"
-     ]
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "Saint Michael of Chernigov by Vasnetsov.jpg",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Saint_Michael_of_Chernigov_by_Vasnetsov.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Saint_Michael_of_Chernigov_by_Vasnetsov.jpg",
-     "width": 665,
-     "height": 800,
+     "title": "MMŁ, fotografia portret., „Raffael”, I-4347-AWERS.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/MM%C5%81%2C_fotografia_portret.%2C_%E2%80%9ERaffael%E2%80%9D%2C_I-4347-AWERS.jpg/1280px-MM%C5%81%2C_fotografia_portret.%2C_%E2%80%9ERaffael%E2%80%9D%2C_I-4347-AWERS.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:MM%C5%81,_fotografia_portret.,_%E2%80%9ERaffael%E2%80%9D,_I-4347-AWERS.jpg",
+     "width": 5275,
+     "height": 8138,
      "mime": "image/jpeg",
      "license": "Public domain",
-     "author": "Viktor Vasnetsov",
-     "date": "1885–1896",
-     "description": "Saint Michael of Chernigov by Vasnetsov in St. Volodymyr's Cathedral in Kyiv.",
+     "author": "Zakład Fotograficzny „Raffael” w Łodzi, ul. Główna 1",
+     "date": "najprawdopodobniej l. 20. XX w.",
+     "description": "Fotografia portretowa wykonana w atelier zakładu fotograficznego „Raffael” w Łodzi, przedstawiająca cztery dziewczynki oraz jednego chłopca odświętnie ubranych. Z odręcznych adnotacji na odwrocie fotografii wynika, że są to dzieci Romany i Walentego Garbaczyków. Chłopiec to Wiktor Anastazy, później…",
      "categories": [
-      "Mikhail of Chernigov in frescos",
-      "Paintings by Viktor Vasnetsov in St Volodymyr's Cathedral, Kyiv"
+      "Portrait photographs made by Lodz's photographers"
      ]
     },
     {
      "source": "Wikimedia Commons",
-     "title": "Карта народонаселения Киевской губернии по исповеданиям (1864).jpg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BE%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D0%9A%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BF%D0%BE_%D0%B8%D1%81%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F%D0%BC_%281864%29.jpg/1280px-%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BE%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D0%9A%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BF%D0%BE_%D0%B8%D1%81%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F%D0%BC_%281864%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%B0%D1%80%D1%82%D0%B0_%D0%BD%D0%B0%D1%80%D0%BE%D0%B4%D0%BE%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%B8%D1%8F_%D0%9A%D0%B8%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BF%D0%BE_%D0%B8%D1%81%D0%BF%D0%BE%D0%B2%D0%B5%D0%B4%D0%B0%D0%BD%D0%B8%D1%8F%D0%BC_(1864).jpg",
-     "width": 14733,
-     "height": 19572,
+     "title": "MMŁ, fotografia portret., „Raffael”, I-4347-REWERS.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/MM%C5%81%2C_fotografia_portret.%2C_%E2%80%9ERaffael%E2%80%9D%2C_I-4347-REWERS.jpg/1280px-MM%C5%81%2C_fotografia_portret.%2C_%E2%80%9ERaffael%E2%80%9D%2C_I-4347-REWERS.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:MM%C5%81,_fotografia_portret.,_%E2%80%9ERaffael%E2%80%9D,_I-4347-REWERS.jpg",
+     "width": 8091,
+     "height": 5280,
      "mime": "image/jpeg",
      "license": "Public domain",
-     "author": "Aleksandr Fyodorovich Rittikh",
-     "date": "1864",
-     "description": "Map of population of the Kyiv Governorate of confessions, 1864.",
+     "author": "Zakład Fotograficzny „Raffael” w Łodzi, ul. Główna 1",
+     "date": "najprawdopodobniej l. 20. XX w.",
+     "description": "Fotografia portretowa wykonana w atelier zakładu fotograficznego „Raffael” w Łodzi, przedstawiająca cztery dziewczynki oraz jednego chłopca odświętnie ubranych. Z odręcznych adnotacji na odwrocie fotografii wynika, że są to dzieci Romany i Walentego Garbaczyków. Chłopiec to Wiktor Anastazy, później…",
      "categories": [
-      "Atlas of population of the West Russian region of confessions (1864)",
-      "Old maps of Kiev Governorate"
-     ]
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "Богослужіння біля пам'ятника Котляревському 1913.jpg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/%D0%91%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D1%96%D0%BD%D0%BD%D1%8F_%D0%B1%D1%96%D0%BB%D1%8F_%D0%BF%D0%B0%D0%BC%27%D1%8F%D1%82%D0%BD%D0%B8%D0%BA%D0%B0_%D0%9A%D0%BE%D1%82%D0%BB%D1%8F%D1%80%D0%B5%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D0%BC%D1%83_1913.jpg/1280px-%D0%91%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D1%96%D0%BD%D0%BD%D1%8F_%D0%B1%D1%96%D0%BB%D1%8F_%D0%BF%D0%B0%D0%BC%27%D1%8F%D1%82%D0%BD%D0%B8%D0%BA%D0%B0_%D0%9A%D0%BE%D1%82%D0%BB%D1%8F%D1%80%D0%B5%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D0%BC%D1%83_1913.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%B3%D0%BE%D1%81%D0%BB%D1%83%D0%B6%D1%96%D0%BD%D0%BD%D1%8F_%D0%B1%D1%96%D0%BB%D1%8F_%D0%BF%D0%B0%D0%BC%27%D1%8F%D1%82%D0%BD%D0%B8%D0%BA%D0%B0_%D0%9A%D0%BE%D1%82%D0%BB%D1%8F%D1%80%D0%B5%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D0%BC%D1%83_1913.jpg",
-     "width": 2820,
-     "height": 1920,
-     "mime": "image/jpeg",
-     "license": "Public domain",
-     "author": "Unknown author Unknown author",
-     "date": "1913-11-10",
-     "description": "Урочиста панахида під пам'ятником Іванові Котляревському у Полтаві у день 75 роковин з дня смерті письменника",
-     "categories": [
-      "1913 in Poltava Governorate",
-      "Bust of Ivan Kotlyarevsky in Poltava",
-      "Historical images of Poltava"
-     ]
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "Minskie-gubernskie-vedomosti--1884-21-10.jpg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Minskie-gubernskie-vedomosti--1884-21-10.jpg/1280px-Minskie-gubernskie-vedomosti--1884-21-10.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Minskie-gubernskie-vedomosti--1884-21-10.jpg",
-     "width": 5049,
-     "height": 3489,
-     "mime": "image/jpeg",
-     "license": "Public domain",
-     "author": "Minsk provincial printing office; notices issued by the named public authorities and advertisers. Digital reproduction:…",
-     "date": "21 July 1884 (Julian calendar); 2 August 1884 (Gregorian ca…",
-     "description": "«Minskie gubernskie vedomosti» (Minsk Provincial Gazette), no. 29. Russian-language newspaper from the Minsk provincial printing office, Minsk, Russian Empire. Printed on paper; catalogue dimensions 44 × 56 cm. Museum copy КП304, in the Printed Publications collection of the Money Museum of the Nat…",
-     "categories": [
-      "1884 advertisements",
-      "Grodno Governorate",
-      "Minskie gubernskie vedomosti, 1884",
-      "Museum of National Bank of the Republic of Belarus: Minskie gubernskie vedomosti"
-     ]
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "Nikolay Ge 048.jpg",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Nikolay_Ge_048.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Nikolay_Ge_048.jpg",
-     "width": 383,
-     "height": 500,
-     "mime": "image/jpeg",
-     "license": "Public domain",
-     "author": "Nikolai Ge",
-     "date": "19 th century date QS:P,+1850-00-00T00:00:00Z/7",
-     "description": "Голова Христа (эскиз к картине \"Распятие\"): Киевский музей Русского искусства",
-     "categories": [
-      "Crucifixus (Nikolay Ge, 1894)",
-      "Paintings in the Kyiv National Art Gallery"
-     ]
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "Михаил Спиридонович Эрасси. Вид в окрестностях Выборга (1850).jpg",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB_%D0%A1%D0%BF%D0%B8%D1%80%D0%B8%D0%B4%D0%BE%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%AD%D1%80%D0%B0%D1%81%D1%81%D0%B8._%D0%92%D0%B8%D0%B4_%D0%B2_%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D1%8F%D1%85_%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D0%B3%D0%B0_%281850%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D1%85%D0%B0%D0%B8%D0%BB_%D0%A1%D0%BF%D0%B8%D1%80%D0%B8%D0%B4%D0%BE%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%AD%D1%80%D0%B0%D1%81%D1%81%D0%B8._%D0%92%D0%B8%D0%B4_%D0%B2_%D0%BE%D0%BA%D1%80%D0%B5%D1%81%D1%82%D0%BD%D0%BE%D1%81%D1%82%D1%8F%D1%85_%D0%92%D1%8B%D0%B1%D0%BE%D1%80%D0%B3%D0%B0_(1850).jpg",
-     "width": 1197,
-     "height": 848,
-     "mime": "image/jpeg",
-     "license": "Public domain",
-     "author": "Mikhail Spiridonovich Erassi",
-     "date": "1850 date QS:P571,+1850-00-00T00:00:00Z/9",
-     "description": "",
-     "categories": [
-      "Horse transport in Vyborg",
-      "Mikhail Spiridonovich Erassi",
-      "Paintings of Vyborg",
-      "Vyborg in the 1850s",
-      "Wyborg Governorate"
-     ]
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "Vasnetsov Russian Bishops.jpg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Vasnetsov_Russian_Bishops.jpg/1280px-Vasnetsov_Russian_Bishops.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Vasnetsov_Russian_Bishops.jpg",
-     "width": 2130,
-     "height": 2660,
-     "mime": "image/jpeg",
-     "license": "Public domain",
-     "author": "",
-     "date": "",
-     "description": "",
-     "categories": [
-      "1896 paintings in Russia",
-      "Bishops in art",
-      "Paintings by Viktor Vasnetsov in St Volodymyr's Cathedral, Kyiv"
-     ]
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "Konrad Krzyżanowski - View of Berestechko - MP 17 - National Museum in Warsaw.jpg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Konrad_Krzy%C5%BCanowski_-_View_of_Berestechko_-_MP_17_-_National_Museum_in_Warsaw.jpg/1280px-Konrad_Krzy%C5%BCanowski_-_View_of_Berestechko_-_MP_17_-_National_Museum_in_Warsaw.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Konrad_Krzy%C5%BCanowski_-_View_of_Berestechko_-_MP_17_-_National_Museum_in_Warsaw.jpg",
-     "width": 2500,
-     "height": 1743,
-     "mime": "image/jpeg",
-     "license": "Public domain",
-     "author": "Konrad Krzyżanowski",
-     "date": "1914",
-     "description": "",
-     "categories": [
-      "1914 in Volyn Governorate",
-      "1914 paintings in Poland",
-      "Cityscape paintings in the National Museum in Warsaw",
-      "Historical images of Berestechko",
-      "Paintings by Konrad Krzyżanowski",
-      "Paintings by Konrad Krzyżanowski in the National Museum in Warsaw",
-      "Paintings of cities of Ukraine"
-     ]
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "Painter Alipius.jpg",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Painter_Alipius.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Painter_Alipius.jpg",
-     "width": 583,
-     "height": 1000,
-     "mime": "image/jpeg",
-     "license": "Public domain",
-     "author": "Viktor Vasnetsov",
-     "date": "between 1885 and 1893 date QS:P571,+1850-00-00T00:00:00Z/7,…",
-     "description": "Saint Alipiy the Iconographer",
-     "categories": [
-      "1893 paintings from Russia",
-      "Alipy of the Caves",
-      "Drawings by Viktor Vasnetsov in the Tretyakov gallery (religious)",
-      "Icon painters in art",
-      "Works by Viktor Vasnetsov in St Volodymyr's Cathedral, Kyiv (sketches)"
-     ]
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "Шишкин И. И. (1880) Ручей в лесу (На косогоре) 02.jpg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/%D0%A8%D0%B8%D1%88%D0%BA%D0%B8%D0%BD_%D0%98._%D0%98._%281880%29_%D0%A0%D1%83%D1%87%D0%B5%D0%B9_%D0%B2_%D0%BB%D0%B5%D1%81%D1%83_%28%D0%9D%D0%B0_%D0%BA%D0%BE%D1%81%D0%BE%D0%B3%D0%BE%D1%80%D0%B5%29_02.jpg/1280px-%D0%A8%D0%B8%D1%88%D0%BA%D0%B8%D0%BD_%D0%98._%D0%98._%281880%29_%D0%A0%D1%83%D1%87%D0%B5%D0%B9_%D0%B2_%D0%BB%D0%B5%D1%81%D1%83_%28%D0%9D%D0%B0_%D0%BA%D0%BE%D1%81%D0%BE%D0%B3%D0%BE%D1%80%D0%B5%29_02.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B8%D1%88%D0%BA%D0%B8%D0%BD_%D0%98._%D0%98._(1880)_%D0%A0%D1%83%D1%87%D0%B5%D0%B9_%D0%B2_%D0%BB%D0%B5%D1%81%D1%83_(%D0%9D%D0%B0_%D0%BA%D0%BE%D1%81%D0%BE%D0%B3%D0%BE%D1%80%D0%B5)_02.jpg",
-     "width": 2048,
-     "height": 3097,
-     "mime": "image/jpeg",
-     "license": "Public domain",
-     "author": "Ivan Shishkin",
-     "date": "1880",
-     "description": "Шишкин И. И. (1880) Ручей в лесу (На косогоре)",
-     "categories": [
-      "1880 paintings from Russia",
-      "1880s paintings by Ivan Shishkin",
-      "Paintings by Ivan Shishkin in the Kyiv National Art Gallery",
-      "Paintings of forests by Ivan Shishkin"
-     ]
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "Konrad Krzyżanowski - Music room interior in Peremyl - MP 42 MNW - National Museum in Warsaw.jpg",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Konrad_Krzy%C5%BCanowski_-_Music_room_interior_in_Peremyl_-_MP_42_MNW_-_National_Museum_in_Warsaw.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Konrad_Krzy%C5%BCanowski_-_Music_room_interior_in_Peremyl_-_MP_42_MNW_-_National_Museum_in_Warsaw.jpg",
-     "width": 762,
-     "height": 800,
-     "mime": "image/jpeg",
-     "license": "Public domain",
-     "author": "Konrad Krzyżanowski",
-     "date": "1914",
-     "description": "",
-     "categories": [
-      "1914 in Volyn Governorate",
-      "1914 paintings from Poland",
-      "1914 paintings in Poland",
-      "1914 paintings of people",
-      "Paintings by Konrad Krzyżanowski",
-      "Paintings by Konrad Krzyżanowski in the National Museum in Warsaw",
-      "Paintings of people sitting indoors",
-      "Peremyl"
-     ]
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "Нестор-летописец.jpg",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/%D0%9D%D0%B5%D1%81%D1%82%D0%BE%D1%80-%D0%BB%D0%B5%D1%82%D0%BE%D0%BF%D0%B8%D1%81%D0%B5%D1%86.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B5%D1%81%D1%82%D0%BE%D1%80-%D0%BB%D0%B5%D1%82%D0%BE%D0%BF%D0%B8%D1%81%D0%B5%D1%86.jpg",
-     "width": 330,
-     "height": 599,
-     "mime": "image/jpeg",
-     "license": "Public domain",
-     "author": "Viktor Vasnetsov",
-     "date": "1919 date QS:P571,+1919-00-00T00:00:00Z/9",
-     "description": "Нестор-летописец",
-     "categories": [
-      "1919 paintings from Ukraine",
-      "Nestor the Chronicler in art",
-      "Works by Viktor Vasnetsov in St Volodymyr's Cathedral, Kyiv (sketches)"
+      "Portrait photographs made by Lodz's photographers"
      ]
     }
    ],
@@ -311,16 +65,1422 @@
    "errors": []
   },
   {
-   "q": "Київська губернія чиновник",
+   "q": "Zhytomyr 1900",
    "type": "bitmap",
-   "commons": [],
-   "openverse": [],
+   "commons": [
+    {
+     "source": "Wikimedia Commons",
+     "title": "Zhytomyr Soborna square.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/28/Zhytomyr_Soborna_square.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Zhytomyr_Soborna_square.jpg",
+     "width": 900,
+     "height": 1197,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Unknown author Unknown author",
+     "date": "1900-01-21 19:51:36",
+     "description": "Вид на Спасо-Преображенський собор та каплицю у Житомирі. кінець XIX ст.",
+     "categories": [
+      "Historical images of churches in Zhytomyr",
+      "History of Zhytomyr",
+      "Tram transport in Zhytomyr",
+      "Trams in Zhitomir"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Zhytomyr, Choral Synagogue.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Zhytomyr%2C_Choral_Synagogue.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Zhytomyr,_Choral_Synagogue.jpg",
+     "width": 900,
+     "height": 330,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Unknown author Unknown author",
+     "date": "between 1900 and 1920 date QS:P,+1950-00-00T00:00:00Z/7,P13…",
+     "description": "Улица Гостинная в Житомире в начале XX в., слева - здание Хоральной (Купеческой) синагоги.",
+     "categories": [
+      "Destroyed synagogues in Ukraine",
+      "Great Synagogue in Zhytomyr",
+      "History of Zhytomyr"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Zhytomyr, Talmud Torah (01).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Zhytomyr%2C_Talmud_Torah_%2801%29.jpg/1280px-Zhytomyr%2C_Talmud_Torah_%2801%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Zhytomyr,_Talmud_Torah_(01).jpg",
+     "width": 3482,
+     "height": 2871,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Товариство з поширення освіти між євреями",
+     "date": "between 1900 and 1914 date QS:P,+1950-00-00T00:00:00Z/7,P13…",
+     "description": "Талмуд-Тора у Житомирі.",
+     "categories": [
+      "Funds of Central State Historical Archives of Ukraine in Kyiv - Fund 2226",
+      "History of Zhytomyr",
+      "Jewish education in Ukraine",
+      "Judaism in Zhytomyr"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Zhytomyr, Talmud Torah (02).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Zhytomyr%2C_Talmud_Torah_%2802%29.jpg/1280px-Zhytomyr%2C_Talmud_Torah_%2802%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Zhytomyr,_Talmud_Torah_(02).jpg",
+     "width": 2712,
+     "height": 2036,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Товариство з поширення освіти між євреями",
+     "date": "between 1900 and 1914 date QS:P,+1950-00-00T00:00:00Z/7,P13…",
+     "description": "Талмуд-Тора у Житомирі.",
+     "categories": [
+      "Funds of Central State Historical Archives of Ukraine in Kyiv - Fund 2226",
+      "History of Zhytomyr",
+      "Jewish education in Ukraine",
+      "Judaism in Zhytomyr"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Holy Cross Church in Kafedralna Str. built in 1900. - panoramio.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Holy_Cross_Church_in_Kafedralna_Str._built_in_1900._-_panoramio.jpg/1280px-Holy_Cross_Church_in_Kafedralna_Str._built_in_1900._-_panoramio.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Holy_Cross_Church_in_Kafedralna_Str._built_in_1900._-_panoramio.jpg",
+     "width": 3264,
+     "height": 2448,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 3.0",
+     "author": "Elen Engel",
+     "date": "Taken on 19 November 2009",
+     "description": "Holy Cross Church in Kafedralna Str. built in 1900.",
+     "categories": [
+      "Churches in Ukraine photographed in 2009",
+      "Exaltation of the Holy Cross church, Zhytomyr",
+      "November 2009 in Zhytomyr"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Федецкий А.А.Горский 1900.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/%D0%A4%D0%B5%D0%B4%D0%B5%D1%86%D0%BA%D0%B8%D0%B9_%D0%90.%D0%90.%D0%93%D0%BE%D1%80%D1%81%D0%BA%D0%B8%D0%B9_1900.jpg/1280px-%D0%A4%D0%B5%D0%B4%D0%B5%D1%86%D0%BA%D0%B8%D0%B9_%D0%90.%D0%90.%D0%93%D0%BE%D1%80%D1%81%D0%BA%D0%B8%D0%B9_1900.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B5%D0%B4%D0%B5%D1%86%D0%BA%D0%B8%D0%B9_%D0%90.%D0%90.%D0%93%D0%BE%D1%80%D1%81%D0%BA%D0%B8%D0%B9_1900.jpg",
+     "width": 2398,
+     "height": 3514,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Alfred Fedecki",
+     "date": "circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902",
+     "description": "Фотограф Альфред Федецкий. Портрет А.А. Горского. Фотография. Харьков.",
+     "categories": [
+      "1900 black and white portrait photographs of men",
+      "Alfred Fedecki",
+      "People of Kharkiv"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Федецкий Николай II в Борках Спасов скит 1900.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/%D0%A4%D0%B5%D0%B4%D0%B5%D1%86%D0%BA%D0%B8%D0%B9_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_II_%D0%B2_%D0%91%D0%BE%D1%80%D0%BA%D0%B0%D1%85_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE%D0%B2_%D1%81%D0%BA%D0%B8%D1%82_1900.jpg/1280px-%D0%A4%D0%B5%D0%B4%D0%B5%D1%86%D0%BA%D0%B8%D0%B9_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_II_%D0%B2_%D0%91%D0%BE%D1%80%D0%BA%D0%B0%D1%85_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE%D0%B2_%D1%81%D0%BA%D0%B8%D1%82_1900.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B5%D0%B4%D0%B5%D1%86%D0%BA%D0%B8%D0%B9_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_II_%D0%B2_%D0%91%D0%BE%D1%80%D0%BA%D0%B0%D1%85_%D0%A1%D0%BF%D0%B0%D1%81%D0%BE%D0%B2_%D1%81%D0%BA%D0%B8%D1%82_1900.jpg",
+     "width": 3444,
+     "height": 2409,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Alfred Fedecki",
+     "date": "1900",
+     "description": "Nicholas II of Russia in Borki. 1900",
+     "categories": [
+      "1900 in Kharkov Governorate",
+      "Alexandra Fyodorovna, Empress of All the Russias in 1900",
+      "Alexandra Fyodorovna with family in photographs",
+      "Alfred Fedecki",
+      "Chapel of the Holy Face of Our Saviour",
+      "German A. Tobisen",
+      "Nicholas II of Russia in 1900 (in photographs)",
+      "Nicholas II with family in photographs",
+      "People of Kharkiv",
+      "Postcards of famous people in Russian Empire"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Федецкий Воскресная школа Х.Алчевской 1900.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/%D0%A4%D0%B5%D0%B4%D0%B5%D1%86%D0%BA%D0%B8%D0%B9_%D0%92%D0%BE%D1%81%D0%BA%D1%80%D0%B5%D1%81%D0%BD%D0%B0%D1%8F_%D1%88%D0%BA%D0%BE%D0%BB%D0%B0_%D0%A5.%D0%90%D0%BB%D1%87%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B9_1900.jpg/1280px-%D0%A4%D0%B5%D0%B4%D0%B5%D1%86%D0%BA%D0%B8%D0%B9_%D0%92%D0%BE%D1%81%D0%BA%D1%80%D0%B5%D1%81%D0%BD%D0%B0%D1%8F_%D1%88%D0%BA%D0%BE%D0%BB%D0%B0_%D0%A5.%D0%90%D0%BB%D1%87%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B9_1900.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A4%D0%B5%D0%B4%D0%B5%D1%86%D0%BA%D0%B8%D0%B9_%D0%92%D0%BE%D1%81%D0%BA%D1%80%D0%B5%D1%81%D0%BD%D0%B0%D1%8F_%D1%88%D0%BA%D0%BE%D0%BB%D0%B0_%D0%A5.%D0%90%D0%BB%D1%87%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B9_1900.jpg",
+     "width": 3492,
+     "height": 2445,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Alfred Fedecki",
+     "date": "1900",
+     "description": "Фотограф Альфред Федецкий. Воскресная школа Христины Алчевской (класс). Фотография. Харьков, нынешняя ул. Совнаркомовская, 7.",
+     "categories": [
+      "1900 in Kharkiv",
+      "Alfred Fedecki",
+      "Children of Kharkiv",
+      "Education in Kharkiv",
+      "Khrystyna Alchevśka",
+      "People of Kharkiv",
+      "Religion in Kharkiv",
+      "Schools in Kharkiv Oblast"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Bfc zhitomir kiev str.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Bfc_zhitomir_kiev_str.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Bfc_zhitomir_kiev_str.jpg",
+     "width": 360,
+     "height": 230,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "The original uploader was Berdov at English Wikipedia .",
+     "date": "12 August 2005 (original upload date)",
+     "description": "Kiev street looking West toward St. Michael church. Photo early 1900's. Українська: вулиця Київська. Вигляд на Михайлівську церкву. Фото 1900-х років. From the Boris Feldblyum Collection .",
+     "categories": [
+      "Historical images of churches in Zhytomyr",
+      "History of Zhytomyr",
+      "Saint Michael church, Zhytomyr"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Ev. Kirche Shitomir.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Ev._Kirche_Shitomir.jpg/1280px-Ev._Kirche_Shitomir.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ev._Kirche_Shitomir.jpg",
+     "width": 1467,
+     "height": 1127,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Unknown author Unknown author",
+     "date": "circa 1900 date QS:P,+1900-00-00T00:00:00Z/9,P1480,Q5727902",
+     "description": "Baptist church in Zhytomyr, formerly a Lutheran Church",
+     "categories": [
+      "Baptist church in Zhytomyr",
+      "Black and white photographs of Ukraine in the 1900s",
+      "Black and white photographs of Zhytomyr Oblast",
+      "Black and white photographs of churches in Ukraine",
+      "Volhynia"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Чтение Алчевской.png",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/%D0%A7%D1%82%D0%B5%D0%BD%D0%B8%D0%B5_%D0%90%D0%BB%D1%87%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B9.png",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A7%D1%82%D0%B5%D0%BD%D0%B8%D0%B5_%D0%90%D0%BB%D1%87%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B9.png",
+     "width": 948,
+     "height": 630,
+     "mime": "image/png",
+     "license": "Public domain",
+     "author": "Alfred Fedecki",
+     "date": "before 1902 date QS:P,+1902-00-00T00:00:00Z/7,P1326,+1902-0…",
+     "description": "Авторська фотографія А. Федецького «Чтение Алчевской» з особового фонду Х.Д. Алчевської, який зберігається у ДАХО.",
+     "categories": [
+      "1900 in Kharkiv",
+      "Alfred Fedecki",
+      "Khrystyna Alchevśka"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Рутченко Александр Владимирович.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/07/%D0%A0%D1%83%D1%82%D1%87%D0%B5%D0%BD%D0%BA%D0%BE_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B8%D1%87.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A0%D1%83%D1%82%D1%87%D0%B5%D0%BD%D0%BA%D0%BE_%D0%90%D0%BB%D0%B5%D0%BA%D1%81%D0%B0%D0%BD%D0%B4%D1%80_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B8%D1%87.jpg",
+     "width": 222,
+     "height": 417,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Alfred Fedecki",
+     "date": "before 1902 date QS:P,+1902-00-00T00:00:00Z/7,P1326,+1902-0…",
+     "description": "Александр Владимирович Рутченко",
+     "categories": [
+      "1900 black and white portrait photographs",
+      "Alfred Fedecki",
+      "Historical photos of people of Donetsk"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Рутченко Николай Владимирович.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3a/%D0%A0%D1%83%D1%82%D1%87%D0%B5%D0%BD%D0%BA%D0%BE_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B8%D1%87.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A0%D1%83%D1%82%D1%87%D0%B5%D0%BD%D0%BA%D0%BE_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B9_%D0%92%D0%BB%D0%B0%D0%B4%D0%B8%D0%BC%D0%B8%D1%80%D0%BE%D0%B2%D0%B8%D1%87.jpg",
+     "width": 222,
+     "height": 417,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Alfred Fedecki",
+     "date": "before 1902 date QS:P,+1902-00-00T00:00:00Z/7,P1326,+1902-0…",
+     "description": "Николай Владимирович Рутченко",
+     "categories": [
+      "1900 black and white portrait photographs of men",
+      "Alfred Fedecki",
+      "Historical photos of people of Donetsk"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "\"The messenger of love\" by Leonard Straszyński.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%22The_messenger_of_love%22_by_Leonard_Straszy%C5%84ski.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%22The_messenger_of_love%22_by_Leonard_Straszy%C5%84ski.jpg",
+     "width": 621,
+     "height": 800,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Leonard Straszynski",
+     "date": "After 1867",
+     "description": "",
+     "categories": [
+      "1851-1900 paintings",
+      "19th-century oil paintings of standing women at full length",
+      "19th-century paintings of women with dogs",
+      "19th-century paintings of women with doves",
+      "19th-century paintings of women with yellow dresses",
+      "Carrier pigeons in art",
+      "Dogs in art of Poland",
+      "Leonard Straszyński",
+      "Love letters in art"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Tolstoï - Œuvres complètes, vol36 (page 10 crop).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Tolsto%C3%AF_-_%C5%92uvres_compl%C3%A8tes%2C_vol36_%28page_10_crop%29.jpg/1280px-Tolsto%C3%AF_-_%C5%92uvres_compl%C3%A8tes%2C_vol36_%28page_10_crop%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Tolsto%C3%AF_-_%C5%92uvres_compl%C3%A8tes,_vol36_(page_10_crop).jpg",
+     "width": 1296,
+     "height": 1992,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "J.-Wladimir Bienstock",
+     "date": "1911",
+     "description": "Œuvres complètes , tome 36. Résurrection , première partie (1899-1900).",
+     "categories": [
+      "Resurrection (Leo Tolstoy)",
+      "Writers from Russia in 1911",
+      "Œuvres complètes de Tolstoï, trad. Bienstock"
+     ]
+    }
+   ],
+   "openverse": [
+    {
+     "source": "Openverse / smithsonian_national_museum_of_natural_history",
+     "title": "Crepis sibirica L.",
+     "url": "https://ids.si.edu/ids/deliveryService/id/ark:/65665/m35e5cae4fd1a14b99a90c68180cca57d3",
+     "page": "https://n2t.net/ark:/65665/3960b3875-b3b3-4647-93af-2189b899fef8",
+     "width": null,
+     "height": null,
+     "license": "CC0 1.0",
+     "author": "Z. M. Raciborski",
+     "tags": [
+      "1900s",
+      "Dicotyledonae",
+      "Europe",
+      "Ukraine",
+      "Zhytomyr"
+     ]
+    }
+   ],
    "errors": []
   },
   {
-   "q": "Volyn Governorate map",
+   "q": "Ukraine village",
    "type": "bitmap",
    "commons": [
+    {
+     "source": "Wikimedia Commons",
+     "title": "The memorial in honor of the 60th Army (USSR) which liberated the village Yasnogorodka (Ukraine) in 1943.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/The_memorial_in_honor_of_the_60th_Army_%28USSR%29_which_liberated_the_village_Yasnogorodka_%28Ukraine%29_in_1943.jpg/1280px-The_memorial_in_honor_of_the_60th_Army_%28USSR%29_which_liberated_the_village_Yasnogorodka_%28Ukraine%29_in_1943.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:The_memorial_in_honor_of_the_60th_Army_(USSR)_which_liberated_the_village_Yasnogorodka_(Ukraine)_in_1943.jpg",
+     "width": 3341,
+     "height": 2254,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 3.0",
+     "author": "Ввласенко",
+     "date": "2012-08-22 10:34:20",
+     "description": "The memorial in honor of the 60th Army (USSR) which liberated the village Yasnogorodka (Ukraine) in 1943",
+     "categories": [
+      "August 2012 in Kyiv Oblast",
+      "Monument to Soviet 60th army in Yasnohorodka",
+      "Monuments featuring ZIS-2 57 mm guns in Ukraine",
+      "Picea abies in Ukraine",
+      "Quality images of Ukraine by User:Ввласенко",
+      "Stars in art"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Mass grave soldiers which perished during the liberation of the village Yasnogorodka (Ukraine) in 1943.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Mass_grave_soldiers_which_perished_during_the_liberation_of_the_village_Yasnogorodka_%28Ukraine%29_in_1943.jpg/1280px-Mass_grave_soldiers_which_perished_during_the_liberation_of_the_village_Yasnogorodka_%28Ukraine%29_in_1943.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Mass_grave_soldiers_which_perished_during_the_liberation_of_the_village_Yasnogorodka_(Ukraine)_in_1943.jpg",
+     "width": 2624,
+     "height": 2356,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 3.0",
+     "author": "Ввласенко",
+     "date": "2012-08-22 12:40:19",
+     "description": "Mass grave soldiers which perished during the liberation of the village Yasnogorodka (Ukraine) in 1943",
+     "categories": [
+      "August 2012 in Kyiv Oblast",
+      "Mass grave of 275 Soviet soldiers in Yasnohorodka",
+      "Quality images of Ukraine by User:Ввласенко"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "United States--Ukraine Wings Ukrainian Village Chicago 2022-.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/United_States--Ukraine_Wings_Ukrainian_Village_Chicago_2022-.jpg/1280px-United_States--Ukraine_Wings_Ukrainian_Village_Chicago_2022-.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:United_States--Ukraine_Wings_Ukrainian_Village_Chicago_2022-.jpg",
+     "width": 6181,
+     "height": 4121,
+     "mime": "image/jpeg",
+     "license": "CC0",
+     "author": "Paul R. Burley",
+     "date": "2022-05-07",
+     "description": "United States--Ukraine wings, Ukrainian Village, Chicago, Illinois.",
+     "categories": [
+      "Action of solidarity with Ukraine in the United States",
+      "May 2022 in Chicago",
+      "Relations of Ukraine and the United States in 2022",
+      "Ukrainian Village, Chicago"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Дермань Друга.Троїцька церква та дзвіниця.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/%D0%94%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D1%8C_%D0%94%D1%80%D1%83%D0%B3%D0%B0.%D0%A2%D1%80%D0%BE%D1%97%D1%86%D1%8C%D0%BA%D0%B0_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B0_%D1%82%D0%B0_%D0%B4%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F.jpg/1280px-%D0%94%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D1%8C_%D0%94%D1%80%D1%83%D0%B3%D0%B0.%D0%A2%D1%80%D0%BE%D1%97%D1%86%D1%8C%D0%BA%D0%B0_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B0_%D1%82%D0%B0_%D0%B4%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B5%D1%80%D0%BC%D0%B0%D0%BD%D1%8C_%D0%94%D1%80%D1%83%D0%B3%D0%B0.%D0%A2%D1%80%D0%BE%D1%97%D1%86%D1%8C%D0%BA%D0%B0_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B0_%D1%82%D0%B0_%D0%B4%D0%B7%D0%B2%D1%96%D0%BD%D0%B8%D1%86%D1%8F.jpg",
+     "width": 4000,
+     "height": 3000,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 4.0",
+     "author": "Neovitaha777",
+     "date": "2012-07-11 17:58:40",
+     "description": "Троїцька церква (мур.), с.Дермань,",
+     "categories": [
+      "Holy Trinity church of Derman convent"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "A riverside of Dnieper near the village Yasnohorodka, Ukraine.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/A_riverside_of_Dnieper_near_the_village_Yasnohorodka%2C_Ukraine.jpg/1280px-A_riverside_of_Dnieper_near_the_village_Yasnohorodka%2C_Ukraine.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:A_riverside_of_Dnieper_near_the_village_Yasnohorodka,_Ukraine.jpg",
+     "width": 3620,
+     "height": 2663,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 3.0",
+     "author": "Ввласенко",
+     "date": "2012-08-22 10:58:14",
+     "description": "A riverside of Dnieper near the village Yasnogorodka, Ukraine. 2012",
+     "categories": [
+      "August 2012 in Kyiv Oblast",
+      "Beaches of Kyiv Oblast",
+      "Lake beaches in Ukraine",
+      "Quality images of Ukraine by User:Ввласенко",
+      "Yasnohorodka, Vyshhorod Raion"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Sunrise over the village pond, Ukraine.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Sunrise_over_the_village_pond%2C_Ukraine.jpg/1280px-Sunrise_over_the_village_pond%2C_Ukraine.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Sunrise_over_the_village_pond,_Ukraine.jpg",
+     "width": 3195,
+     "height": 2391,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kiyanka",
+     "date": "2009-08-30 06:23:07",
+     "description": "Sunrise over the village pond, Ukraine",
+     "categories": [
+      "2009 in unidentified regions of Ukraine",
+      "August 2009 in Ukraine",
+      "Ponds in Ukraine",
+      "Sunrises of Ukraine",
+      "Village ponds in Ukraine"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Pavlohradske village, Donetsk region, Ukraine — Село Павлоградське, Донецька область 13.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Pavlohradske_village%2C_Donetsk_region%2C_Ukraine_%E2%80%94_%D0%A1%D0%B5%D0%BB%D0%BE_%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D1%8C%D0%BA%D0%B5%2C_%D0%94%D0%BE%D0%BD%D0%B5%D1%86%D1%8C%D0%BA%D0%B0_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C_13.jpg/1280px-Pavlohradske_village%2C_Donetsk_region%2C_Ukraine_%E2%80%94_%D0%A1%D0%B5%D0%BB%D0%BE_%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D1%8C%D0%BA%D0%B5%2C_%D0%94%D0%BE%D0%BD%D0%B5%D1%86%D1%8C%D0%BA%D0%B0_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C_13.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Pavlohradske_village,_Donetsk_region,_Ukraine_%E2%80%94_%D0%A1%D0%B5%D0%BB%D0%BE_%D0%9F%D0%B0%D0%B2%D0%BB%D0%BE%D0%B3%D1%80%D0%B0%D0%B4%D1%81%D1%8C%D0%BA%D0%B5,_%D0%94%D0%BE%D0%BD%D0%B5%D1%86%D1%8C%D0%BA%D0%B0_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C_13.jpg",
+     "width": 3648,
+     "height": 2736,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 3.0",
+     "author": "Fototraveller",
+     "date": "Taken in May 2018",
+     "description": "Bus stop in Pavlohradske village, Donetsk region, Ukraine.",
+     "categories": [
+      "Bus shelters in Donetsk Oblast",
+      "Bus stops in Donetsk Raion",
+      "Clouds and blue sky in Donetsk Oblast",
+      "Clouds in the Northern Hemisphere in May",
+      "May 2018 Ukraine photographs",
+      "May 2018 in Donetsk Oblast",
+      "Pavlohradske",
+      "Populus in Ukraine",
+      "Public lighting on utility poles in Ukraine",
+      "Shadows of trees in Ukraine"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Autumn in Ukraine. Center of the village of Vytachiv.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Autumn_in_Ukraine._Center_of_the_village_of_Vytachiv.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Autumn_in_Ukraine._Center_of_the_village_of_Vytachiv.jpg",
+     "width": 1109,
+     "height": 860,
+     "mime": "image/jpeg",
+     "license": "CC0",
+     "author": "Terra Inkognita 2000",
+     "date": "2025-10-31 17:12:34",
+     "description": "Autumn in Ukraine. Center of the village of Vytachiv",
+     "categories": [
+      "October 2025 in Ukraine"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Flag of Ukraine Greenwich Village.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Flag_of_Ukraine_Greenwich_Village.jpg/1280px-Flag_of_Ukraine_Greenwich_Village.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Ukraine_Greenwich_Village.jpg",
+     "width": 4608,
+     "height": 2072,
+     "mime": "image/jpeg",
+     "license": "CC BY 4.0",
+     "author": "Kidfly182",
+     "date": "2024-08-14 12:09:10",
+     "description": "Flag of Ukraine in Greenwich Village, Manhattan",
+     "categories": [
+      "2024 in Greenwich Village, Manhattan",
+      "August 2024 in Manhattan, New York City",
+      "Photographs of the national flag of Ukraine"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Flag of Ukraine West Village.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Flag_of_Ukraine_West_Village.jpg/1280px-Flag_of_Ukraine_West_Village.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Ukraine_West_Village.jpg",
+     "width": 3264,
+     "height": 2448,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kidfly182",
+     "date": "Taken on 5 May 2022, 13:56:53",
+     "description": "Flag of Ukraine in the West Village, Manhattan",
+     "categories": [
+      "2022 in the West Village, Manhattan",
+      "Flags of Ukraine in art",
+      "May 2022 in Manhattan, New York City"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Autumn in Ukraine. Center of the village of Vytachiv (2).jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Autumn_in_Ukraine._Center_of_the_village_of_Vytachiv_%282%29.jpg/1280px-Autumn_in_Ukraine._Center_of_the_village_of_Vytachiv_%282%29.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Autumn_in_Ukraine._Center_of_the_village_of_Vytachiv_(2).jpg",
+     "width": 3862,
+     "height": 2902,
+     "mime": "image/jpeg",
+     "license": "CC0",
+     "author": "Terra Inkognita 2000",
+     "date": "2025-10-03",
+     "description": "Autumn in Ukraine. Center of the village of Vytachiv",
+     "categories": [
+      "Autumn in Ukraine"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Village pond, Ukraine.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Village_pond%2C_Ukraine.jpg/1280px-Village_pond%2C_Ukraine.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Village_pond,_Ukraine.jpg",
+     "width": 2380,
+     "height": 3185,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 4.0",
+     "author": "Kiyanka",
+     "date": "2009-08-30 05:55:54",
+     "description": "Village pond, Ukraine",
+     "categories": [
+      "2009 in unidentified regions of Ukraine",
+      "Clouds at sunset in Ukraine",
+      "Jetties in Ukraine",
+      "Orange sunsets of Ukraine",
+      "Pink sunsets of Ukraine",
+      "Ponds in Ukraine"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Ukraine-Volun oblast-Starovigivskij rajon-Milzi village-Church.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Ukraine-Volun_oblast-Starovigivskij_rajon-Milzi_village-Church.jpg/1280px-Ukraine-Volun_oblast-Starovigivskij_rajon-Milzi_village-Church.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Ukraine-Volun_oblast-Starovigivskij_rajon-Milzi_village-Church.jpg",
+     "width": 3648,
+     "height": 2736,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 3.0",
+     "author": "Levchuk Volodymyr ( UAWeBeR )",
+     "date": "2008-04-27",
+     "description": "Church in Milzi village in Volun oblast ( Ukraine ).",
+     "categories": [
+      "Saint Onuphrius church, Myltsi"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Village Redkivka, Chernihiv Raion, Ukraine 06.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Village_Redkivka%2C_Chernihiv_Raion%2C_Ukraine_06.jpg/1280px-Village_Redkivka%2C_Chernihiv_Raion%2C_Ukraine_06.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Village_Redkivka,_Chernihiv_Raion,_Ukraine_06.jpg",
+     "width": 2340,
+     "height": 3120,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 4.0",
+     "author": "Nickispeaki",
+     "date": "2021-03-26 10:59:40",
+     "description": "Village Redkivka, Chernihiv Raion, Ukraine",
+     "categories": [
+      "Borzdna",
+      "Bridges in Chernihiv Oblast",
+      "March 2021 in Chernihiv Oblast",
+      "Redkivka, Ripky Raion",
+      "Roads in Chernihiv Oblast"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Veresoch DSCN7762 03.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Veresoch_DSCN7762_03.jpg/1280px-Veresoch_DSCN7762_03.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Veresoch_DSCN7762_03.jpg",
+     "width": 4000,
+     "height": 3000,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 4.0",
+     "author": "Nickispeaki",
+     "date": "2016-06-13 15:37:04",
+     "description": "v. Veresoch, Kulykivka Raion , Chernihiv Oblast , Ukraine",
+     "categories": [
+      "Buildings in Ukraine photographed in 2016",
+      "Gazebos in Chernihiv Oblast",
+      "June 2016 in Chernihiv Oblast",
+      "Pump rooms in Ukraine",
+      "Veresoch, village",
+      "Whitewashed tree trunks in Ukraine",
+      "Wooden architecture in Chernihiv Oblast"
+     ]
+    }
+   ],
+   "openverse": [
+    {
+     "source": "Openverse / wikimedia",
+     "title": "Kazantip in Ukraine, village Popovka",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Kazantip_in_Ukraine%2C_village_Popovka.jpg",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=16226734",
+     "width": 1480,
+     "height": 2000,
+     "license": "BY 2.0",
+     "author": "Diana",
+     "tags": []
+    },
+    {
+     "source": "Openverse / flickr",
+     "title": "During the 50 days of this war, Ukraine became a hero for the whole free world - address by President Volodymyr Zelenskyy.",
+     "url": "https://live.staticflickr.com/65535/52003939977_27eaf0f0fa_b.jpg",
+     "page": "https://www.flickr.com/photos/165930373@N06/52003939977",
+     "width": 1024,
+     "height": 683,
+     "license": "CC0 1.0",
+     "author": "President Of Ukraine",
+     "tags": [
+      "kyiv",
+      "presidentvolodymyrzelenskyy",
+      "stoprussianaggression",
+      "ukraine",
+      "zelenskyy"
+     ]
+    },
+    {
+     "source": "Openverse / flickr",
+     "title": "Speech by the President of Ukraine in the National Assembly of the Republic of Korea.",
+     "url": "https://live.staticflickr.com/65535/51997465330_7d15d3767a_b.jpg",
+     "page": "https://www.flickr.com/photos/165930373@N06/51997465330",
+     "width": 1024,
+     "height": 683,
+     "license": "CC0 1.0",
+     "author": "President Of Ukraine",
+     "tags": [
+      "kyiv",
+      "presidentvolodymyrzelenskyy",
+      "southkorea",
+      "stoprussianaggression",
+      "ukraine",
+      "zelenskyy"
+     ]
+    },
+    {
+     "source": "Openverse / flickr",
+     "title": "Speech by President of Ukraine Volodymyr Zelenskyy in the Australian Parliament.",
+     "url": "https://live.staticflickr.com/65535/51972996846_d0d674186a_b.jpg",
+     "page": "https://www.flickr.com/photos/165930373@N06/51972996846",
+     "width": 1024,
+     "height": 683,
+     "license": "CC0 1.0",
+     "author": "President Of Ukraine",
+     "tags": [
+      "australia",
+      "kyiv",
+      "presidentvolodymyrzelenskyy",
+      "ukraine",
+      "zelenskyy"
+     ]
+    },
+    {
+     "source": "Openverse / flickr",
+     "title": "We are working to make the whole world friends of Ukraine - address by President Volodymyr Zelenskyy.",
+     "url": "https://live.staticflickr.com/65535/51951260039_585cbcb4db_b.jpg",
+     "page": "https://www.flickr.com/photos/165930373@N06/51951260039",
+     "width": 1024,
+     "height": 683,
+     "license": "CC0 1.0",
+     "author": "President Of Ukraine",
+     "tags": [
+      "closetheskyoverukraine",
+      "kyiv",
+      "presidentvolodymyrzelenskyy",
+      "ukraine",
+      "zelenskyy"
+     ]
+    },
+    {
+     "source": "Openverse / flickr",
+     "title": "8 Chust-Bohdan (3)",
+     "url": "https://live.staticflickr.com/2393/1571161813_ee3b9598f5_b.jpg",
+     "page": "https://www.flickr.com/photos/17997014@N00/1571161813",
+     "width": 1024,
+     "height": 768,
+     "license": "BY-SA 2.0",
+     "author": "TijsB",
+     "tags": [
+      "bohdan",
+      "chust",
+      "gayfamily",
+      "holidays",
+      "karpaty",
+      "market",
+      "river",
+      "swimming",
+      "ukraine"
+     ]
+    },
+    {
+     "source": "Openverse / flickr",
+     "title": "Soul of Ukraine",
+     "url": "https://live.staticflickr.com/65535/52420820366_05af0c7440_b.jpg",
+     "page": "https://www.flickr.com/photos/35693660@N03/52420820366",
+     "width": 1024,
+     "height": 1024,
+     "license": "CC0 1.0",
+     "author": "Don Komarechka",
+     "tags": [
+      "blue",
+      "fluorescence",
+      "ink",
+      "istandwithukraine",
+      "lumix",
+      "lumixs1r",
+      "macro",
+      "milk",
+      "physics",
+      "s1r"
+     ]
+    },
+    {
+     "source": "Openverse / flickr",
+     "title": "Against ALL Wars !",
+     "url": "https://live.staticflickr.com/65535/51923609891_bc629ea1d4_b.jpg",
+     "page": "https://www.flickr.com/photos/59952459@N08/51923609891",
+     "width": 1024,
+     "height": 576,
+     "license": "BY-SA 2.0",
+     "author": "alisdare1",
+     "tags": [
+      "activist",
+      "allwars",
+      "demonstration",
+      "gaza",
+      "iraq",
+      "london",
+      "peace",
+      "protest",
+      "syria",
+      "ukraine"
+     ]
+    },
+    {
+     "source": "Openverse / flickr",
+     "title": "Mityaevo Solar Park",
+     "url": "https://live.staticflickr.com/8494/8450280902_a99f25c3af_b.jpg",
+     "page": "https://www.flickr.com/photos/92075126@N04/8450280902",
+     "width": 1000,
+     "height": 648,
+     "license": "BY-SA 2.0",
+     "author": "Activ Solar",
+     "tags": [
+      "above",
+      "activsolar",
+      "aerial",
+      "aerialphotography",
+      "aerialpics",
+      "aerialpictures",
+      "aerials",
+      "aerialtaggers",
+      "airphotographers",
+      "alternativeenergie"
+     ]
+    },
+    {
+     "source": "Openverse / flickr",
+     "title": "Niculitel - Palaeo-Christian crypt of Zotikos, Attalos, Kamasis and Philippos and 4th century basilica",
+     "url": "https://live.staticflickr.com/1958/30571932317_e9735099ef_b.jpg",
+     "page": "https://www.flickr.com/photos/9019841@N08/30571932317",
+     "width": 1024,
+     "height": 680,
+     "license": "BY 2.0",
+     "author": "fusion-of-horizons",
+     "tags": [
+      "archaeological",
+      "archaeology",
+      "architecture",
+      "arheologic",
+      "arhitectura",
+      "arhitectură",
+      "arhitecturu0103",
+      "attalos",
+      "basilica",
+      "bazilica"
+     ]
+    },
+    {
+     "source": "Openverse / flickr",
+     "title": "Niculitel - Palaeo-Christian crypt of Zotikos, Attalos, Kamasis and Philippos and 4th century basilica",
+     "url": "https://live.staticflickr.com/1915/30571930837_d6ffe436f9_b.jpg",
+     "page": "https://www.flickr.com/photos/9019841@N08/30571930837",
+     "width": 1024,
+     "height": 680,
+     "license": "BY 2.0",
+     "author": "fusion-of-horizons",
+     "tags": [
+      "archaeological",
+      "archaeology",
+      "architecture",
+      "arheologic",
+      "arhitectura",
+      "arhitectură",
+      "arhitecturu0103",
+      "attalos",
+      "basilica",
+      "bazilica"
+     ]
+    },
+    {
+     "source": "Openverse / flickr",
+     "title": "Niculitel - Palaeo-Christian crypt of Zotikos, Attalos, Kamasis and Philippos and 4th century basilica",
+     "url": "https://live.staticflickr.com/1940/30571931307_447a014b42_b.jpg",
+     "page": "https://www.flickr.com/photos/9019841@N08/30571931307",
+     "width": 1024,
+     "height": 680,
+     "license": "BY 2.0",
+     "author": "fusion-of-horizons",
+     "tags": [
+      "archaeological",
+      "archaeology",
+      "architecture",
+      "arheologic",
+      "arhitectura",
+      "arhitectură",
+      "arhitecturu0103",
+      "attalos",
+      "basilica",
+      "bazilica"
+     ]
+    },
+    {
+     "source": "Openverse / flickr",
+     "title": "'Russian warship go f*** yourself!'",
+     "url": "https://live.staticflickr.com/65535/51946763355_224c26dc8b_b.jpg",
+     "page": "https://www.flickr.com/photos/9019841@N08/51946763355",
+     "width": 1024,
+     "height": 521,
+     "license": "BY 2.0",
+     "author": "fusion-of-horizons",
+     "tags": [
+      "adolphhitler",
+      "anschlus",
+      "blacksea",
+      "blackseafleet",
+      "blood",
+      "bosphrus",
+      "brutality",
+      "colonialism",
+      "dictatorship",
+      "duplicity"
+     ]
+    },
+    {
+     "source": "Openverse / flickr",
+     "title": "8 Chust-Bohdan (2)",
+     "url": "https://live.staticflickr.com/2032/1572051922_15ede8b713_b.jpg",
+     "page": "https://www.flickr.com/photos/17997014@N00/1572051922",
+     "width": 1024,
+     "height": 768,
+     "license": "BY-SA 2.0",
+     "author": "TijsB",
+     "tags": [
+      "bohdan",
+      "chust",
+      "gayfamily",
+      "holidays",
+      "karpaty",
+      "market",
+      "river",
+      "swimming",
+      "ukraine"
+     ]
+    },
+    {
+     "source": "Openverse / wikimedia",
+     "title": "Abandoned village near Chernobyl",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/13/Abandoned_village_near_Chernobyl.jpg",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=12354",
+     "width": 730,
+     "height": 514,
+     "license": "BY-SA 3.0",
+     "author": "author: slawojar 小山",
+     "tags": []
+    }
+   ],
+   "errors": []
+  },
+  {
+   "q": "Galicia peasants",
+   "type": "bitmap",
+   "commons": [
+    {
+     "source": "Wikimedia Commons",
+     "title": "Rabacja galicyjska a powstanie krakowskie.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Rabacja_galicyjska_a_powstanie_krakowskie.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Rabacja_galicyjska_a_powstanie_krakowskie.jpg",
+     "width": 866,
+     "height": 515,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 4.0",
+     "author": "D T G",
+     "date": "2019-04-29 18:47:48",
+     "description": "1846: Galician slaughter (red) in relation to Kraków Uprising (blue), based on [1] , background File:Галичина1800.jpg",
+     "categories": [
+      "Old maps of Galicia (Central Europe)",
+      "Peasant Uprising of 1846"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Baeurn und Handelsjude.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Baeurn_und_Handelsjude.jpg/1280px-Baeurn_und_Handelsjude.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Baeurn_und_Handelsjude.jpg",
+     "width": 2250,
+     "height": 1600,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "E. Weigand X.A.",
+     "date": "1895",
+     "description": "Types from Galicia and Bukovina. Peasants and a Jewish merchant.",
+     "categories": [
+      "Bibliothek der Unterhaltung und des Wissens",
+      "Jewish people of Ukraine",
+      "Jewish people of Ukraine in art",
+      "Jews of Galicia (Central Europe)",
+      "Judaism in Ivano-Frankivsk Oblast"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Galician slaughter in 1846.PNG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/42/Galician_slaughter_in_1846.PNG",
+     "page": "https://commons.wikimedia.org/wiki/File:Galician_slaughter_in_1846.PNG",
+     "width": 1206,
+     "height": 936,
+     "mime": "image/png",
+     "license": "Public domain",
+     "author": "Jan Nepomuk Lewicki",
+     "date": "before 1871 date QS:P571,+1871-00-00T00:00:00Z/7,P1326,+187…",
+     "description": "",
+     "categories": [
+      "History of Austria",
+      "History of Galicia (Central Europe)",
+      "Jan Nepomucen Lewicki",
+      "Massacres in Poland",
+      "Massacres in art",
+      "Noble families of Galicia (Central Europe)",
+      "Paintings in the Polish Army Museum",
+      "Peasant Uprising of 1846",
+      "Peasants in 19th century art"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Mary's Embrace - Poland's Resurrection.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Mary%27s_Embrace_-_Poland%27s_Resurrection.jpg/1280px-Mary%27s_Embrace_-_Poland%27s_Resurrection.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Mary%27s_Embrace_-_Poland%27s_Resurrection.jpg",
+     "width": 3927,
+     "height": 5907,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 4.0",
+     "author": "Unidentified painter",
+     "date": "15 September 2019, 16:40:11",
+     "description": "Gdów Cemetery Chapel Altar (1844), with sculpture (rising Polish Eagle) and painting (Mother Mary comforting 'imaginary' Jesus before his resurrection, portrayed by the 'Crown of Thorns' in her hand) perhaps reflecting aspirations at the time for a free and independent Poland. From the writing on a…",
+     "categories": [
+      "19th-century portrait paintings of men, artist, location and year missing",
+      "Altars in Poland",
+      "Crown of Thorns",
+      "Gdów Cemetery Chapel",
+      "Historical coats of arms of Poland",
+      "History of Galicia (Central Europe)",
+      "Insurgents crosses in Poland",
+      "Kraków Uprising",
+      "Ludwik Kusionowicz",
+      "Paintings of Virgin Mary in Poland"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Forcarei 02-05.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Forcarei_02-05.JPG/1280px-Forcarei_02-05.JPG",
+     "page": "https://commons.wikimedia.org/wiki/File:Forcarei_02-05.JPG",
+     "width": 4272,
+     "height": 2848,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 3.0",
+     "author": "P.Lameiro",
+     "date": "2010-12-06",
+     "description": "Monumento á Muller Labrega, en Forcarei (Pontevedra) (autor: Maxín Picallo, 2003)",
+     "categories": [
+      "2010 in Forcarei",
+      "Maxín Picallo",
+      "Sculptures in Forcarei",
+      "Statues of cows in Galicia (Spain)",
+      "Statues of peasants in Spain"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Galician slaughter - General Map.PNG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Galician_slaughter_-_General_Map.PNG",
+     "page": "https://commons.wikimedia.org/wiki/File:Galician_slaughter_-_General_Map.PNG",
+     "width": 1005,
+     "height": 526,
+     "mime": "image/png",
+     "license": "Public domain",
+     "author": "Rand McNally World Atlas",
+     "date": "1897",
+     "description": "Galician slaughter - General Map",
+     "categories": [
+      "1846 in Poland",
+      "Maps of San",
+      "Old maps of Galicia (Central Europe)",
+      "Peasant revolts"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Gdów Cemetery 115 - Adam Grażyński.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Gd%C3%B3w_Cemetery_115_-_Adam_Gra%C5%BCy%C5%84ski.jpg/1280px-Gd%C3%B3w_Cemetery_115_-_Adam_Gra%C5%BCy%C5%84ski.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Gd%C3%B3w_Cemetery_115_-_Adam_Gra%C5%BCy%C5%84ski.jpg",
+     "width": 3123,
+     "height": 4696,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 4.0",
+     "author": "Scotch Mist",
+     "date": "2019-09-13 15:11:41",
+     "description": "Gdów Cemetery (\"Cmentarz\") is adjacent to the field where the historic Battle of Gdów took place on 26 February 1846 and in which Polish 'insurgents', under the command of the absent Colonel Suchorzewski, fought for independence from Austria in the only battle of the Kraków Uprising . This Uprising…",
+     "categories": [
+      "Cemetery in Gdów",
+      "History of Galicia (Central Europe)",
+      "Sculptures of crying angels"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "En pleno agosto.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/En_pleno_agosto.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:En_pleno_agosto.jpg",
+     "width": 515,
+     "height": 722,
+     "mime": "image/jpeg",
+     "license": "Public domain",
+     "author": "Alfredo Souto",
+     "date": "1922-08-20",
+     "description": "En pleno agosto. Aldeana gallega",
+     "categories": [
+      "1922 paintings of peasant women",
+      "Alfredo Souto Cuero",
+      "Art works in Blanco y Negro",
+      "Blanco y Negro, 1922",
+      "People in Galicia (Spain) in art"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Gdow Cemetery 45.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Gdow_Cemetery_45.jpg/1280px-Gdow_Cemetery_45.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Gdow_Cemetery_45.jpg",
+     "width": 5728,
+     "height": 2864,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 4.0",
+     "author": "Scotch Mist",
+     "date": "2016-07-05 08:11:55",
+     "description": "Gdów Cemetery (\"Cmentarz\") is adjacent to the field where the historic Battle of Gdów took place on 26 February 1846 and in which Polish 'insurgents', under the command of the absent Colonel Suchorzewski, fought for independence from Austria in the only battle of the Kraków Uprising . This Uprising…",
+     "categories": [
+      "Gdów Cemetery Chapel",
+      "History of Galicia (Central Europe)",
+      "Kusionowicz family"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Gdow Cemetery 60.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Gdow_Cemetery_60.jpg/1280px-Gdow_Cemetery_60.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Gdow_Cemetery_60.jpg",
+     "width": 4839,
+     "height": 3627,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 4.0",
+     "author": "Scotch Mist",
+     "date": "2018-09-19",
+     "description": "Gdów Cemetery (\"Cmentarz\") is adjacent to the field where the historic Battle of Gdów took place on 26 February 1846 and in which Polish 'insurgents', under the command of the absent Colonel Suchorzewski, fought for independence from Austria in the only battle of the Kraków Uprising . This Uprising…",
+     "categories": [
+      "Gdów Cemetery Chapel",
+      "History of Galicia (Central Europe)",
+      "Kusionowicz family"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Gdow Cemetery 2022 35 - Uprising Monument 1846.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Gdow_Cemetery_2022_35_-_Uprising_Monument_1846.jpg/1280px-Gdow_Cemetery_2022_35_-_Uprising_Monument_1846.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Gdow_Cemetery_2022_35_-_Uprising_Monument_1846.jpg",
+     "width": 3000,
+     "height": 4512,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 4.0",
+     "author": "Scotch Mist",
+     "date": "2022-03-26 12:28:44",
+     "description": "Gdów Cemetery (\"Cmentarz\") is adjacent to the field where the historic Battle of Gdów took place on 26 February 1846 and in which Polish 'insurgents', under the command of the absent Colonel Suchorzewski, fought for independence from Austria in the only battle of the Kraków Uprising . This Uprising…",
+     "categories": [
+      "Battle of Gdów 1846 Monument",
+      "History of Galicia (Central Europe)",
+      "Sculptures in Lesser Poland Voivodeship"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Gdow Cemetery 65.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Gdow_Cemetery_65.jpg/1280px-Gdow_Cemetery_65.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Gdow_Cemetery_65.jpg",
+     "width": 3360,
+     "height": 5055,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 4.0",
+     "author": "Scotch Mist",
+     "date": "2018-09-19",
+     "description": "Restored Statue of Mary at the grave of Sylwester Kusionowicz (1828-1877). Gdów Cemetery (\"Cmentarz\") is adjacent to the field where the historic Battle of Gdów took place on 26 February 1846 and in which Polish 'insurgents', under the command of the absent Colonel Suchorzewski, fought for independ…",
+     "categories": [
+      "History of Galicia (Central Europe)",
+      "Stehlík (surname)",
+      "Sylwester Kusionowicz grave, Gdów cemetery"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Gdow Cemetery 68.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Gdow_Cemetery_68.jpg/1280px-Gdow_Cemetery_68.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Gdow_Cemetery_68.jpg",
+     "width": 3597,
+     "height": 5401,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 4.0",
+     "author": "Scotch Mist",
+     "date": "2018-09-19",
+     "description": "Restored Statue of Mary at the grave of Sylwester Kusionowicz (1828-1877). Gdów Cemetery (\"Cmentarz\") is adjacent to the field where the historic Battle of Gdów took place on 26 February 1846 and in which Polish 'insurgents', under the command of the absent Colonel Suchorzewski, fought for independ…",
+     "categories": [
+      "History of Galicia (Central Europe)",
+      "Stehlík (surname)",
+      "Sylwester Kusionowicz grave, Gdów cemetery"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Gdow Cemetery 70.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Gdow_Cemetery_70.jpg/1280px-Gdow_Cemetery_70.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Gdow_Cemetery_70.jpg",
+     "width": 3802,
+     "height": 5721,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 4.0",
+     "author": "Scotch Mist",
+     "date": "2018-09-19",
+     "description": "Gdów Cemetery Chapel Bell. Gdów Cemetery (\"Cmentarz\") is adjacent to the field where the historic Battle of Gdów took place on 26 February 1846 and in which Polish 'insurgents', under the command of the absent Colonel Suchorzewski, fought for independence from Austria in the only battle of the Krak…",
+     "categories": [
+      "Gdów Cemetery Chapel",
+      "History of Galicia (Central Europe)"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Gdow Cemetery 2022 01.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Gdow_Cemetery_2022_01.jpg/1280px-Gdow_Cemetery_2022_01.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Gdow_Cemetery_2022_01.jpg",
+     "width": 3000,
+     "height": 4512,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 4.0",
+     "author": "Scotch Mist",
+     "date": "2022-03-26 11:18:35",
+     "description": "Gdów Cemetery (\"Cmentarz\") is adjacent to the field where the historic Battle of Gdów took place on 26 February 1846 and in which Polish 'insurgents', under the command of the absent Colonel Suchorzewski, fought for independence from Austria in the only battle of the Kraków Uprising . This Uprising…",
+     "categories": [
+      "History of Galicia (Central Europe)",
+      "Kusionowicz family",
+      "Sculptures in Lesser Poland Voivodeship",
+      "Sylwester Kusionowicz grave, Gdów cemetery"
+     ]
+    }
+   ],
+   "openverse": [
+    {
+     "source": "Openverse / wikimedia",
+     "title": "Gdow Cemetery 12",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Gdow_Cemetery_12.jpg",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=43085699",
+     "width": 3780,
+     "height": 5684,
+     "license": "BY-SA 4.0",
+     "author": "Scotch Mist",
+     "tags": []
+    },
+    {
+     "source": "Openverse / wikimedia",
+     "title": "File:Battle of Gdow Painting.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Battle_of_Gdow_Painting.jpg",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=51540906",
+     "width": 5168,
+     "height": 3456,
+     "license": "BY-SA 4.0",
+     "author": "Scotch Mist",
+     "tags": []
+    },
+    {
+     "source": "Openverse / wikimedia",
+     "title": "Gdow Cemetery 65",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Gdow_Cemetery_65.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "page": "https://commons.wikimedia.org/wiki/Special:Redirect/page/73651106",
+     "width": 3360,
+     "height": 5055,
+     "license": "BY-SA 4.0",
+     "author": "Scotch Mist",
+     "tags": []
+    },
+    {
+     "source": "Openverse / wikimedia",
+     "title": "Portrait of Father Ludwik Kusionowicz (Painted 19th Century)",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Gdow_Church_13.jpg",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=51545340",
+     "width": 3780,
+     "height": 3748,
+     "license": "BY-SA 4.0",
+     "author": "Unidentified painter",
+     "tags": []
+    },
+    {
+     "source": "Openverse / wikimedia",
+     "title": "Poland 2025 104 Gdow Cemetery",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Poland_2025_104_Gdow_Cemetery.jpg",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=186685615",
+     "width": 4350,
+     "height": 2175,
+     "license": "BY-SA 4.0",
+     "author": "Scotch Mist",
+     "tags": []
+    },
+    {
+     "source": "Openverse / wikimedia",
+     "title": "Gdow Cemetery 2022 02",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Gdow_Cemetery_2022_02.jpg",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=122829202",
+     "width": 2413,
+     "height": 3629,
+     "license": "BY-SA 4.0",
+     "author": "Scotch Mist",
+     "tags": []
+    },
+    {
+     "source": "Openverse / wikimedia",
+     "title": "Gdow Cemetery 2022 24",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/Gdow_Cemetery_2022_24.jpg",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=122829234",
+     "width": 2393,
+     "height": 3597,
+     "license": "BY-SA 4.0",
+     "author": "Scotch Mist",
+     "tags": []
+    },
+    {
+     "source": "Openverse / wikimedia",
+     "title": "File:Gdow Church 06.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Gdow_Church_06.jpg",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=51544353",
+     "width": 5069,
+     "height": 3372,
+     "license": "BY-SA 4.0",
+     "author": "Scotch Mist",
+     "tags": []
+    },
+    {
+     "source": "Openverse / wikimedia",
+     "title": "Gdow Cemetery 63",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/7/77/Gdow_Cemetery_63.jpg",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=73651105",
+     "width": 5695,
+     "height": 2848,
+     "license": "BY-SA 4.0",
+     "author": "Scotch Mist",
+     "tags": []
+    },
+    {
+     "source": "Openverse / wikimedia",
+     "title": "Gdow Cemetery 2022 32",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Gdow_Cemetery_2022_32.jpg",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=122829252",
+     "width": 2732,
+     "height": 4100,
+     "license": "BY-SA 4.0",
+     "author": "Scotch Mist",
+     "tags": []
+    },
+    {
+     "source": "Openverse / wikimedia",
+     "title": "Gdow Cemetery 2022 14",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Gdow_Cemetery_2022_14.jpg",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=122829218",
+     "width": 3000,
+     "height": 4512,
+     "license": "BY-SA 4.0",
+     "author": "Scotch Mist",
+     "tags": []
+    },
+    {
+     "source": "Openverse / wikimedia",
+     "title": "Gdow Church - Kosciol 16",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Gdow_Church_-_Kosciol_16.jpg",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=43045520",
+     "width": 4000,
+     "height": 6016,
+     "license": "BY-SA 4.0",
+     "author": "Scotch Mist",
+     "tags": []
+    },
+    {
+     "source": "Openverse / wikimedia",
+     "title": "Gdow 37 - Wikarowka",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Gdow_37_-_Wikarowka.jpg",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=52236644",
+     "width": 1216,
+     "height": 1294,
+     "license": "BY-SA 4.0",
+     "author": "Scotch Mist",
+     "tags": []
+    },
+    {
+     "source": "Openverse / wikimedia",
+     "title": "File:Gdow Church 03.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Gdow_Church_03.jpg",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=51544348",
+     "width": 3706,
+     "height": 5577,
+     "license": "BY-SA 4.0",
+     "author": "Scotch Mist",
+     "tags": []
+    },
+    {
+     "source": "Openverse / wikimedia",
+     "title": "Gdow Church - Kosciol 21",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Gdow_Church_-_Kosciol_21.jpg",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=43046168",
+     "width": 3706,
+     "height": 5587,
+     "license": "BY-SA 4.0",
+     "author": "Scotch Mist",
+     "tags": []
+    }
+   ],
+   "errors": []
+  },
+  {
+   "q": "Volyn map",
+   "type": "bitmap",
+   "commons": [
+    {
+     "source": "Wikimedia Commons",
+     "title": "Volyn Ukraine.png",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Volyn_Ukraine.png/1280px-Volyn_Ukraine.png",
+     "page": "https://commons.wikimedia.org/wiki/File:Volyn_Ukraine.png",
+     "width": 8002,
+     "height": 4500,
+     "mime": "image/png",
+     "license": "CC BY-SA 4.0",
+     "author": "Franky Jesse Adair",
+     "date": "2022-05-21",
+     "description": "Shuttle Radar Topography Mission (SRTM) data collected from USGS's EarthExplorer and used within ArcGIS Pro to produce an elevation-hydrology map for Volyn province, Ukraine. The final output has been converted to an SVG using Adobe Illustrator.",
+     "categories": [
+      "Maps of Volyn Oblast",
+      "Topographic maps of the hydrology of Ukraine"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Volyn Oblast 2020 subdivisions.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Volyn_Oblast_2020_subdivisions.jpg/1280px-Volyn_Oblast_2020_subdivisions.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Volyn_Oblast_2020_subdivisions.jpg",
+     "width": 1410,
+     "height": 997,
+     "mime": "image/jpeg",
+     "license": "CC BY 4.0",
+     "author": "Ministry of Territorial Development, Ukraine",
+     "date": "2020",
+     "description": "Subdivisions of Volyn Oblast, as adopted by the Verkhovna Rada on 17 July 2020. Work of the Ministry of Territorial Development, available as CC-BY 4.0. Raion borders and centers are shown in red, borders of united territorial communities are shown in white.",
+     "categories": [
+      "Maps of Volyn Oblast"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Volyn-Region-Map-very-smal.png",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Volyn-Region-Map-very-smal.png",
+     "page": "https://commons.wikimedia.org/wiki/File:Volyn-Region-Map-very-smal.png",
+     "width": 600,
+     "height": 646,
+     "mime": "image/png",
+     "license": "CC BY-SA 3.0",
+     "author": "Alex756 ( talk ) ( Uploads )",
+     "date": "9 March 2004 (original upload date)",
+     "description": "detailed map of Volyn region 600px X 646px, by User:Alex756",
+     "categories": [
+      "Maps of Volyn Oblast"
+     ]
+    },
     {
      "source": "Wikimedia Commons",
      "title": "Volyn Governorate (1913).png",
@@ -336,6 +1496,23 @@
      "categories": [
       "Atlas of the Russian Empire (1913)",
       "Maps of Volyn Governorate"
+     ]
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "Volyn - ethnographical region in Ukraine.jpg",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Volyn_-_ethnographical_region_in_Ukraine.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Volyn_-_ethnographical_region_in_Ukraine.jpg",
+     "width": 1099,
+     "height": 686,
+     "mime": "image/jpeg",
+     "license": "CC BY-SA 4.0",
+     "author": "Oksana Kosmina",
+     "date": "2014-10-14",
+     "description": "Volyn - ethnographical region in Ukraine",
+     "categories": [
+      "Ethnographical regional maps of Ukraine",
+      "Volyn Governorate"
      ]
     },
     {
@@ -357,19 +1534,19 @@
     },
     {
      "source": "Wikimedia Commons",
-     "title": "Atlas of Russian Empire (1800). Volyn governorate.jpg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Atlas_of_Russian_Empire_%281800%29._Volyn_governorate.jpg/1280px-Atlas_of_Russian_Empire_%281800%29._Volyn_governorate.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Atlas_of_Russian_Empire_(1800)._Volyn_governorate.jpg",
-     "width": 8858,
-     "height": 7168,
-     "mime": "image/jpeg",
+     "title": "Volyn oblast detail map.png",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Volyn_oblast_detail_map.png",
+     "page": "https://commons.wikimedia.org/wiki/File:Volyn_oblast_detail_map.png",
+     "width": 205,
+     "height": 210,
+     "mime": "image/png",
      "license": "Public domain",
-     "author": "Александр Михайлович Вильбрехт",
-     "date": "1800",
-     "description": "Российский атлас \"Из сорока трех карт состоящий и на сорок одну губернию империю разделяющий\" (1800). Лист 18. Волынская губерния",
+     "author": "The original uploader was ChrisO at English Wikipedia .",
+     "date": "18 April 2005 (original upload date)",
+     "description": "Map of en:Volyn Oblast , en:Ukraine Adapted from http://www.un.org/Depts/Cartographic/map/profile/ukraine.pdf",
      "categories": [
-      "Atlas of the Russian Empire (1800)",
-      "Maps of Volyn Governorate"
+      "Derivatives of UN maps",
+      "Maps of Volyn Oblast"
      ]
     },
     {
@@ -385,25 +1562,6 @@
      "date": "2013-10-15 15:58:51",
      "description": "Частка чеськомовного населення у повітах Волинської губернії за даними перепису 1897 р.",
      "categories": [
-      "Maps of Volyn Governorate"
-     ]
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "Grodenskaia, Volinskaia and obl. Belostokskaia Governorate map (1808).jpg",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Grodenskaia%2C_Volinskaia_and_obl._Belostokskaia_Governorate_map_%281808%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Grodenskaia,_Volinskaia_and_obl._Belostokskaia_Governorate_map_(1808).jpg",
-     "width": 1146,
-     "height": 912,
-     "mime": "image/jpeg",
-     "license": "Public domain",
-     "author": "Unknown author Unknown author",
-     "date": "1808",
-     "description": "Grodenskaia, Volinskaia Governorate and obl. Belostokskaia",
-     "categories": [
-      "1808 maps of Russia",
-      "Maps of Białystok Oblast (1807-1842)",
-      "Maps of Grodno Governorate",
       "Maps of Volyn Governorate"
      ]
     },
@@ -441,22 +1599,6 @@
     },
     {
      "source": "Wikimedia Commons",
-     "title": "Jews Volyn government 1897.PNG",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Jews_Volyn_government_1897.PNG",
-     "page": "https://commons.wikimedia.org/wiki/File:Jews_Volyn_government_1897.PNG",
-     "width": 413,
-     "height": 308,
-     "mime": "image/png",
-     "license": "CC BY-SA 3.0",
-     "author": "Tovel",
-     "date": "2013-10-15 15:58:56",
-     "description": "Частка єврейськомовного населення у повітах Волинської губернії за даними перепису 1897 р.",
-     "categories": [
-      "Maps of Volyn Governorate"
-     ]
-    },
-    {
-     "source": "Wikimedia Commons",
      "title": "1897 Gov Volyn ethno.jpg",
      "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/1897_Gov_Volyn_ethno.jpg",
      "page": "https://commons.wikimedia.org/wiki/File:1897_Gov_Volyn_ethno.jpg",
@@ -475,19 +1617,18 @@
     },
     {
      "source": "Wikimedia Commons",
-     "title": "Germans Volyn government 1897.PNG",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Germans_Volyn_government_1897.PNG",
-     "page": "https://commons.wikimedia.org/wiki/File:Germans_Volyn_government_1897.PNG",
+     "title": "Jews Volyn government 1897.PNG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Jews_Volyn_government_1897.PNG",
+     "page": "https://commons.wikimedia.org/wiki/File:Jews_Volyn_government_1897.PNG",
      "width": 413,
-     "height": 310,
+     "height": 308,
      "mime": "image/png",
      "license": "CC BY-SA 3.0",
      "author": "Tovel",
-     "date": "2013-10-15 15:58:53",
-     "description": "Частка німецькомовного населення у повітах Волинської губернії за даними перепису 1897 р.",
+     "date": "2013-10-15 15:58:56",
+     "description": "Частка єврейськомовного населення у повітах Волинської губернії за даними перепису 1897 р.",
      "categories": [
-      "Maps of Volyn Governorate",
-      "Volhynia Germans"
+      "Maps of Volyn Governorate"
      ]
     },
     {
@@ -511,740 +1652,392 @@
     },
     {
      "source": "Wikimedia Commons",
-     "title": "Volyn - ethnographical region in Ukraine.jpg",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Volyn_-_ethnographical_region_in_Ukraine.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Volyn_-_ethnographical_region_in_Ukraine.jpg",
-     "width": 1099,
-     "height": 686,
-     "mime": "image/jpeg",
-     "license": "CC BY-SA 4.0",
-     "author": "Oksana Kosmina",
-     "date": "2014-10-14",
-     "description": "Volyn - ethnographical region in Ukraine",
-     "categories": [
-      "Ethnographical regional maps of Ukraine",
-      "Volyn Governorate"
-     ]
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "Volhynian governorate 1820.jpg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Volhynian_governorate_1820.jpg/1280px-Volhynian_governorate_1820.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Volhynian_governorate_1820.jpg",
-     "width": 4698,
-     "height": 4706,
-     "mime": "image/jpeg",
-     "license": "Public domain",
-     "author": "Пядышев Василий Петрович",
-     "date": "1820",
-     "description": "Volhynian governorate",
-     "categories": [
-      "1820 maps of Russia",
-      "Geographical Atlas of the Russian Empire, the Kingdom of Poland, and the Grand Duchy of Finland (1820–1827)",
-      "Maps of Volyn Governorate"
-     ]
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "LiteracyVolynGovernorate1897.PNG",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/LiteracyVolynGovernorate1897.PNG",
-     "page": "https://commons.wikimedia.org/wiki/File:LiteracyVolynGovernorate1897.PNG",
-     "width": 408,
-     "height": 305,
+     "title": "Germans Volyn government 1897.PNG",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/44/Germans_Volyn_government_1897.PNG",
+     "page": "https://commons.wikimedia.org/wiki/File:Germans_Volyn_government_1897.PNG",
+     "width": 413,
+     "height": 310,
      "mime": "image/png",
      "license": "CC BY-SA 3.0",
      "author": "Tovel",
-     "date": "2013-10-05 19:26:29",
-     "description": "Literacy rate in counties of Volhynia Governorate, 1897 census",
+     "date": "2013-10-15 15:58:53",
+     "description": "Частка німецькомовного населення у повітах Волинської губернії за даними перепису 1897 р.",
      "categories": [
-      "Education in Volyn Oblast",
       "Maps of Volyn Governorate",
-      "Maps of the Russian Empire Census"
+      "Volhynia Germans"
      ]
     },
     {
      "source": "Wikimedia Commons",
-     "title": "Map of Volhynian Namestnichestvo 1796 (small atlas).jpg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Map_of_Volhynian_Namestnichestvo_1796_%28small_atlas%29.jpg/1280px-Map_of_Volhynian_Namestnichestvo_1796_%28small_atlas%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Map_of_Volhynian_Namestnichestvo_1796_(small_atlas).jpg",
-     "width": 2882,
-     "height": 2421,
+     "title": "Atlas of Russian Empire (1800). Volyn governorate.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Atlas_of_Russian_Empire_%281800%29._Volyn_governorate.jpg/1280px-Atlas_of_Russian_Empire_%281800%29._Volyn_governorate.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:Atlas_of_Russian_Empire_(1800)._Volyn_governorate.jpg",
+     "width": 8858,
+     "height": 7168,
      "mime": "image/jpeg",
      "license": "Public domain",
-     "author": "publisher:Sytin's print shop",
-     "date": "1796",
-     "description": "Small atlas of the Russian Empire (1796). Map of Volhynian Namestnichestvo (map 45).",
+     "author": "Александр Михайлович Вильбрехт",
+     "date": "1800",
+     "description": "Российский атлас \"Из сорока трех карт состоящий и на сорок одну губернию империю разделяющий\" (1800). Лист 18. Волынская губерния",
      "categories": [
-      "Maps of Volhynia",
-      "Maps of Volyn Governorate",
-      "Small Atlas of the Russian Empire (1796)"
+      "Atlas of the Russian Empire (1800)",
+      "Maps of Volyn Governorate"
      ]
     }
    ],
-   "openverse": [],
-   "errors": []
-  },
-  {
-   "q": "Памятная книжка губернии",
-   "type": "office",
-   "commons": [
+   "openverse": [
     {
-     "source": "Wikimedia Commons",
-     "title": "Памятная книжка Астраханской губернии на 1908 год.pdf",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1908_%D0%B3%D0%BE%D0%B4.pdf/page1-500px-%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1908_%D0%B3%D0%BE%D0%B4.pdf.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1908_%D0%B3%D0%BE%D0%B4.pdf",
-     "width": 922,
-     "height": 1420,
-     "mime": "application/pdf",
-     "license": "Public domain",
-     "author": "various",
-     "date": "before 1917 date QS:P,+1917-00-00T00:00:00Z/7,P1326,+1917-0…",
-     "description": "Памятная книжка Астраханской губернии на 1908 год.pdf",
-     "categories": [
-      "1907 books from Russia",
-      "1908 in Astrakhan Governorate",
-      "Pamyatnaya knizhka Astrakhanskoy gubernii"
-     ],
-     "pages": 378
+     "source": "Openverse / wikimedia",
+     "title": "Map of Ukraine political simple Oblast Wolhynien",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/Map_of_Ukraine_political_simple_Oblast_Wolhynien.png",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=11119",
+     "width": 2466,
+     "height": 1749,
+     "license": "BY-SA 3.0",
+     "author": "Sven Teschke",
+     "tags": []
     },
     {
-     "source": "Wikimedia Commons",
-     "title": "Памятная книжка Астраханской губернии на 1907 год.pdf",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1907_%D0%B3%D0%BE%D0%B4.pdf/page1-960px-%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1907_%D0%B3%D0%BE%D0%B4.pdf.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1907_%D0%B3%D0%BE%D0%B4.pdf",
-     "width": 997,
-     "height": 1487,
-     "mime": "application/pdf",
-     "license": "Public domain",
-     "author": "various",
-     "date": "before 1917 date QS:P,+1917-00-00T00:00:00Z/7,P1326,+1917-0…",
-     "description": "Памятная книжка Астраханской губернии на 1907 год.pdf",
-     "categories": [
-      "1906 books from Russia",
-      "1907 in Astrakhan Governorate",
-      "Pamyatnaya knizhka Astrakhanskoy gubernii"
-     ],
-     "pages": 390
+     "source": "Openverse / wikimedia",
+     "title": "Volyn-Region-Map-very-smal",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/Volyn-Region-Map-very-smal.png",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=31757707",
+     "width": 600,
+     "height": 646,
+     "license": "BY-SA 3.0",
+     "author": "Alex756 (talk) (Uploads)",
+     "tags": []
     },
     {
-     "source": "Wikimedia Commons",
-     "title": "Памятная книжка Астраханской губернии на 1906 год.pdf",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1906_%D0%B3%D0%BE%D0%B4.pdf/page1-500px-%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1906_%D0%B3%D0%BE%D0%B4.pdf.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1906_%D0%B3%D0%BE%D0%B4.pdf",
-     "width": 958,
-     "height": 1472,
-     "mime": "application/pdf",
-     "license": "Public domain",
-     "author": "various",
-     "date": "before 1917 date QS:P,+1917-00-00T00:00:00Z/7,P1326,+1917-0…",
-     "description": "Памятная книжка Астраханской губернии на 1906 год.pdf",
-     "categories": [
-      "1905 books from Russia",
-      "1906 in Astrakhan Governorate",
-      "Pamyatnaya knizhka Astrakhanskoy gubernii"
-     ],
-     "pages": 444
+     "source": "Openverse / wikimedia",
+     "title": "Волинь УНР",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/cf/%D0%92%D0%BE%D0%BB%D0%B8%D0%BD%D1%8C_%D0%A3%D0%9D%D0%A0.png",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=81129129",
+     "width": 932,
+     "height": 595,
+     "license": "BY-SA 3.0",
+     "author": "w:ru:Участник:Lpi4635",
+     "tags": []
     },
     {
-     "source": "Wikimedia Commons",
-     "title": "Адрес-календарь и памятная книжка Пермской губернии на 1905 г.pdf",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1905_%D0%B3.pdf/page1-1280px-%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1905_%D0%B3.pdf.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1905_%D0%B3.pdf",
-     "width": 1733,
-     "height": 2689,
-     "mime": "application/pdf",
-     "license": "Public domain",
-     "author": "various",
-     "date": "",
-     "description": "",
-     "categories": [
-      "1905 books from Russia",
-      "PDF files in Russian without index page in Russian Wikisource",
-      "Pamyatnaya knizhka Permskoy gubernii",
-      "Published in Perm"
-     ],
-     "pages": 380
+     "source": "Openverse / wikimedia",
+     "title": "Ukraine proposal administrative divisions (2013) by Serhiy Hrynevetsky",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Ukraine_proposal_administrative_divisions_%282013%29_by_Serhiy_Hrynevetsky.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+     "page": "https://commons.wikimedia.org/wiki/Special:Redirect/page/116769845",
+     "width": 1176,
+     "height": 820,
+     "license": "BY-SA 4.0",
+     "author": "Foxy1219",
+     "tags": []
     },
     {
-     "source": "Wikimedia Commons",
-     "title": "Памятная книжка Астраханской губернии на 1905 год.pdf",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1905_%D0%B3%D0%BE%D0%B4.pdf/page1-500px-%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1905_%D0%B3%D0%BE%D0%B4.pdf.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%90%D1%81%D1%82%D1%80%D0%B0%D1%85%D0%B0%D0%BD%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1905_%D0%B3%D0%BE%D0%B4.pdf",
-     "width": 879,
-     "height": 1308,
-     "mime": "application/pdf",
-     "license": "Public domain",
-     "author": "various",
-     "date": "before 1917 date QS:P,+1917-00-00T00:00:00Z/7,P1326,+1917-0…",
-     "description": "Вся Астрахань и весь Астраханский край. Памятная книжка Астраханской губернии на 1905 год",
-     "categories": [
-      "1904 books from Russia",
-      "1905 in Astrakhan Governorate",
-      "Pamyatnaya knizhka Astrakhanskoy gubernii"
-     ],
-     "pages": 613
+     "source": "Openverse / wikimedia",
+     "title": "Волинська область поділ на райони 2020",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/%D0%92%D0%BE%D0%BB%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%B0_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C_%D0%BF%D0%BE%D0%B4%D1%96%D0%BB_%D0%BD%D0%B0_%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%D0%B8_2020.png",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=108299185",
+     "width": 3137,
+     "height": 3649,
+     "license": "BY-SA 4.0",
+     "author": "Мінрегіон України",
+     "tags": []
     },
     {
-     "source": "Wikimedia Commons",
-     "title": "Адрес-календарь и памятная книжка Пермской губернии на 1903 г.pdf",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1903_%D0%B3.pdf/page1-1280px-%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1903_%D0%B3.pdf.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1903_%D0%B3.pdf",
-     "width": 1697,
-     "height": 2812,
-     "mime": "application/pdf",
-     "license": "Public domain",
-     "author": "various",
-     "date": "",
-     "description": "",
-     "categories": [
-      "1903 books from Russia",
-      "PDF files in Russian without index page in Russian Wikisource",
-      "Pamyatnaya knizhka Permskoy gubernii",
-      "Published in Perm"
-     ],
-     "pages": 515
+     "source": "Openverse / wikimedia",
+     "title": "Volyn Ukraine",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Volyn_Ukraine.png",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=118218059",
+     "width": 8002,
+     "height": 4500,
+     "license": "BY-SA 4.0",
+     "author": "Franky Jesse Adair",
+     "tags": []
     },
     {
-     "source": "Wikimedia Commons",
-     "title": "Адрес-календарь и памятная книжка Пермской губернии на 1904 г.pdf",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1904_%D0%B3.pdf/page1-1280px-%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1904_%D0%B3.pdf.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1904_%D0%B3.pdf",
-     "width": 1779,
-     "height": 2793,
-     "mime": "application/pdf",
-     "license": "Public domain",
-     "author": "various",
-     "date": "",
-     "description": "",
-     "categories": [
-      "1904 books from Russia",
-      "PDF files in Russian without index page in Russian Wikisource",
-      "Pamyatnaya knizhka Permskoy gubernii",
-      "Published in Perm",
-      "Russian typography"
-     ],
-     "pages": 499
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "Адрес-календарь и памятная книжка Пермской губернии на 1896 год.pdf",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1896_%D0%B3%D0%BE%D0%B4.pdf/page1-500px-%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1896_%D0%B3%D0%BE%D0%B4.pdf.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1896_%D0%B3%D0%BE%D0%B4.pdf",
-     "width": 943,
-     "height": 1504,
-     "mime": "application/pdf",
-     "license": "Public domain",
-     "author": "various",
-     "date": "",
-     "description": "Адрес-календарь и памятная книжка Пермской губернии на 1896 год (високосный) / составил секретарь Пермского статистического комитета Р. Рума ; издание Пермского губернского статистического комитета. — Пермь : Типо-литография Губернского Правления, 1895 (обл. 1896). — [854] с., разд. паг. : [1] л. г…",
-     "categories": [
-      "1895 books from Russia",
-      "Pamyatnaya knizhka Permskoy gubernii"
-     ],
-     "pages": 781
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "Адрес-календарь и памятная книжка Пермской губернии на 1900 г.pdf",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1900_%D0%B3.pdf/page1-1280px-%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1900_%D0%B3.pdf.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1900_%D0%B3.pdf",
-     "width": 1785,
-     "height": 2750,
-     "mime": "application/pdf",
-     "license": "Public domain",
-     "author": "various",
-     "date": "",
-     "description": "",
-     "categories": [
-      "1900 books from Russia",
-      "PDF files in Russian without index page in Russian Wikisource",
-      "Pamyatnaya knizhka Permskoy gubernii",
-      "Published in Perm"
-     ],
-     "pages": 383
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "Адрес-календарь и памятная книжка Пермской губернии на 1898 г.pdf",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1898_%D0%B3.pdf/page1-960px-%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1898_%D0%B3.pdf.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1898_%D0%B3.pdf",
-     "width": 964,
-     "height": 1447,
-     "mime": "application/pdf",
-     "license": "Public domain",
-     "author": "various",
-     "date": "",
-     "description": "",
-     "categories": [
-      "1898 books from Russia",
-      "PDF files in Russian without index page in Russian Wikisource",
-      "Pamyatnaya knizhka Permskoy gubernii",
-      "Published in Perm"
-     ],
-     "pages": 602
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "Адрес-календарь и памятная книжка Пермской губернии на 1896 г.pdf",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1896_%D0%B3.pdf/page1-500px-%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1896_%D0%B3.pdf.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1896_%D0%B3.pdf",
-     "width": 908,
-     "height": 1391,
-     "mime": "application/pdf",
-     "license": "Public domain",
-     "author": "various",
-     "date": "",
-     "description": "",
-     "categories": [
-      "1895 books from Russia",
-      "PDF files in Russian without index page in Russian Wikisource",
-      "Pamyatnaya knizhka Permskoy gubernii",
-      "Published in Perm"
-     ],
-     "pages": 778
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "Адрес-календарь и памятная книжка Пермской губернии на 1895 год.pdf",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1895_%D0%B3%D0%BE%D0%B4.pdf/page1-500px-%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1895_%D0%B3%D0%BE%D0%B4.pdf.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1895_%D0%B3%D0%BE%D0%B4.pdf",
-     "width": 943,
-     "height": 1504,
-     "mime": "application/pdf",
-     "license": "Public domain",
-     "author": "various",
-     "date": "",
-     "description": "Адрес-календарь и памятная книжка Пермской губернии на 1895 год / издание Пермского губернского статистического комитета ; под редакциею секретаря к[омите]та Р. Попова. — Пермь : Типо-литография Губернского Правления, 1895. — [477] с., разд. паг. : [7] л. рекл. объявл.",
-     "categories": [
-      "1895 books from Russia",
-      "Pamyatnaya knizhka Permskoy gubernii"
-     ],
-     "pages": 478
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "Адрес-календарь и памятная книжка Пермской губернии на 1894 г.pdf",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1894_%D0%B3.pdf/page1-1280px-%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1894_%D0%B3.pdf.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%90%D0%B4%D1%80%D0%B5%D1%81-%D0%BA%D0%B0%D0%BB%D0%B5%D0%BD%D0%B4%D0%B0%D1%80%D1%8C_%D0%B8_%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9F%D0%B5%D1%80%D0%BC%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_%D0%BD%D0%B0_1894_%D0%B3.pdf",
-     "width": 1825,
-     "height": 2764,
-     "mime": "application/pdf",
-     "license": "Public domain",
-     "author": "various",
-     "date": "",
-     "description": "",
-     "categories": [
-      "1893 books from Russia",
-      "PDF files in Russian without index page in Russian Wikisource",
-      "Pamyatnaya knizhka Permskoy gubernii",
-      "Published in Perm"
-     ],
-     "pages": 381
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "Памятная книжка Могилёвской губернии 1910 года.pdf",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D1%91%D0%B2%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_1910_%D0%B3%D0%BE%D0%B4%D0%B0.pdf/page1-500px-%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D1%91%D0%B2%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_1910_%D0%B3%D0%BE%D0%B4%D0%B0.pdf.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%9C%D0%BE%D0%B3%D0%B8%D0%BB%D1%91%D0%B2%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_1910_%D0%B3%D0%BE%D0%B4%D0%B0.pdf",
-     "width": 700,
-     "height": 1077,
-     "mime": "application/pdf",
-     "license": "Public domain",
-     "author": "невядомы",
-     "date": "1910",
-     "description": "Памятная кніжка Магілёўскай губерні 1910 года",
-     "categories": [
-      "Pamyatnaya knizhka of Mahilioŭ Governorate"
-     ],
-     "pages": 722
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "Памятная книжка Таврической губернии 1889.pdf",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%A2%D0%B0%D0%B2%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_1889.pdf/page1-960px-%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%A2%D0%B0%D0%B2%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_1889.pdf.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_%D0%BA%D0%BD%D0%B8%D0%B6%D0%BA%D0%B0_%D0%A2%D0%B0%D0%B2%D1%80%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%BE%D0%B9_%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8_1889.pdf",
-     "width": 1275,
-     "height": 1650,
-     "mime": "application/pdf",
-     "license": "Public domain",
-     "author": "дореволюционное издание",
-     "date": "1889",
-     "description": "Памятная книжка Таврической губернии 1889.pdf",
-     "categories": [
-      "1889 books from Russia",
-      "PDF files in Russian without index page in Russian Wikisource",
-      "Pamyatnaya knizhka Tavricheskoy gubernii"
-     ],
-     "pages": 659
+     "source": "Openverse / wikimedia",
+     "title": "Волынская область",
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/5a/%D0%92%D0%BE%D0%BB%D1%8B%D0%BD%D1%81%D0%BA%D0%B0%D1%8F_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%8C.png",
+     "page": "https://commons.wikimedia.org/w/index.php?curid=130298864",
+     "width": 744,
+     "height": 688,
+     "license": "BY-SA 3.0",
+     "author": "Arabik4892",
+     "tags": []
     }
    ],
-   "openverse": [],
    "errors": []
   },
   {
-   "q": "ЦДІАК формулярний список",
+   "q": "ЦДІАК 127 сповідний",
    "type": "office",
    "commons": [
     {
      "source": "Wikimedia Commons",
-     "title": "ЦДІАК 1378-1-191. 1831. Формулярний список козаків, прийнятих до 3-го Малоросійського козачого полку.pdf",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/%D0%A6%D0%94%D0%86%D0%90%D0%9A_1378-1-191._1831._%D0%A4%D0%BE%D1%80%D0%BC%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D0%B8%D0%B9_%D1%81%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BA%D0%BE%D0%B7%D0%B0%D0%BA%D1%96%D0%B2%2C_%D0%BF%D1%80%D0%B8%D0%B9%D0%BD%D1%8F%D1%82%D0%B8%D1%85_%D0%B4%D0%BE_3-%D0%B3%D0%BE_%D0%9C%D0%B0%D0%BB%D0%BE%D1%80%D0%BE%D1%81%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BA%D0%BE%D0%B7%D0%B0%D1%87%D0%BE%D0%B3%D0%BE_%D0%BF%D0%BE%D0%BB%D0%BA%D1%83.pdf/page1-1280px-thumbnail.pdf.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%94%D0%86%D0%90%D0%9A_1378-1-191._1831._%D0%A4%D0%BE%D1%80%D0%BC%D1%83%D0%BB%D1%8F%D1%80%D0%BD%D0%B8%D0%B9_%D1%81%D0%BF%D0%B8%D1%81%D0%BE%D0%BA_%D0%BA%D0%BE%D0%B7%D0%B0%D0%BA%D1%96%D0%B2,_%D0%BF%D1%80%D0%B8%D0%B9%D0%BD%D1%8F%D1%82%D0%B8%D1%85_%D0%B4%D0%BE_3-%D0%B3%D0%BE_%D0%9C%D0%B0%D0%BB%D0%BE%D1%80%D0%BE%D1%81%D1%96%D0%B9%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BA%D0%BE%D0%B7%D0%B0%D1%87%D0%BE%D0%B3%D0%BE_%D0%BF%D0%BE%D0%BB%D0%BA%D1%83.pdf",
-     "width": 4908,
-     "height": 7739,
+     "title": "ЦДІАК 127-1015-716. 1846. Сповідний розпис церкви Воскресіння Христового м-ка Липовець.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1015-716._1846._%D0%A1%D0%BF%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8_%D0%92%D0%BE%D1%81%D0%BA%D1%80%D0%B5%D1%81%D1%96%D0%BD%D0%BD%D1%8F_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%BC-%D0%BA%D0%B0_%D0%9B%D0%B8%D0%BF%D0%BE%D0%B2%D0%B5%D1%86%D1%8C.pdf/page1-1280px-%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1015-716._1846._%D0%A1%D0%BF%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8_%D0%92%D0%BE%D1%81%D0%BA%D1%80%D0%B5%D1%81%D1%96%D0%BD%D0%BD%D1%8F_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%BC-%D0%BA%D0%B0_%D0%9B%D0%B8%D0%BF%D0%BE%D0%B2%D0%B5%D1%86%D1%8C.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1015-716._1846._%D0%A1%D0%BF%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8_%D0%92%D0%BE%D1%81%D0%BA%D1%80%D0%B5%D1%81%D1%96%D0%BD%D0%BD%D1%8F_%D0%A5%D1%80%D0%B8%D1%81%D1%82%D0%BE%D0%B2%D0%BE%D0%B3%D0%BE_%D0%BC-%D0%BA%D0%B0_%D0%9B%D0%B8%D0%BF%D0%BE%D0%B2%D0%B5%D1%86%D1%8C.pdf",
+     "width": 3089,
+     "height": 2291,
      "mime": "application/pdf",
      "license": "Public domain",
-     "author": "Губернські і повітові комітети Полтавської і Чернігівської губерній для формування малоросійських козачих полків легкої…",
-     "date": "1831",
-     "description": "ЦДІАК 1378-1-191. 1831. Формулярний список козаків, прийнятих до 3-го Малоросійського козачого полку",
-     "categories": [
-      "Documents of the Russian Empire",
-      "Funds of Central State Historical Archives of Ukraine in Kyiv - Fund 1378"
-     ],
-     "pages": 22
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "ЦДІАК фонд 1219 опис 4.pdf",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D1%84%D0%BE%D0%BD%D0%B4_1219_%D0%BE%D0%BF%D0%B8%D1%81_4.pdf/page1-960px-%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D1%84%D0%BE%D0%BD%D0%B4_1219_%D0%BE%D0%BF%D0%B8%D1%81_4.pdf.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D1%84%D0%BE%D0%BD%D0%B4_1219_%D0%BE%D0%BF%D0%B8%D1%81_4.pdf",
-     "width": 1239,
-     "height": 1752,
-     "mime": "application/pdf",
-     "license": "Public domain",
-     "author": "ЦДІАК України",
-     "date": "1840-1980",
-     "description": "ЦДІАК фонд 1219 опис 4",
-     "categories": [
-      "Documents of the Russian Empire",
-      "Funds of Central State Historical Archives of Ukraine in Kyiv - Fund 1219"
-     ],
-     "pages": 368
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "ЦДІАК фонд 127 опис 1010.pdf",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D1%84%D0%BE%D0%BD%D0%B4_127_%D0%BE%D0%BF%D0%B8%D1%81_1010.pdf/page1-960px-%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D1%84%D0%BE%D0%BD%D0%B4_127_%D0%BE%D0%BF%D0%B8%D1%81_1010.pdf.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D1%84%D0%BE%D0%BD%D0%B4_127_%D0%BE%D0%BF%D0%B8%D1%81_1010.pdf",
-     "width": 1239,
-     "height": 1752,
-     "mime": "application/pdf",
-     "license": "Public domain",
-     "author": "ЦДІАК України",
-     "date": "1747, 1811–1919",
-     "description": "ЦДІАК фонд 127 опис 1010",
+     "author": "Київська духовна консисторія",
+     "date": "1846",
+     "description": "ЦДІАК 127-1015-716. 1846. Сповідний розпис церкви Воскресіння Христового м-ка Липовець",
      "categories": [
       "Documents of the Russian Empire",
       "Funds of Central State Historical Archives of Ukraine in Kyiv - Fund 127"
      ],
-     "pages": 22
-    }
-   ],
-   "openverse": [],
-   "errors": []
-  },
-  {
-   "q": "Zhytomyr 19th century",
-   "type": "bitmap",
-   "commons": [
-    {
-     "source": "Wikimedia Commons",
-     "title": "Ukrainian embroidered womens shirt from Zhytomyr region.jpg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Ukrainian_embroidered_womens_shirt_from_Zhytomyr_region.jpg/1280px-Ukrainian_embroidered_womens_shirt_from_Zhytomyr_region.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Ukrainian_embroidered_womens_shirt_from_Zhytomyr_region.jpg",
-     "width": 1366,
-     "height": 1821,
-     "mime": "image/jpeg",
-     "license": "CC BY-SA 3.0",
-     "author": "Навка",
-     "date": "2012-08-24",
-     "description": "Жіноча сорочка з с. Суємці Баранівського району Житомирської області, поч. ХХ ст. Колекція Музею Івана Гончара, Київ (КН-19111). Сфотографовано на виставці \"Українська вишиванка: традиції, стиль, свобода!\"",
-     "categories": [
-      "Embroidery of Volhynia",
-      "Late 19th - early 20th century embroidery of Ukraine",
-      "Sorochka (Ukraine)",
-      "Ukrainian traditional textiles (strij) - Ivan Honchar Museum",
-      "Whitework embroidery"
-     ]
+     "pages": 60
     },
     {
      "source": "Wikimedia Commons",
-     "title": "Планы городов из Полного собрания законов Российской империи 066.jpg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/%D0%9F%D0%BB%D0%B0%D0%BD%D1%8B_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%BE%D0%B2_%D0%B8%D0%B7_%D0%9F%D0%BE%D0%BB%D0%BD%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%BE%D0%B2_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%B8%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D0%B8_066.jpg/1280px-%D0%9F%D0%BB%D0%B0%D0%BD%D1%8B_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%BE%D0%B2_%D0%B8%D0%B7_%D0%9F%D0%BE%D0%BB%D0%BD%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%BE%D0%B2_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%B8%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D0%B8_066.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BB%D0%B0%D0%BD%D1%8B_%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%BE%D0%B2_%D0%B8%D0%B7_%D0%9F%D0%BE%D0%BB%D0%BD%D0%BE%D0%B3%D0%BE_%D1%81%D0%BE%D0%B1%D1%80%D0%B0%D0%BD%D0%B8%D1%8F_%D0%B7%D0%B0%D0%BA%D0%BE%D0%BD%D0%BE%D0%B2_%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%BE%D0%B9_%D0%B8%D0%BC%D0%BF%D0%B5%D1%80%D0%B8%D0%B8_066.jpg",
-     "width": 3159,
-     "height": 2555,
-     "mime": "image/jpeg",
+     "title": "ЦДІАК 127-1015-678. 1844. Сповідний розпис церкви Успіння Пресвятої Богородиці м-ка Чигрин.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1015-678._1844._%D0%A1%D0%BF%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8_%D0%A3%D1%81%D0%BF%D1%96%D0%BD%D0%BD%D1%8F_%D0%9F%D1%80%D0%B5%D1%81%D0%B2%D1%8F%D1%82%D0%BE%D1%97_%D0%91%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D1%86%D1%96_%D0%BC-%D0%BA%D0%B0_%D0%A7%D0%B8%D0%B3%D1%80%D0%B8%D0%BD.pdf/page1-1280px-%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1015-678._1844._%D0%A1%D0%BF%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8_%D0%A3%D1%81%D0%BF%D1%96%D0%BD%D0%BD%D1%8F_%D0%9F%D1%80%D0%B5%D1%81%D0%B2%D1%8F%D1%82%D0%BE%D1%97_%D0%91%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D1%86%D1%96_%D0%BC-%D0%BA%D0%B0_%D0%A7%D0%B8%D0%B3%D1%80%D0%B8%D0%BD.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1015-678._1844._%D0%A1%D0%BF%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8_%D0%A3%D1%81%D0%BF%D1%96%D0%BD%D0%BD%D1%8F_%D0%9F%D1%80%D0%B5%D1%81%D0%B2%D1%8F%D1%82%D0%BE%D1%97_%D0%91%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D1%86%D1%96_%D0%BC-%D0%BA%D0%B0_%D0%A7%D0%B8%D0%B3%D1%80%D0%B8%D0%BD.pdf",
+     "width": 3089,
+     "height": 2291,
+     "mime": "application/pdf",
      "license": "Public domain",
-     "author": "Собственная Его Императорского Величества Канцелярия",
-     "date": "1839",
-     "description": "Полное Собрание Законов Российской Империи. Собрание первое. Книга чертежей и рисунков. (Планы городов).; 1839, Санктпетербургъ, Въ Типографіи II Отделенія Собственной Е. И. В. Канцеляріи.",
+     "author": "Київська духовна консисторія",
+     "date": "1844",
+     "description": "ЦДІАК 127-1015-678. 1844. Сповідний розпис церкви Успіння Пресвятої Богородиці м-ка Чигрин",
      "categories": [
-      "City maps of Volyn Governorate from the complete collection of laws of the Russian Empire",
-      "History of Zhytomyr"
-     ]
+      "Documents of the Russian Empire",
+      "Funds of Central State Historical Archives of Ukraine in Kyiv - Fund 127"
+     ],
+     "pages": 21
     },
     {
      "source": "Wikimedia Commons",
-     "title": "ДА Житомирської області--01 Ф - фонди дорадянського періоду--0001--0075--010001-75-00083--F 1-75-0083 page0085 1.jpeg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/%D0%94%D0%90_%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%96--01_%D0%A4_-_%D1%84%D0%BE%D0%BD%D0%B4%D0%B8_%D0%B4%D0%BE%D1%80%D0%B0%D0%B4%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BF%D0%B5%D1%80%D1%96%D0%BE%D0%B4%D1%83--0001--0075--010001-75-00083--F_1-75-0083_page0085_1.jpeg/1280px-thumbnail.jpeg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%90_%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D1%82%D1%96--01_%D0%A4_-_%D1%84%D0%BE%D0%BD%D0%B4%D0%B8_%D0%B4%D0%BE%D1%80%D0%B0%D0%B4%D1%8F%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BF%D0%B5%D1%80%D1%96%D0%BE%D0%B4%D1%83--0001--0075--010001-75-00083--F_1-75-0083_page0085_1.jpeg",
-     "width": 3271,
-     "height": 2621,
-     "mime": "image/jpeg",
+     "title": "ЦДІАК 127-1016-68. 1783. Сповідний розпис церкви Різдва Пресвятої Богородиці с. Берестовець Веркліївської сот. Ніжинського повіту.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1016-68._1783._%D0%A1%D0%BF%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8_%D0%A0%D1%96%D0%B7%D0%B4%D0%B2%D0%B0_%D0%9F%D1%80%D0%B5%D1%81%D0%B2%D1%8F%D1%82%D0%BE%D1%97_%D0%91%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D1%86%D1%96_%D1%81._%D0%91%D0%B5%D1%80%D0%B5%D1%81%D1%82%D0%BE%D0%B2%D0%B5%D1%86%D1%8C_%D0%92%D0%B5%D1%80%D0%BA%D0%BB%D1%96%D1%97%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D1%81%D0%BE%D1%82._%D0%9D%D1%96%D0%B6%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BF%D0%BE%D0%B2%D1%96%D1%82%D1%83.pdf/page1-1280px-thumbnail.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1016-68._1783._%D0%A1%D0%BF%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8_%D0%A0%D1%96%D0%B7%D0%B4%D0%B2%D0%B0_%D0%9F%D1%80%D0%B5%D1%81%D0%B2%D1%8F%D1%82%D0%BE%D1%97_%D0%91%D0%BE%D0%B3%D0%BE%D1%80%D0%BE%D0%B4%D0%B8%D1%86%D1%96_%D1%81._%D0%91%D0%B5%D1%80%D0%B5%D1%81%D1%82%D0%BE%D0%B2%D0%B5%D1%86%D1%8C_%D0%92%D0%B5%D1%80%D0%BA%D0%BB%D1%96%D1%97%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D1%81%D0%BE%D1%82._%D0%9D%D1%96%D0%B6%D0%B8%D0%BD%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BF%D0%BE%D0%B2%D1%96%D1%82%D1%83.pdf",
+     "width": 5341,
+     "height": 7854,
+     "mime": "application/pdf",
      "license": "Public domain",
-     "author": "",
-     "date": "None",
-     "description": "None",
+     "author": "ЦДІАК України",
+     "date": "1737–1919",
+     "description": "ЦДІАК 127-1016-68. 1783. Сповідний розпис церкви Різдва Пресвятої Богородиці с. Берестовець Веркліївської сот. Ніжинського повіту",
      "categories": [
-      "19th-century manuscripts",
-      "Documents of Volyn Governorate - Funds of State Archive of Zhytomyr Oblast",
-      "Russian-language manuscripts",
-      "Ukraine in the 19th century",
-      "ДА Житомирської області--01 Ф - фонди дорадянського періоду--0001--0075--010001-75-00083--F 1-75-0083"
-     ]
+      "Documents of the Russian Empire",
+      "Funds of Central State Historical Archives of Ukraine in Kyiv - Fund 127"
+     ],
+     "pages": 23
     },
     {
      "source": "Wikimedia Commons",
-     "title": "\"The messenger of love\" by Leonard Straszyński.jpg",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%22The_messenger_of_love%22_by_Leonard_Straszy%C5%84ski.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%22The_messenger_of_love%22_by_Leonard_Straszy%C5%84ski.jpg",
-     "width": 621,
-     "height": 800,
-     "mime": "image/jpeg",
+     "title": "ЦДІАК 127-1015-1143а. 1869. Сповідний розпис церкви св. Іакима і Анни с. Кагарлицька Слобода Київського пов.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1015-1143%D0%B0._1869._%D0%A1%D0%BF%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8_%D1%81%D0%B2._%D0%86%D0%B0%D0%BA%D0%B8%D0%BC%D0%B0_%D1%96_%D0%90%D0%BD%D0%BD%D0%B8_%D1%81._%D0%9A%D0%B0%D0%B3%D0%B0%D1%80%D0%BB%D0%B8%D1%86%D1%8C%D0%BA%D0%B0_%D0%A1%D0%BB%D0%BE%D0%B1%D0%BE%D0%B4%D0%B0_%D0%9A%D0%B8%D1%97%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BF%D0%BE%D0%B2.pdf/page1-960px-thumbnail.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1015-1143%D0%B0._1869._%D0%A1%D0%BF%D0%BE%D0%B2%D1%96%D0%B4%D0%BD%D0%B8%D0%B9_%D1%80%D0%BE%D0%B7%D0%BF%D0%B8%D1%81_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8_%D1%81%D0%B2._%D0%86%D0%B0%D0%BA%D0%B8%D0%BC%D0%B0_%D1%96_%D0%90%D0%BD%D0%BD%D0%B8_%D1%81._%D0%9A%D0%B0%D0%B3%D0%B0%D1%80%D0%BB%D0%B8%D1%86%D1%8C%D0%BA%D0%B0_%D0%A1%D0%BB%D0%BE%D0%B1%D0%BE%D0%B4%D0%B0_%D0%9A%D0%B8%D1%97%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D0%BF%D0%BE%D0%B2.pdf",
+     "width": 1216,
+     "height": 1912,
+     "mime": "application/pdf",
      "license": "Public domain",
-     "author": "Leonard Straszynski",
-     "date": "After 1867",
-     "description": "",
+     "author": "Київська духовна консисторія",
+     "date": "1869",
+     "description": "ЦДІАК 127-1015-1143а. 1869. Сповідний розпис церкви св. Іакима і Анни с. Кагарлицька Слобода Київського пов.",
      "categories": [
-      "1851-1900 paintings",
-      "19th-century oil paintings of standing women at full length",
-      "19th-century paintings of women with dogs",
-      "19th-century paintings of women with doves",
-      "19th-century paintings of women with yellow dresses",
-      "Carrier pigeons in art",
-      "Dogs in art of Poland",
-      "Leonard Straszyński",
-      "Love letters in art"
-     ]
+      "Documents of the Russian Empire",
+      "Funds of Central State Historical Archives of Ukraine in Kyiv - Fund 127"
+     ],
+     "pages": 35
     },
     {
      "source": "Wikimedia Commons",
-     "title": "Maria Klass-Kazanowska - Autoportret.jpg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Maria_Klass-Kazanowska_-_Autoportret.jpg/1280px-Maria_Klass-Kazanowska_-_Autoportret.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Maria_Klass-Kazanowska_-_Autoportret.jpg",
-     "width": 1690,
-     "height": 2220,
-     "mime": "image/jpeg",
-     "license": "Public domain",
-     "author": "Maria Klass-Kazanowska",
-     "date": "before 1898 date QS:P571,+1898-00-00T00:00:00Z/7,P1326,+189…",
-     "description": "",
-     "categories": [
-      "19th-century portrait drawings of women at bust length",
-      "19th-century self-portraits of women",
-      "Maria Klass-Kazanowska",
-      "Self-portrait drawings of women"
-     ]
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "Житомирський. Діана..JPG",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80%D1%81%D1%8C%D0%BA%D0%B8%D0%B9._%D0%94%D1%96%D0%B0%D0%BD%D0%B0..JPG/1280px-%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80%D1%81%D1%8C%D0%BA%D0%B8%D0%B9._%D0%94%D1%96%D0%B0%D0%BD%D0%B0..JPG",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%96%D0%B8%D1%82%D0%BE%D0%BC%D0%B8%D1%80%D1%81%D1%8C%D0%BA%D0%B8%D0%B9._%D0%94%D1%96%D0%B0%D0%BD%D0%B0..JPG",
-     "width": 2304,
-     "height": 3072,
-     "mime": "image/jpeg",
-     "license": "CC BY-SA 3.0",
-     "author": "Sergiy Remez",
-     "date": "2012-08-31 15:46:00",
-     "description": "Житомирський парк. Пам'ятник Діані",
-     "categories": [
-      "19th-century statues in Ukraine",
-      "Replicas of Diana of Versailles",
-      "Statues in Zhytomyr"
-     ]
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "1866 Volyn geological map.PNG",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/1866_Volyn_geological_map.PNG/1280px-1866_Volyn_geological_map.PNG",
-     "page": "https://commons.wikimedia.org/wiki/File:1866_Volyn_geological_map.PNG",
-     "width": 1375,
-     "height": 802,
-     "mime": "image/png",
-     "license": "Public domain",
-     "author": "Gotfryd Ossowski",
-     "date": "1866",
-     "description": "Geological map of the Volynsk province of 1866",
-     "categories": [
-      "1860s maps of Ukraine",
-      "19th-century geological maps of Europe",
-      "Geological maps of Ukraine",
-      "Maps of Volhynia",
-      "Russian-language maps"
-     ]
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "Є. Вжещь. Лісова річка. Кін. XX — поч. XX ст.jpg",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/%D0%84._%D0%92%D0%B6%D0%B5%D1%89%D1%8C._%D0%9B%D1%96%D1%81%D0%BE%D0%B2%D0%B0_%D1%80%D1%96%D1%87%D0%BA%D0%B0._%D0%9A%D1%96%D0%BD._XX_%E2%80%94_%D0%BF%D0%BE%D1%87._XX_%D1%81%D1%82.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:%D0%84._%D0%92%D0%B6%D0%B5%D1%89%D1%8C._%D0%9B%D1%96%D1%81%D0%BE%D0%B2%D0%B0_%D1%80%D1%96%D1%87%D0%BA%D0%B0._%D0%9A%D1%96%D0%BD._XX_%E2%80%94_%D0%BF%D0%BE%D1%87._XX_%D1%81%D1%82.jpg",
-     "width": 1000,
-     "height": 638,
-     "mime": "image/jpeg",
-     "license": "Public domain",
-     "author": "Eugeniusz Wrzeszcz",
-     "date": "Кін. XX — поч. XX ст",
-     "description": "",
-     "categories": [
-      "19th-century paintings",
-      "20th-century paintings",
-      "Eugeniusz Wrzeszcz",
-      "Rivers in art",
-      "Woodlands in art"
-     ]
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "1895. Артур Юз (cropped).jpg",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/1895._%D0%90%D1%80%D1%82%D1%83%D1%80_%D0%AE%D0%B7_%28cropped%29.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:1895._%D0%90%D1%80%D1%82%D1%83%D1%80_%D0%AE%D0%B7_(cropped).jpg",
-     "width": 1078,
-     "height": 1283,
-     "mime": "image/jpeg",
-     "license": "Public domain",
-     "author": "Alfred Fedecki",
-     "date": "1895",
-     "description": "Arthur Hughes gan Alfred Fedecki; tua 1895",
-     "categories": [
-      "1895 in Kharkiv",
-      "Alfred Fedecki",
-      "John Hughes's family"
-     ]
-    },
-    {
-     "source": "Wikimedia Commons",
-     "title": "1895. Артур Юз.jpg",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/1895._%D0%90%D1%80%D1%82%D1%83%D1%80_%D0%AE%D0%B7.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:1895._%D0%90%D1%80%D1%82%D1%83%D1%80_%D0%AE%D0%B7.jpg",
+     "title": "ЦДІАК Фонд 127 Опис 1016.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D0%A4%D0%BE%D0%BD%D0%B4_127_%D0%9E%D0%BF%D0%B8%D1%81_1016.pdf/page1-960px-%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D0%A4%D0%BE%D0%BD%D0%B4_127_%D0%9E%D0%BF%D0%B8%D1%81_1016.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D0%A4%D0%BE%D0%BD%D0%B4_127_%D0%9E%D0%BF%D0%B8%D1%81_1016.pdf",
      "width": 1239,
-     "height": 1873,
-     "mime": "image/jpeg",
+     "height": 1754,
+     "mime": "application/pdf",
      "license": "Public domain",
-     "author": "Alfred Fedecki",
-     "date": "1895",
-     "description": "Arthur Hughes gan Alfred Fedecki; tua 1895",
+     "author": "Державний архів Київської області",
+     "date": "1737–1919",
+     "description": "ЦДІАК Фонд 127 Опис 1016",
      "categories": [
-      "1895 in Kharkiv",
-      "Alfred Fedecki",
-      "John Hughes's family"
-     ]
+      "Documents of the Russian Empire",
+      "Funds of Central State Historical Archives of Ukraine in Kyiv - Fund 127"
+     ],
+     "pages": 44
     },
     {
      "source": "Wikimedia Commons",
-     "title": "Wrzeszcz Two women in a wood.jpg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Wrzeszcz_Two_women_in_a_wood.jpg/1280px-Wrzeszcz_Two_women_in_a_wood.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Wrzeszcz_Two_women_in_a_wood.jpg",
-     "width": 4931,
-     "height": 3214,
-     "mime": "image/jpeg",
+     "title": "ЦДІАК Фонд 127 Опис 1043.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D0%A4%D0%BE%D0%BD%D0%B4_127_%D0%9E%D0%BF%D0%B8%D1%81_1043.pdf/page1-960px-%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D0%A4%D0%BE%D0%BD%D0%B4_127_%D0%9E%D0%BF%D0%B8%D1%81_1043.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D0%A4%D0%BE%D0%BD%D0%B4_127_%D0%9E%D0%BF%D0%B8%D1%81_1043.pdf",
+     "width": 1239,
+     "height": 1754,
+     "mime": "application/pdf",
      "license": "Public domain",
-     "author": "Eugeniusz Wrzeszcz",
-     "date": "1886 date QS:P571,+1886-00-00T00:00:00Z/9",
-     "description": "",
+     "author": "ЦДІАК України",
+     "date": "between 1771 and 1796 date QS:P,+1750-00-00T00:00:00Z/7,P13…",
+     "description": "ЦДІАК Фонд 127 Опис 1043",
      "categories": [
-      "1886 oil on canvas paintings in Poland",
-      "19th-century Polish paintings in the National Museum in Warsaw",
-      "19th-century paintings of birches",
-      "Eugeniusz Wrzeszcz",
-      "High-resolution images of paintings from the National Museum in Warsaw",
-      "Realist paintings in the National Museum in Warsaw"
-     ]
+      "Documents of the Russian Empire",
+      "Funds of Central State Historical Archives of Ukraine in Kyiv - Fund 127"
+     ],
+     "pages": 28
     },
     {
      "source": "Wikimedia Commons",
-     "title": "Leonard Straszyński, Alexey Tarasovich Markov, 1855, State Literature Museum ГЛМ КП 3466 106; from goskatalog.ru.jpg",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Leonard_Straszy%C5%84ski%2C_Alexey_Tarasovich_Markov%2C_1855%2C_State_Literature_Museum_%D0%93%D0%9B%D0%9C_%D0%9A%D0%9F_3466_106%3B_from_goskatalog.ru.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Leonard_Straszy%C5%84ski,_Alexey_Tarasovich_Markov,_1855,_State_Literature_Museum_%D0%93%D0%9B%D0%9C_%D0%9A%D0%9F_3466_106;_from_goskatalog.ru.jpg",
-     "width": 800,
-     "height": 600,
-     "mime": "image/jpeg",
+     "title": "ЦДІАК фонд 127 опис 1012.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D1%84%D0%BE%D0%BD%D0%B4_127_%D0%BE%D0%BF%D0%B8%D1%81_1012.pdf/page1-960px-%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D1%84%D0%BE%D0%BD%D0%B4_127_%D0%BE%D0%BF%D0%B8%D1%81_1012.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D1%84%D0%BE%D0%BD%D0%B4_127_%D0%BE%D0%BF%D0%B8%D1%81_1012.pdf",
+     "width": 1239,
+     "height": 1754,
+     "mime": "application/pdf",
      "license": "Public domain",
-     "author": "Leonard Straszynski",
-     "date": "1855 (in Julian calendar )",
-     "description": "Рисунок смонтирован на 86 лист. Мужчина средних лет, по грудь, корпус - 3/4 вправо, голова - 1/2 вправо. В сюртуке, рубашке, черном галстуке, завязанном бантом. Фон у плеч и головы. Внизу справа подпись (частично срезано): Л. Страшин / 1855. Вверху надпись П.И. Челищева: Профессоръ Марковъ.",
+     "author": "ЦДІАК України",
+     "date": "between 1706 and 1919 date QS:P,+1500-00-00T00:00:00Z/6,P13…",
+     "description": "ЦДІАК фонд 127 опис 1012",
      "categories": [
-      "1850s portraits of Russia (male)",
-      "1855 portrait drawings of men",
-      "19th-century pencil drawings",
-      "19th-century portrait drawings in Russia",
-      "Alexey Markov",
-      "Leonard Straszyński",
-      "Portraits in the State Literature Museum",
-      "Portraits of painters from Russia"
-     ]
+      "Documents of the Russian Empire",
+      "Funds of Central State Historical Archives of Ukraine in Kyiv - Fund 127"
+     ],
+     "pages": 281
     },
     {
      "source": "Wikimedia Commons",
-     "title": "Leonard Straszyński - Portret młodej rzymianki 1864.jpg",
-     "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Leonard_Straszy%C5%84ski_-_Portret_m%C5%82odej_rzymianki_1864.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Leonard_Straszy%C5%84ski_-_Portret_m%C5%82odej_rzymianki_1864.jpg",
-     "width": 936,
-     "height": 1174,
-     "mime": "image/jpeg",
+     "title": "ЦДІАК фонд 127 опис 66.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D1%84%D0%BE%D0%BD%D0%B4_127_%D0%BE%D0%BF%D0%B8%D1%81_66.pdf/page1-960px-%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D1%84%D0%BE%D0%BD%D0%B4_127_%D0%BE%D0%BF%D0%B8%D1%81_66.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D1%84%D0%BE%D0%BD%D0%B4_127_%D0%BE%D0%BF%D0%B8%D1%81_66.pdf",
+     "width": 1239,
+     "height": 1752,
+     "mime": "application/pdf",
      "license": "Public domain",
-     "author": "Leonard Straszynski",
-     "date": "1864 date QS:P571,+1864-00-00T00:00:00Z/9",
-     "description": "",
+     "author": "ЦДІАК України",
+     "date": "1820",
+     "description": "ЦДІАК фонд 127 опис 66",
      "categories": [
-      "1860s portrait paintings from Poland (female)",
-      "1864 paintings from Poland",
-      "1864 portrait paintings of women",
-      "19th-century oil paintings of women at bust length",
-      "19th-century oil portraits of women in ciociaro costume at bust length",
-      "Ciociaro costume in 1864",
-      "Ciociaro costume in art during the 1860s",
-      "Leonard Straszyński",
-      "Romantic paintings of Italian women",
-      "Women of Rome in art"
-     ]
+      "Documents of the Russian Empire",
+      "Funds of Central State Historical Archives of Ukraine in Kyiv - Fund 127"
+     ],
+     "pages": 10
     },
     {
      "source": "Wikimedia Commons",
-     "title": "Maria Klass-Kazanowska - Portret kobiety.jpg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Maria_Klass-Kazanowska_-_Portret_kobiety.jpg/1280px-Maria_Klass-Kazanowska_-_Portret_kobiety.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Maria_Klass-Kazanowska_-_Portret_kobiety.jpg",
-     "width": 2478,
-     "height": 3000,
-     "mime": "image/jpeg",
+     "title": "ЦДІАК Фонд 127 Опис 1017.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D0%A4%D0%BE%D0%BD%D0%B4_127_%D0%9E%D0%BF%D0%B8%D1%81_1017.pdf/page1-960px-%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D0%A4%D0%BE%D0%BD%D0%B4_127_%D0%9E%D0%BF%D0%B8%D1%81_1017.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D0%A4%D0%BE%D0%BD%D0%B4_127_%D0%9E%D0%BF%D0%B8%D1%81_1017.pdf",
+     "width": 1239,
+     "height": 1754,
+     "mime": "application/pdf",
      "license": "Public domain",
-     "author": "Maria Klass-Kazanowska",
-     "date": "before 1898 date QS:P571,+1898-00-00T00:00:00Z/7,P1326,+189…",
-     "description": "",
+     "author": "ЦДІАК України",
+     "date": "1742-1918",
+     "description": "ЦДІАК Фонд 127 Опис 1017",
      "categories": [
-      "19th-century oil paintings of women at bust length",
-      "Female human backs in painting",
-      "Maria Klass-Kazanowska"
-     ]
+      "Documents of the Russian Empire",
+      "Funds of Central State Historical Archives of Ukraine in Kyiv - Fund 127"
+     ],
+     "pages": 19
     },
     {
      "source": "Wikimedia Commons",
-     "title": "Maria Klass-Kazanowska - Studies of pigs - MP 865 MNW - National Museum in Warsaw.jpg",
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Maria_Klass-Kazanowska_-_Studies_of_pigs_-_MP_865_MNW_-_National_Museum_in_Warsaw.jpg/1280px-Maria_Klass-Kazanowska_-_Studies_of_pigs_-_MP_865_MNW_-_National_Museum_in_Warsaw.jpg",
-     "page": "https://commons.wikimedia.org/wiki/File:Maria_Klass-Kazanowska_-_Studies_of_pigs_-_MP_865_MNW_-_National_Museum_in_Warsaw.jpg",
-     "width": 1413,
-     "height": 2500,
-     "mime": "image/jpeg",
+     "title": "ЦДІАК 127-1028-11.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1028-11.pdf/page1-1280px-%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1028-11.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1028-11.pdf",
+     "width": 2500,
+     "height": 3333,
+     "mime": "application/pdf",
      "license": "Public domain",
-     "author": "Maria Klass-Kazanowska",
-     "date": "",
-     "description": "",
+     "author": "Сорочинська протопопія",
+     "date": "1748-12-31",
+     "description": "Сповідний розпис церкви Пресвятої Богородиці с. Круків 1748 р.; ЦДІАК ф. 127 оп. 1028 спр. 11",
      "categories": [
-      "19th-century paintings of pigs",
-      "Maria Klass-Kazanowska",
-      "Paintings in the National Museum in Warsaw"
-     ]
+      "Documents of Poltava Governorate",
+      "Documents related to religion in Ukraine",
+      "Funds of Central State Historical Archives of Ukraine in Kyiv - Fund 127"
+     ],
+     "pages": 31
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "ЦДІАК 127-1017-1-8.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1017-1-8.pdf/page1-1280px-%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1017-1-8.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1017-1-8.pdf",
+     "width": 2500,
+     "height": 3333,
+     "mime": "application/pdf",
+     "license": "Public domain",
+     "author": "Сорочинська протопопія",
+     "date": "1742-12-31",
+     "description": "Сповідний розпис Миколаївської церкви м. Потоки 1742 р.; ЦДІАК ф. 127 оп. 1017 спр. 1",
+     "categories": [
+      "1742 documents of Ukraine",
+      "Potoky, Kremenchuk Raion"
+     ],
+     "pages": 33
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "ЦДІАК 127-1017-1-6.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1017-1-6.pdf/page1-1280px-%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1017-1-6.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1017-1-6.pdf",
+     "width": 2500,
+     "height": 3333,
+     "mime": "application/pdf",
+     "license": "Public domain",
+     "author": "Сорочинська протопопія",
+     "date": "1742-12-31",
+     "description": "Сповідний розпис Успенської церкви м. Кременчук 1742 р.; ЦДІАК ф. 127 оп. 1017 спр. 1",
+     "categories": [
+      "1742 documents of Ukraine"
+     ],
+     "pages": 38
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "ЦДІАК 127-1017-1-5.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1017-1-5.pdf/page1-1280px-%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1017-1-5.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1017-1-5.pdf",
+     "width": 2500,
+     "height": 3333,
+     "mime": "application/pdf",
+     "license": "Public domain",
+     "author": "Сорочинська протопопія",
+     "date": "1742-12-31",
+     "description": "Сповідний розпис Преображенської церкви м. Кременчук 1742 р.; ЦДІАК ф. 127 оп. 1017 спр. 1",
+     "categories": [
+      "1742 documents of Ukraine"
+     ],
+     "pages": 33
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "ЦДІАК 127-1017-1-7.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1017-1-7.pdf/page1-1280px-%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1017-1-7.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1017-1-7.pdf",
+     "width": 2500,
+     "height": 3333,
+     "mime": "application/pdf",
+     "license": "Public domain",
+     "author": "Сорочинська протопопія",
+     "date": "1742-12-31",
+     "description": "Сповідний розпис Успенської церкви м. Потоки 1742 р.; ЦДІАК ф. 127 оп. 1017 спр. 1",
+     "categories": [
+      "1742 documents of Ukraine",
+      "Potoky, Kremenchuk Raion"
+     ],
+     "pages": 21
+    },
+    {
+     "source": "Wikimedia Commons",
+     "title": "ЦДІАК фонд 128 опис 4 Вотчинні справи.pdf",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D1%84%D0%BE%D0%BD%D0%B4_128_%D0%BE%D0%BF%D0%B8%D1%81_4_%D0%92%D0%BE%D1%82%D1%87%D0%B8%D0%BD%D0%BD%D1%96_%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B8.pdf/page1-960px-%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D1%84%D0%BE%D0%BD%D0%B4_128_%D0%BE%D0%BF%D0%B8%D1%81_4_%D0%92%D0%BE%D1%82%D1%87%D0%B8%D0%BD%D0%BD%D1%96_%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B8.pdf.jpg",
+     "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%94%D0%86%D0%90%D0%9A_%D1%84%D0%BE%D0%BD%D0%B4_128_%D0%BE%D0%BF%D0%B8%D1%81_4_%D0%92%D0%BE%D1%82%D1%87%D0%B8%D0%BD%D0%BD%D1%96_%D1%81%D0%BF%D1%80%D0%B0%D0%B2%D0%B8.pdf",
+     "width": 1239,
+     "height": 1752,
+     "mime": "application/pdf",
+     "license": "Public domain",
+     "author": "ЦДІАК України",
+     "date": "1637–1786, 1879",
+     "description": "ЦДІАК фонд 128 опис 4 Вотчинні справи",
+     "categories": [
+      "Documents of the Russian Empire",
+      "Funds of Central State Historical Archives of Ukraine in Kyiv - Fund 128"
+     ],
+     "pages": 26
     }
    ],
    "openverse": [],
