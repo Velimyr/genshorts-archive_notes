@@ -19590,7 +19590,29 @@
         "name": "Імена й прізвища в документах",
         "issue": 1
       },
-      "images": [],
+      "images": [
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1014-74._1781-1794._%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%BD%D0%B0_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8_%D1%81%D0%B2._%D0%9C%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D1%8F_%D0%BC-%D0%BA%D0%B0_%D0%9F%E2%80%99%D1%8F%D1%82%D0%B8%D0%B3%D0%BE%D1%80%D0%B8_%D0%91%D1%80%D0%B0%D1%86%D0%BB%D0%B0%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B2%D0%BE%D1%94%D0%B2.pdf/page3-1280px-thumbnail.pdf.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:%D0%A6%D0%94%D0%86%D0%90%D0%9A_127-1014-74._1781-1794._%D0%9C%D0%B5%D1%82%D1%80%D0%B8%D1%87%D0%BD%D0%B0_%D0%BA%D0%BD%D0%B8%D0%B3%D0%B0_%D1%86%D0%B5%D1%80%D0%BA%D0%B2%D0%B8_%D1%81%D0%B2._%D0%9C%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D1%8F_%D0%BC-%D0%BA%D0%B0_%D0%9F%E2%80%99%D1%8F%D1%82%D0%B8%D0%B3%D0%BE%D1%80%D0%B8_%D0%91%D1%80%D0%B0%D1%86%D0%BB%D0%B0%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B2%D0%BE%D1%94%D0%B2.pdf",
+          "about": "Метрична книга церкви св. Миколая в П'ятигорах Брацлавського воєводства (ЦДІАК 127-1014-74): записи хрещень 1781 року зроблені польськими літерами, а напис на обкладинці — кирилицею; той самий ефект, що й із «Dobrzanski / Добранскій» у тексті.",
+          "credit": "Центральний державний історичний архів України (м. Київ) / Wikimedia Commons, public domain",
+          "license": "Public domain"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Lutsk_Castle_from_Styr.jpg/960px-Lutsk_Castle_from_Styr.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Lutsk_Castle_from_Styr.jpg",
+          "about": "Луцький замок з боку Стиру на старій фотографії (приблизно 1920–1930-ті) — у замку діяв уряд, чия Луцька замкова книга 1560–1561 років дала приклади Яцко, Федко й Хведко.",
+          "credit": "Невідомий автор / Wikimedia Commons, public domain",
+          "license": "Public domain"
+        },
+        {
+          "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Galicia%E2%80%93Volhynia_Lands_in_Polish-Lithuanian_Commonwealth_around_1700.jpg/1280px-Galicia%E2%80%93Volhynia_Lands_in_Polish-Lithuanian_Commonwealth_around_1700.jpg",
+          "page": "https://commons.wikimedia.org/wiki/File:Galicia%E2%80%93Volhynia_Lands_in_Polish-Lithuanian_Commonwealth_around_1700.jpg",
+          "about": "Фрагмент мапи Германа Молля (1715) з Волинню, Поділлям і Галичиною в складі Речі Посполитої — тло польського впливу на імена й прізвища XVI–XVIII століть.",
+          "credit": "Herman Moll / Wikimedia Commons, public domain",
+          "license": "Public domain"
+        }
+      ],
       "status": "approved",
       "thread": {
         "status": "approved",
@@ -19655,10 +19677,14 @@
         {
           "at": "2027-01-01T09:42:10+00:00",
           "event": "photo search requested in telegram"
+        },
+        {
+          "at": "2027-01-01T09:46:46+00:00",
+          "event": "photos found: 3"
         }
       ],
       "photo_error": "",
-      "photo_request": true,
+      "photo_request": false,
       "photo_keywords": "",
       "photo_requested_at": "2027-01-01T09:42:10+00:00"
     },
