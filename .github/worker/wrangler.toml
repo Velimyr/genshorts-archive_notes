@@ -9,6 +9,15 @@ GITHUB_REPO = "Velimyr/genshorts-archive_notes"
 binding = "QUEUE"
 id = "d7ef9128f7f14db983b309aeb44f0a44"
 
+# Черга натискань: Durable Object (KV вище потрібен лише для перенесення старої черги).
+[[durable_objects.bindings]]
+name = "UPDATES"
+class_name = "UpdateQueue"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["UpdateQueue"]
+
 # Кожні 5 хвилин: запуски диспетчера в момент, який він попросив (/due), запобіжні двічі на добу
 # і пропущені натискання. Сам воркер Actions не витрачає.
 [triggers]
