@@ -15,6 +15,7 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -76,12 +77,14 @@ def commons(query: str, kind: str) -> list[dict]:
 
 def openverse(query: str) -> list[dict]:
     data = get_json("https://api.openverse.org/v1/images/", {
-        "q": query, "license": "by,by-sa,cc0,pdm", "extension": "jpg,png", "page_size": PER_QUERY})
+        "q": query, "license": "by,by-sa,cc0,pdm", "page_size": PER_QUERY})
+    print(f"[photo] Openverse {query!r}: усього {data.get('result_count')}")
     return [{"source": f"Openverse / {i.get('source')}", "title": clean(i.get("title"), 200), "url": i.get("url"),
              "page": i.get("foreign_landing_url"), "width": i.get("width"), "height": i.get("height"),
              "license": f"{i.get('license', '')} {i.get('license_version') or ''}".strip().upper(),
              "author": clean(i.get("creator"), 120),
-             "tags": [t.get("name") for t in (i.get("tags") or [])][:10]} for i in data.get("results", [])]
+             "tags": [t.get("name") for t in (i.get("tags") or [])][:10]} for i in data.get("results", [])
+            if (i.get("filetype") or "jpg").lower() in ("jpg", "jpeg", "png")]
 
 
 def main() -> None:
@@ -90,26 +93,29 @@ def main() -> None:
     results = [{"q": i["q"], "type": i.get("type", "bitmap"), "commons": [], "openverse": [], "errors": []}
                for i in items]
 
-    # Commons: по колу, доки всі запити не виконано або не вийшов час.
-    waiting, errors, deadline, pause = list(range(len(results))), {}, time.time() + BUDGET, 1.0
-    while waiting and time.time() < deadline:
-        failed = []
-        for n in waiting:
-            if time.time() >= deadline:
-                failed.append(n)
-                continue
-            try:
-                results[n]["commons"] = commons(results[n]["q"], results[n]["type"])
-                errors.pop(n, None)
-            except Retry as exc:
-                failed.append(n)
-                errors[n] = f"Commons: {exc}"
-                time.sleep(min(exc.after, 30))
-            time.sleep(1)  # не частіше ніж 1 запит на секунду
-        waiting = failed
-        if waiting:
-            time.sleep(min(pause, max(0, deadline - time.time())))
-            pause = min(pause * 2, 20)
+    # Commons: по колу, доки всі запити не виконано або не вийшов час. Не більше 3 водночас —
+    # межа, яку дозволяє Wikimedia.
+    waiting, errors, deadline, pause = list(range(len(results))), {}, time.time() + BUDGET, 2.0
+
+    def attempt(n: int) -> float | None:
+        """None — виконано, інакше скільки секунд просить зачекати сервер."""
+        try:
+            results[n]["commons"] = commons(results[n]["q"], results[n]["type"])
+            return None
+        except Retry as exc:
+            errors[n] = f"Commons: {exc}"
+            return exc.after
+        finally:
+            time.sleep(1)
+
+    with ThreadPoolExecutor(3) as pool:
+        while waiting and time.time() < deadline:
+            answers = dict(zip(waiting, pool.map(attempt, waiting)))
+            waiting = [n for n, after in answers.items() if after is not None]
+            if waiting:
+                asked = max(answers[n] for n in waiting)
+                time.sleep(min(max(pause, asked), 30, max(0, deadline - time.time())))
+                pause = min(pause * 1.5, 10)
     for n in waiting:
         results[n]["errors"].append(errors.get(n, "Commons: не вистачило часу"))
 
