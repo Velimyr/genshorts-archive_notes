@@ -2,7 +2,8 @@
 
 Запускається в GitHub Actions (.github/workflows/photo-search.yml), бо хмарні сесії Claude
 виходять в інтернет зі спільної IP-адреси, яку обидва API обмежують (429).
-Читає .github/photo/queries.json, пише .github/photo/results.json:
+Читає data/texts/_photo/queries.json, пише results.json поруч (data/texts/ — єдина тека,
+де задачі «Тексти» дозволено створювати файли):
   queries: {"request": "<унікальний рядок>", "queries": ["Lviv market", {"q": "ЦДІАК 127", "type": "office"}]}
   type: bitmap (типово) — фото й картини, office — скани справ (PDF/DjVu), any — без фільтра;
   у q можна писати incategory:"…".
@@ -18,7 +19,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[2] / "data" / "texts" / "_photo"
 USER_AGENT = "genshorts-archive-notes/1.0 (https://github.com/Velimyr/genshorts-archive_notes)"
 MAX_QUERIES = 12
 PER_QUERY = 15

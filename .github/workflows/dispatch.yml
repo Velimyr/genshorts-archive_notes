@@ -7,7 +7,7 @@ name: telegram-dispatch
 on:
   push:
     branches: [main]
-    paths: ["data/**"]
+    paths: ["data/**", "!data/texts/_photo/**"]  # пошук фото має свій workflow
   workflow_dispatch:
     inputs:
       update:
