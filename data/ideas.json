@@ -19631,10 +19631,14 @@
         {
           "at": "2027-01-01T08:47:43+00:00",
           "event": "photo search requested in telegram"
+        },
+        {
+          "at": "2027-01-01T09:10:56+00:00",
+          "event": "photo search failed: API rate limit"
         }
       ],
-      "photo_error": "",
-      "photo_request": true,
+      "photo_error": "Пошук фото не вдався: Wikimedia Commons і Openverse відхиляли запити через перевищення ліміту (HTTP 429, «too many requests») упродовж ~25 хв повторних спроб. Спробуйте запит фото пізніше.",
+      "photo_request": false,
       "photo_keywords": "",
       "photo_requested_at": "2027-01-01T08:47:43+00:00"
     },
