@@ -19615,7 +19615,7 @@
       ],
       "status": "approved",
       "thread": {
-        "status": "approved",
+        "status": "scheduled",
         "file": "data/texts/2026-12-15-10/thread.md",
         "research_file": "data/texts/2026-12-15-10/research.md",
         "approved_sha": "78d3317122005b58"
@@ -19681,6 +19681,14 @@
         {
           "at": "2027-01-01T09:46:46+00:00",
           "event": "photos found: 3"
+        },
+        {
+          "at": "2027-01-01T09:52:06+00:00",
+          "event": "thread approved for Threads, awaiting time"
+        },
+        {
+          "at": "2027-01-01T09:52:06+00:00",
+          "event": "thread auto-scheduled: 2027-01-05T16:00:00+02:00"
         }
       ],
       "photo_error": "",
