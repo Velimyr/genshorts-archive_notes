@@ -1,26 +1,17 @@
 {
- "request": "2026-12-15-10 1798796564",
+ "request": "2026-10-03-07 1798808765",
  "queries": [
-  {
-   "q": "метрична книга 1794",
-   "type": "office"
-  },
-  {
-   "q": "ДАВіО метрична книга",
-   "type": "office"
-  },
-  "parish register Galicia",
-  "metrical book Ukraine",
-  "Lutsk castle",
-  "Stari Khutory Vinnytsia",
-  {
-   "q": "ЦДІАК метрична книга",
-   "type": "office"
-  },
-  "Pisarz XVIII",
-  "scribe manuscript 18th century Poland",
-  "Vinnytsia 19th century",
-  "Volhynia map",
-  "Księgi grodzkie"
+  {"q": "метрична книга померлих", "type": "office"},
+  "age heaping",
+  "Ukrainian peasant woman old",
+  "babcia portret wieś",
+  "Galicia peasants 19th century",
+  "parish register deaths",
+  {"q": "ЦДІАЛ метрична книга", "type": "office"},
+  {"q": "ДАЖО метрична книга 1850", "type": "office"},
+  "Hutsul old woman",
+  "Ukrainian village 19th century",
+  "census 1897 form",
+  "Podolia peasants"
  ]
 }
