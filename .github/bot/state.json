@@ -11279,7 +11279,7 @@
     928738189,
     928738190
   ],
-  "analytics_at": "2026-12-31T22:05:21+00:00",
+  "analytics_at": "2027-01-01T01:05:21+00:00",
   "reminded_slots": [
     "2026-10-01T13:00:00+03:00",
     "2026-10-02T11:00:00+03:00",
@@ -11789,11 +11789,11 @@
   "report_week": "2026-44",
   "dashboard": {
     "mid": 2837,
-    "sha": "af12207a7ffc401b",
-    "at": "2026-12-31T22:05:29+00:00"
+    "sha": "39f181ce91f13c3b",
+    "at": "2027-01-01T01:05:27+00:00"
   },
   "token_reminded": "2026-47",
-  "auto_write_slot": "2027-01-01T00",
+  "auto_write_slot": "2027-01-01T03",
   "send_now": [],
   "pending_revisions": {},
   "base_research_sent": {
