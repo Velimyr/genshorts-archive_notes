@@ -19593,8 +19593,9 @@
       "images": [],
       "status": "approved",
       "thread": {
-        "status": "requested",
-        "file": null
+        "status": "ready",
+        "file": "data/texts/2026-12-15-10/thread.md",
+        "research_file": "data/texts/2026-12-15-10/research.md"
       },
       "script": {
         "status": "none",
@@ -19617,8 +19618,13 @@
         {
           "at": "2027-01-01T07:42:07+00:00",
           "event": "thread requested in telegram"
+        },
+        {
+          "at": "2027-01-01T08:13:05+00:00",
+          "event": "thread ready"
         }
-      ]
+      ],
+      "photo_error": "Пошук фото не вдався: Wikimedia Commons понад 30 хв відповідав «too many requests» (HTTP 429), Openverse обмежив запити (HTTP 429) приблизно на добу."
     },
     {
       "id": "2026-12-23-01",
