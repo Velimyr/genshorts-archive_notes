@@ -1,0 +1,26 @@
+{
+ "request": "2026-12-15-10 1798796564",
+ "queries": [
+  {
+   "q": "метрична книга 1794",
+   "type": "office"
+  },
+  {
+   "q": "ДАВіО метрична книга",
+   "type": "office"
+  },
+  "parish register Galicia",
+  "metrical book Ukraine",
+  "Lutsk castle",
+  "Stari Khutory Vinnytsia",
+  {
+   "q": "ЦДІАК метрична книга",
+   "type": "office"
+  },
+  "Pisarz XVIII",
+  "scribe manuscript 18th century Poland",
+  "Vinnytsia 19th century",
+  "Volhynia map",
+  "Księgi grodzkie"
+ ]
+}
