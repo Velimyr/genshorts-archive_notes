@@ -4300,7 +4300,7 @@
           "license": "Public domain"
         }
       ],
-      "status": "proposed",
+      "status": "approved",
       "thread": {
         "status": "none",
         "file": null
@@ -4326,6 +4326,10 @@
         {
           "at": "2026-11-18T17:40:22+00:00",
           "event": "bulk rejection undone (back to proposed)"
+        },
+        {
+          "at": "2027-01-01T07:19:22+00:00",
+          "event": "idea approved in telegram"
         }
       ]
     },
