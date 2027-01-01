@@ -4302,7 +4302,7 @@
       ],
       "status": "approved",
       "thread": {
-        "status": "none",
+        "status": "requested",
         "file": null
       },
       "script": {
@@ -4330,6 +4330,10 @@
         {
           "at": "2027-01-01T07:19:22+00:00",
           "event": "idea approved in telegram"
+        },
+        {
+          "at": "2027-01-01T13:05:27+00:00",
+          "event": "thread requested automatically"
         }
       ]
     },
