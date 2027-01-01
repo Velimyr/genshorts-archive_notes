@@ -19643,12 +19643,16 @@
         {
           "at": "2027-01-01T09:40:00+00:00",
           "event": "photo search failed: API rate limit"
+        },
+        {
+          "at": "2027-01-01T09:35:33+00:00",
+          "event": "photo search requested in telegram"
         }
       ],
-      "photo_error": "Пошук фото знову не вдався: Wikimedia Commons відповідав «too many requests» / «Search is currently too busy» упродовж ~12 хв повторних спроб, Openverse — HTTP 429 (обмеження діє ще ~15 год). Спробуйте запит фото пізніше (краще через кілька годин).",
-      "photo_request": false,
+      "photo_error": "",
+      "photo_request": true,
       "photo_keywords": "",
-      "photo_requested_at": "2027-01-01T09:19:27+00:00"
+      "photo_requested_at": "2027-01-01T09:35:33+00:00"
     },
     {
       "id": "2026-12-23-01",
