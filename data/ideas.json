@@ -4027,7 +4027,7 @@
           "license": "Public domain"
         }
       ],
-      "status": "proposed",
+      "status": "rejected",
       "thread": {
         "status": "none",
         "file": null
@@ -4053,6 +4053,10 @@
         {
           "at": "2026-11-18T17:40:22+00:00",
           "event": "bulk rejection undone (back to proposed)"
+        },
+        {
+          "at": "2027-01-02T08:16:59+00:00",
+          "event": "idea rejected in telegram"
         }
       ]
     },
@@ -4074,7 +4078,7 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "status": "proposed",
+      "status": "rejected",
       "thread": {
         "status": "none",
         "file": null
@@ -4100,6 +4104,10 @@
         {
           "at": "2026-11-18T17:40:22+00:00",
           "event": "bulk rejection undone (back to proposed)"
+        },
+        {
+          "at": "2027-01-02T08:11:01+00:00",
+          "event": "idea rejected in telegram"
         }
       ]
     },
@@ -4374,7 +4382,7 @@
           "license": "Public domain"
         }
       ],
-      "status": "proposed",
+      "status": "approved",
       "thread": {
         "status": "none",
         "file": null
@@ -4400,6 +4408,10 @@
         {
           "at": "2026-11-18T17:40:22+00:00",
           "event": "bulk rejection undone (back to proposed)"
+        },
+        {
+          "at": "2027-01-02T08:11:11+00:00",
+          "event": "idea approved in telegram"
         }
       ]
     },
@@ -4421,7 +4433,7 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "status": "proposed",
+      "status": "rejected",
       "thread": {
         "status": "none",
         "file": null
@@ -4447,6 +4459,10 @@
         {
           "at": "2026-11-18T17:40:22+00:00",
           "event": "bulk rejection undone (back to proposed)"
+        },
+        {
+          "at": "2027-01-02T08:11:31+00:00",
+          "event": "idea rejected in telegram"
         }
       ]
     },
@@ -4648,7 +4664,7 @@
           "license": "Public domain"
         }
       ],
-      "status": "proposed",
+      "status": "rejected",
       "thread": {
         "status": "none",
         "file": null
@@ -4674,6 +4690,10 @@
         {
           "at": "2026-11-18T17:40:22+00:00",
           "event": "bulk rejection undone (back to proposed)"
+        },
+        {
+          "at": "2027-01-02T08:11:27+00:00",
+          "event": "idea rejected in telegram"
         }
       ]
     },
@@ -11629,7 +11649,7 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "status": "proposed",
+      "status": "approved",
       "thread": {
         "status": "none",
         "file": null
@@ -11655,6 +11675,10 @@
         {
           "at": "2026-11-18T17:40:22+00:00",
           "event": "bulk rejection undone (back to proposed)"
+        },
+        {
+          "at": "2027-01-02T08:11:23+00:00",
+          "event": "idea approved in telegram"
         }
       ]
     },
@@ -11784,7 +11808,7 @@
           "license": "CC BY-SA 4.0"
         }
       ],
-      "status": "proposed",
+      "status": "rejected",
       "thread": {
         "status": "none",
         "file": null
@@ -11810,6 +11834,10 @@
         {
           "at": "2026-11-18T17:40:22+00:00",
           "event": "bulk rejection undone (back to proposed)"
+        },
+        {
+          "at": "2027-01-02T08:11:42+00:00",
+          "event": "idea rejected in telegram"
         }
       ]
     },
@@ -12046,7 +12074,7 @@
         "https://uk.wikipedia.org/wiki/Прізвище"
       ],
       "images": [],
-      "status": "proposed",
+      "status": "rejected",
       "thread": {
         "status": "none",
         "file": null
@@ -12072,6 +12100,10 @@
         {
           "at": "2026-11-18T17:40:22+00:00",
           "event": "bulk rejection undone (back to proposed)"
+        },
+        {
+          "at": "2027-01-02T08:11:48+00:00",
+          "event": "idea rejected in telegram"
         }
       ]
     },
@@ -12164,7 +12196,7 @@
           "license": "Public domain"
         }
       ],
-      "status": "proposed",
+      "status": "approved",
       "thread": {
         "status": "none",
         "file": null
@@ -12190,6 +12222,10 @@
         {
           "at": "2026-11-18T17:40:22+00:00",
           "event": "bulk rejection undone (back to proposed)"
+        },
+        {
+          "at": "2027-01-02T08:11:53+00:00",
+          "event": "idea approved in telegram"
         }
       ]
     },
@@ -12218,7 +12254,7 @@
           "license": "Public domain"
         }
       ],
-      "status": "proposed",
+      "status": "approved",
       "thread": {
         "status": "none",
         "file": null
@@ -12244,6 +12280,10 @@
         {
           "at": "2026-11-18T17:40:22+00:00",
           "event": "bulk rejection undone (back to proposed)"
+        },
+        {
+          "at": "2027-01-02T08:12:10+00:00",
+          "event": "idea approved in telegram"
         }
       ]
     },
@@ -16594,7 +16634,7 @@
         "https://ru.wikipedia.org/wiki/Ревизская_сказка"
       ],
       "images": [],
-      "status": "proposed",
+      "status": "approved",
       "thread": {
         "status": "none",
         "file": null
@@ -16620,6 +16660,10 @@
         {
           "at": "2026-11-18T17:40:22+00:00",
           "event": "bulk rejection undone (back to proposed)"
+        },
+        {
+          "at": "2027-01-02T08:17:42+00:00",
+          "event": "idea approved in telegram"
         }
       ]
     },
@@ -16643,7 +16687,7 @@
           "license": "Public domain"
         }
       ],
-      "status": "proposed",
+      "status": "approved",
       "thread": {
         "status": "none",
         "file": null
@@ -16669,6 +16713,10 @@
         {
           "at": "2026-11-18T17:40:22+00:00",
           "event": "bulk rejection undone (back to proposed)"
+        },
+        {
+          "at": "2027-01-02T08:17:49+00:00",
+          "event": "idea approved in telegram"
         }
       ]
     },
@@ -16685,7 +16733,7 @@
         "https://uk.wikipedia.org/wiki/Міщанство"
       ],
       "images": [],
-      "status": "proposed",
+      "status": "approved",
       "thread": {
         "status": "none",
         "file": null
@@ -16711,6 +16759,10 @@
         {
           "at": "2026-11-18T17:40:22+00:00",
           "event": "bulk rejection undone (back to proposed)"
+        },
+        {
+          "at": "2027-01-02T08:18:37+00:00",
+          "event": "idea approved in telegram"
         }
       ]
     },
@@ -16726,7 +16778,7 @@
         "https://ru.wikipedia.org/wiki/Грамотность"
       ],
       "images": [],
-      "status": "proposed",
+      "status": "approved",
       "thread": {
         "status": "none",
         "file": null
@@ -16752,6 +16804,10 @@
         {
           "at": "2026-11-18T17:40:22+00:00",
           "event": "bulk rejection undone (back to proposed)"
+        },
+        {
+          "at": "2027-01-02T08:18:57+00:00",
+          "event": "idea approved in telegram"
         }
       ]
     },
@@ -16775,7 +16831,7 @@
           "license": "Public domain"
         }
       ],
-      "status": "proposed",
+      "status": "approved",
       "thread": {
         "status": "none",
         "file": null
@@ -16801,6 +16857,10 @@
         {
           "at": "2026-11-18T17:40:22+00:00",
           "event": "bulk rejection undone (back to proposed)"
+        },
+        {
+          "at": "2027-01-02T08:18:54+00:00",
+          "event": "idea approved in telegram"
         }
       ]
     },
@@ -16816,7 +16876,7 @@
         "https://ru.wikipedia.org/wiki/Фамилии_духовенства"
       ],
       "images": [],
-      "status": "proposed",
+      "status": "approved",
       "thread": {
         "status": "none",
         "file": null
@@ -16842,6 +16902,10 @@
         {
           "at": "2026-11-18T17:40:22+00:00",
           "event": "bulk rejection undone (back to proposed)"
+        },
+        {
+          "at": "2027-01-02T08:19:07+00:00",
+          "event": "idea approved in telegram"
         }
       ]
     },
@@ -16954,7 +17018,7 @@
         "https://news.telegraf.com.ua/ukr/ukraina/2025-10-31/5924467-bez-ulybki-ne-prochest-chto-skryvaet-pakhuchee-nazvanie-sela-na-frankovshchine"
       ],
       "images": [],
-      "status": "proposed",
+      "status": "rejected",
       "thread": {
         "status": "none",
         "file": null
@@ -16980,6 +17044,10 @@
         {
           "at": "2026-11-18T17:40:22+00:00",
           "event": "bulk rejection undone (back to proposed)"
+        },
+        {
+          "at": "2027-01-02T08:19:34+00:00",
+          "event": "idea rejected in telegram"
         }
       ]
     },
@@ -16995,7 +17063,7 @@
         "https://news.telegraf.com.ua/ukr/obshhestvo/2025-11-28/5926723-zhodnogo-rasizmu-dva-sela-z-duzhe-nezvichaynimi-nazvami-e-v-ukraini-mapa"
       ],
       "images": [],
-      "status": "proposed",
+      "status": "rejected",
       "thread": {
         "status": "none",
         "file": null
@@ -17021,6 +17089,10 @@
         {
           "at": "2026-11-18T17:40:22+00:00",
           "event": "bulk rejection undone (back to proposed)"
+        },
+        {
+          "at": "2027-01-02T08:19:41+00:00",
+          "event": "idea rejected in telegram"
         }
       ]
     },
@@ -17036,7 +17108,7 @@
         "https://news.telegraf.com.ua/ukr/obshhestvo/2025-12-04/5927232-vsim-bi-i-pobilshe-v-ukraini-e-selo-z-chudernatskoyu-nazvoyu-foto/amp"
       ],
       "images": [],
-      "status": "proposed",
+      "status": "rejected",
       "thread": {
         "status": "none",
         "file": null
@@ -17062,6 +17134,10 @@
         {
           "at": "2026-11-18T17:40:22+00:00",
           "event": "bulk rejection undone (back to proposed)"
+        },
+        {
+          "at": "2027-01-02T08:19:48+00:00",
+          "event": "idea rejected in telegram"
         }
       ]
     },
@@ -17090,7 +17166,7 @@
           "license": "CC BY 2.0"
         }
       ],
-      "status": "proposed",
+      "status": "rejected",
       "thread": {
         "status": "none",
         "file": null
@@ -17116,6 +17192,10 @@
         {
           "at": "2026-11-18T17:40:22+00:00",
           "event": "bulk rejection undone (back to proposed)"
+        },
+        {
+          "at": "2027-01-02T08:20:24+00:00",
+          "event": "idea rejected in telegram"
         }
       ]
     },
@@ -17176,7 +17256,7 @@
         "https://uk.wikipedia.org/wiki/Метричні_книги"
       ],
       "images": [],
-      "status": "proposed",
+      "status": "approved",
       "thread": {
         "status": "none",
         "file": null
@@ -17202,6 +17282,10 @@
         {
           "at": "2026-11-18T17:40:22+00:00",
           "event": "bulk rejection undone (back to proposed)"
+        },
+        {
+          "at": "2027-01-02T08:20:09+00:00",
+          "event": "idea approved in telegram"
         }
       ]
     },
